@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T09:17:19.092Z",
+  "generatedAt": "2026-11-29T09:13:10.637Z",
   "region": "Asia",
   "title": "Asia FIG Bytes",
   "regionId": "asia",
@@ -32,13 +32,6 @@
       "name": "Asset Management",
       "bullets": [
         {
-          "tag": "Earnings",
-          "headline": "Hong Kong SFC-Recognized Tokenized Retail Products Rise to 18, With About $1.3 Billion in AUM - TradingView",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNajNJbkZIdjVFeXNuQ0hTZUhTSkRZV2VueDJZQW5FTXJuOHpxUXVXaFY5cHY3bC00X1FRLW1BTWk3ekFBQ0w0NWR5eW8yeTVqaTNhendORWJKOWp3YVlZbkM0bmJhSFYxN0JsX1k5d1JhWXR2SjQtOEFoY0gyRkVlcjgyZi1pbHd5d1FkZU1iU0kxUmY1aVI4aUpvZWV0M0t2VE9vbk5XTmptVkIwU2s3NGFoNkF3VG4wM09iUUdFWFJvV2NyMDNobkEzdDVDR1BsZHZYRjZTa2o4MnRQYTY5WTdEbmFNYjQ5LUE?oc=5",
-          "published": "2026-11-26T08:31:48.000Z"
-        },
-        {
           "tag": "Press",
           "headline": "Hong Kong and Singapore Investors Eye ‘K-Consumer Goods’ ... KCGI Asset Management Expands Overseas Outreach - 파이낸셜뉴스",
           "source": "파이낸셜뉴스",
@@ -47,21 +40,14 @@
         },
         {
           "tag": "Press",
-          "headline": "KCGI Asset Management Courts Asian Investors With Korea Market Seminar - Seoul Economic Daily",
-          "source": "Seoul Economic Daily",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR2kzWjFFUmQ1aVZ3a3dJbFpRSUkybE9xWkU0WUlzeGhCNC1aVVpScjdaaFdFTlYwcEtNdXJhNnB0eTdfaTh4QmtGSjRPb1JPUl90ZEw2UXRMSGpBNzNMRmJJTV9JUVFBWEtuWi1LbS1EQm9lNjFac3VFT1I2Mm1ra19vTVNKVmE2bEZkWDE5SWdSai1rcF9WVnlhSXE?oc=5",
-          "published": "2026-11-27T01:08:24.000Z"
+          "headline": "Japan’s Sankei REIT Says No Withdrawal Notice After KKR Reportedly Drops Bid - Mingtiandi",
+          "source": "Mingtiandi",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUFhrdmJobWdSMEtrUHA1aVpYeTNYUkZweThqM1NXclhkdzdGM1lFTzFEdWpfcXA5emJOM2RraU9MZ2ZYazllR1I1a1daalpKZHBtdVpLT2hoTFNtdHZjSi16U3VMNlhSYnljQlF1T3NSTk5KOC1mckJHMk5EaDdnc3RFSERZTmpIWGx6SEdtUloxZXpJbDE5MHh3bUVUeHM2ZHhXRlFERi0?oc=5",
+          "published": "2026-11-28T03:34:39.000Z"
         }
       ],
       "candidates": [
         {
-          "tag": "Earnings",
-          "headline": "Hong Kong SFC-Recognized Tokenized Retail Products Rise to 18, With About $1.3 Billion in AUM - TradingView",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNajNJbkZIdjVFeXNuQ0hTZUhTSkRZV2VueDJZQW5FTXJuOHpxUXVXaFY5cHY3bC00X1FRLW1BTWk3ekFBQ0w0NWR5eW8yeTVqaTNhendORWJKOWp3YVlZbkM0bmJhSFYxN0JsX1k5d1JhWXR2SjQtOEFoY0gyRkVlcjgyZi1pbHd5d1FkZU1iU0kxUmY1aVI4aUpvZWV0M0t2VE9vbk5XTmptVkIwU2s3NGFoNkF3VG4wM09iUUdFWFJvV2NyMDNobkEzdDVDR1BsZHZYRjZTa2o4MnRQYTY5WTdEbmFNYjQ5LUE?oc=5",
-          "published": "2026-11-26T08:31:48.000Z"
-        },
-        {
           "tag": "Press",
           "headline": "Hong Kong and Singapore Investors Eye ‘K-Consumer Goods’ ... KCGI Asset Management Expands Overseas Outreach - 파이낸셜뉴스",
           "source": "파이낸셜뉴스",
@@ -70,10 +56,10 @@
         },
         {
           "tag": "Press",
-          "headline": "KCGI Asset Management Courts Asian Investors With Korea Market Seminar - Seoul Economic Daily",
-          "source": "Seoul Economic Daily",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR2kzWjFFUmQ1aVZ3a3dJbFpRSUkybE9xWkU0WUlzeGhCNC1aVVpScjdaaFdFTlYwcEtNdXJhNnB0eTdfaTh4QmtGSjRPb1JPUl90ZEw2UXRMSGpBNzNMRmJJTV9JUVFBWEtuWi1LbS1EQm9lNjFac3VFT1I2Mm1ra19vTVNKVmE2bEZkWDE5SWdSai1rcF9WVnlhSXE?oc=5",
-          "published": "2026-11-27T01:08:24.000Z"
+          "headline": "Japan’s Sankei REIT Says No Withdrawal Notice After KKR Reportedly Drops Bid - Mingtiandi",
+          "source": "Mingtiandi",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUFhrdmJobWdSMEtrUHA1aVpYeTNYUkZweThqM1NXclhkdzdGM1lFTzFEdWpfcXA5emJOM2RraU9MZ2ZYazllR1I1a1daalpKZHBtdVpLT2hoTFNtdHZjSi16U3VMNlhSYnljQlF1T3NSTk5KOC1mckJHMk5EaDdnc3RFSERZTmpIWGx6SEdtUloxZXpJbDE5MHh3bUVUeHM2ZHhXRlFERi0?oc=5",
+          "published": "2026-11-28T03:34:39.000Z"
         }
       ],
       "insight": {
@@ -106,9 +92,9 @@
           "company": "Fidelity International",
           "ticker": "FIL",
           "tag": "Analyst Report",
-          "headline": "Fidelity International launches equity research Ucits ETF - Funds Europe",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdmVlS1JCRGE3ME51a3BsYVdfdGhuTlFHaFVnMENTdnYyanZoaGVVaG9YMzFuM1dKc2Q3eUQtYmhNVDBUQXB2QzlqMVRWSlJjOXIwcWtDN2lzWGducDZhc01nUlVNc1loMFhaTHlSak03WEdaOUQ1U0h4bi1XajRhWUpickZ1TkxyV0lr?oc=5",
-          "published": "2026-11-23T10:02:12.000Z"
+          "headline": "Fidelity launches All Country Equity Research Enhanced ETF - RankiaPro",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ1Z1d2R2dUVlck5LWjBrZ2VmTkxGS1dlMHFUSTU5QVpibVEwWHpXSTFDS3lYa3NyXzhDcWhIbENaZlFIckwwYUNUdy1XbWdQUUFfell0YVZCU1JtZjBjeDRhdkpmRDlXUFJYVXhtNC1XUjI2R3owd2FNNFpnS3lyR1hWdkxhU1dVTEVSaGpXSFJFNlhidWdKYXFpZHIxamstbkd1NGlJN0g0ZDFER1pZNjFR?oc=5",
+          "published": "2026-11-12T08:00:00.000Z"
         }
       ]
     },
@@ -121,7 +107,7 @@
           "headline": "Singapore private banking jobs appear to be a horrible grind - eFinancialCareers",
           "source": "eFinancialCareers",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPenVJSUI1TGZBTHhMYTJ5dVloOGsycWpNS24tYktXVktwc0t6Y3VURTB6ZjduSWJZRFdlNEFKWWJ0X09rQTFhbjFGUDgwQjFHVkx0ODV6TWJ4ZGROYzFsVEZpU0tRMVV2X0w0TzQ4TW1QNkx0VEtORnhvajhfTzh1amtUUFpUVHFUMWRfMVFJenozYm02NHVGaExsbTVXV1RV?oc=5",
-          "published": "2026-11-27T14:49:23.000Z"
+          "published": "2026-11-27T13:49:23.000Z"
         }
       ],
       "candidates": [
@@ -130,19 +116,11 @@
           "headline": "Singapore private banking jobs appear to be a horrible grind - eFinancialCareers",
           "source": "eFinancialCareers",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPenVJSUI1TGZBTHhMYTJ5dVloOGsycWpNS24tYktXVktwc0t6Y3VURTB6ZjduSWJZRFdlNEFKWWJ0X09rQTFhbjFGUDgwQjFHVkx0ODV6TWJ4ZGROYzFsVEZpU0tRMVV2X0w0TzQ4TW1QNkx0VEtORnhvajhfTzh1amtUUFpUVHFUMWRfMVFJenozYm02NHVGaExsbTVXV1RV?oc=5",
-          "published": "2026-11-27T14:49:23.000Z"
+          "published": "2026-11-27T13:49:23.000Z"
         }
       ],
       "insight": null,
       "companyUpdates": [
-        {
-          "company": "UBS Group",
-          "ticker": "UBS",
-          "tag": "Transcript",
-          "headline": "UnitedHealth Group (UNH) Q1 2026 Earnings Call Transcript - Fortune",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBaTlN0Y2E4MEdHUUo5UWJxenRGd1ZFc1UzWWtrMTFrQlZHYjJPLVBIRjNTeWl3djlQNkVZQUNBX0NGeG52c00wYk1rNDBJNEJYb2JqUmVIQzZzZVBUbGFmalFZSTRsaXJsQmpyWndrUi1GZw?oc=5",
-          "published": "2026-11-26T11:01:04.000Z"
-        },
         {
           "company": "DBS Group",
           "ticker": "D05.SI",
@@ -188,9 +166,9 @@
           "company": "Great Eastern",
           "ticker": "GEL",
           "tag": "Transcript",
-          "headline": "Great Eastern Shipping releases Q2FY27 earnings call transcript with key market insights - scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZUFLSnF2NTFaemV1dEh3OVlDcldPa2kwRGlza1JudGhkNFFhdnhrTkpCNHpEN0I2Z1pYMV9HQ0Y4RkFKbE5mYWpydVh5VFVLVXp0SlJ3RWsyekRPVTZ3Q04tQ3p1eEsxcDh6NGlyVE1yZVFmYWNQdnVucGUzNy1RaXNIclpoMWJ0SHUzRS1UZTlpcXotM21oN3djbllXSlI2NkFsTEVzNHVlNU55VFlLTjZnbHlzcWg5OTl6cVFsRmxBdDg?oc=5",
-          "published": "2026-11-16T10:21:36.000Z"
+          "headline": "Earnings call transcript: Great Eastern Shipping posts strong Q2 2026 revenue beat - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQUtUQ2dyTFd4ZVRvVXk2QnhuNGhIblA2TFh2VWd5eUJ1dDBHcHlmaHQxVnhiaUZEMWN0ejItZ3ktMXRseXIwXy0tajFrMzdIbzBlTzVIbmtkcUdNTFVOR25wMnZNMnJRaXlwYmEzdVc1UGZCd3lmWVI3eUZOSGVqU0RncmlzaTBNM2ktZWwyNzdXNlRVbW55TlNRS0R6Tjd1Vy1BZG9ESC1aMGRoUjFwRVVfZ2lPdXJWU19KbDBZNmYxM3RLb0Q0cXRod3B2SE5SRW1Z?oc=5",
+          "published": "2026-11-11T08:00:00.000Z"
         },
         {
           "company": "Prudential plc",
@@ -230,10 +208,10 @@
         },
         {
           "tag": "Press",
-          "headline": "China, Japan, South Korea, and ASEAN to Form Working Group on Cross-Border Digital Payments - ForkLog",
-          "source": "ForkLog",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaEtnbk91T3l0ODBhUWdOeEtHQXcyYXhRVzJNZ3JIaTRyYU8xTm9rM2VvSWFOR24xT3dnZ25xcGVNUjA0V2oyWVJwak5TU01TTXVpQVk0QWFOR1YyY09Na1k4Y3ZqanRhYkptUjdEVHBsX3RTb3FwSUVMeUVSVmZIZFNaZGtaWE5yM0ZwbFJyb1VockNFLTZsV0RBM2ttbk5FQl93OXhfY1RwMG9SQi1mMTln?oc=5",
-          "published": "2026-11-27T05:46:06.000Z"
+          "headline": "China, Japan, Korea, ASEAN Form Digital Payments Group - CoinMarketCap",
+          "source": "CoinMarketCap",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSms5Q0tfb18zdGlzVUp5aTNlWlFQOG1hWGpmMWQ0dklyR0pSbFRrNGkxYmMyS3otR2FELWVjc2tpemE3dGFLZXlIUVhhc244TDYzNXNjN3FJb3djV0FTLThISmRlSlBDVVBISXkyN1l0U1lZMWlXOWpYWDdqNThpb08wRnZIZ2Y1dF8ydFNR?oc=5",
+          "published": "2026-11-27T12:31:12.000Z"
         }
       ],
       "candidates": [
@@ -253,10 +231,10 @@
         },
         {
           "tag": "Press",
-          "headline": "China, Japan, South Korea, and ASEAN to Form Working Group on Cross-Border Digital Payments - ForkLog",
-          "source": "ForkLog",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaEtnbk91T3l0ODBhUWdOeEtHQXcyYXhRVzJNZ3JIaTRyYU8xTm9rM2VvSWFOR24xT3dnZ25xcGVNUjA0V2oyWVJwak5TU01TTXVpQVk0QWFOR1YyY09Na1k4Y3ZqanRhYkptUjdEVHBsX3RTb3FwSUVMeUVSVmZIZFNaZGtaWE5yM0ZwbFJyb1VockNFLTZsV0RBM2ttbk5FQl93OXhfY1RwMG9SQi1mMTln?oc=5",
-          "published": "2026-11-27T05:46:06.000Z"
+          "headline": "China, Japan, Korea, ASEAN Form Digital Payments Group - CoinMarketCap",
+          "source": "CoinMarketCap",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSms5Q0tfb18zdGlzVUp5aTNlWlFQOG1hWGpmMWQ0dklyR0pSbFRrNGkxYmMyS3otR2FELWVjc2tpemE3dGFLZXlIUVhhc244TDYzNXNjN3FJb3djV0FTLThISmRlSlBDVVBISXkyN1l0U1lZMWlXOWpYWDdqNThpb08wRnZIZ2Y1dF8ydFNR?oc=5",
+          "published": "2026-11-27T12:31:12.000Z"
         },
         {
           "tag": "Press",
@@ -264,13 +242,6 @@
           "source": "Fintech Singapore",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SV21nNV9qeUlEejJ6WTJnS09FaE1qbUVxdGZldkZNU2NWVWRLLUVLcU85TmF2YVo1UEt1SFpaa3pJa0N2VEJkVW9yQnMzODdZWkQwSG96TUV6QWtac2xQZU5CZjBGdmFMRjluQmhDVFk2QW9XVWdJ?oc=5",
           "published": "2026-11-27T03:54:56.000Z"
-        },
-        {
-          "tag": "Press",
-          "headline": "Cambodia’s Bakong Is Making Digital Payments Work in a Country That Once Abolished Money - Fintech Singapore",
-          "source": "Fintech Singapore",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYXY5dW5qUElfaW5kUF9RTnJZUmpieGFiMmtVX2plZFJOQmZJdUNOWDlGQVUtNnFkSlliRHQ5Vkt4eVIyZUI1VWgtT3Y1Y2VSOWNnZ0RxNElQRzNlYk1ZUWxJUFl1OU1aTjdyYjVsRUgwSjR0U0U2LWVRSEVhNnpGVU1XVTh1cW9mV1E?oc=5",
-          "published": "2026-11-26T07:46:38.000Z"
         }
       ],
       "insight": null,
