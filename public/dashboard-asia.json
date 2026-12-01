@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T10:24:32.182Z",
+  "generatedAt": "2026-12-01T17:57:31.151Z",
   "region": "Asia",
   "title": "Asia FIG Bytes",
   "regionId": "asia",
@@ -32,11 +32,11 @@
       "name": "Asset Management",
       "bullets": [
         {
-          "tag": "Leadership",
-          "headline": "Singapore's TriLake Partners hires former Swiss asset management CEO - Citywire",
-          "source": "Citywire",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdFBfVkYya2NpaXQ2MnJ0R3FqSk9FaG5zclR6VTNaQ1JtME10cVFjSEhXVW42SS14Ym5BZlVTQk1pT2JfbWk0NmptTnNJT3BfUnBnUFVXdXpNTFhMY1ppai05ekhMY29ReDB3X21oWkZRM0tUREZ6cVdnV0Y0bUZpQmV4MFVNcVJJZnB0SGs5UXhDaUZxS1d4YWVkMGx6dXRoTU0xZDRtM3U3Q2c?oc=5",
-          "published": "2026-11-30T09:14:15.000Z"
+          "tag": "Product",
+          "headline": "Fidelity Pacific ex Japan Equity Research Enhanced UCITS ETF - Net Asset Value(s) – Company Announcement - Financial Times",
+          "source": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaVJDeWtZVF8tUmw0Y1dFbWlUSFdZNkNJcHdvdW0yeEV3SjZVRF93QTJVX0hvMXRfaHlxeXI2b3BSdjdXcGhTTzY2R3dRUDhFZzg0YzBueHB5dDNTUVUteTRhbGZIcUw4ZG51SklMcFpoNWtFQXlCRWFTRlJxSXlrWlJOZGpfY1p0UkNNVGVnYkFqSElm?oc=5",
+          "published": "2026-12-01T07:03:00.000Z"
         },
         {
           "tag": "Strategy",
@@ -44,22 +44,15 @@
           "source": "Wisevoter",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUUNUQjNwVzgxSm0xTUxHM0ZSNDRoc3FQTDhISmdWenhkYzYyUjEyb2Q2ZGx5LVpfWk1feGRIZTNZcHhkVGdRNlNKbU5PYk9yTWRRVHUxeFBIQzBtc1o3MnZVdDJmbFdHQVE1eVl0QTh0RmdPeEctS05GMGxXc0ktWGFZQzJrZw?oc=5",
           "published": "2026-11-30T10:04:01.000Z"
-        },
-        {
-          "tag": "Earnings",
-          "headline": "Hong Kong Regulator Explores Tokenized Funds, Deposits as AUM Reaches About $1.3B - www.tokenpost.com",
-          "source": "www.tokenpost.com",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RbzlpUldmd1BRZmJuUUJ3S0dYSG9qMG1sQ0RJZWlONXBlRDN6WlVGMlRsZHpXdk5pNTJoUlM2V3p5MUhyWE5qVG5nemdDQlU1NlJlWS1wUXA1Wnc?oc=5",
-          "published": "2026-11-30T01:48:00.000Z"
         }
       ],
       "candidates": [
         {
-          "tag": "Leadership",
-          "headline": "Singapore's TriLake Partners hires former Swiss asset management CEO - Citywire",
-          "source": "Citywire",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdFBfVkYya2NpaXQ2MnJ0R3FqSk9FaG5zclR6VTNaQ1JtME10cVFjSEhXVW42SS14Ym5BZlVTQk1pT2JfbWk0NmptTnNJT3BfUnBnUFVXdXpNTFhMY1ppai05ekhMY29ReDB3X21oWkZRM0tUREZ6cVdnV0Y0bUZpQmV4MFVNcVJJZnB0SGs5UXhDaUZxS1d4YWVkMGx6dXRoTU0xZDRtM3U3Q2c?oc=5",
-          "published": "2026-11-30T09:14:15.000Z"
+          "tag": "Product",
+          "headline": "Fidelity Pacific ex Japan Equity Research Enhanced UCITS ETF - Net Asset Value(s) – Company Announcement - Financial Times",
+          "source": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaVJDeWtZVF8tUmw0Y1dFbWlUSFdZNkNJcHdvdW0yeEV3SjZVRF93QTJVX0hvMXRfaHlxeXI2b3BSdjdXcGhTTzY2R3dRUDhFZzg0YzBueHB5dDNTUVUteTRhbGZIcUw4ZG51SklMcFpoNWtFQXlCRWFTRlJxSXlrWlJOZGpfY1p0UkNNVGVnYkFqSElm?oc=5",
+          "published": "2026-12-01T07:03:00.000Z"
         },
         {
           "tag": "Strategy",
@@ -67,22 +60,15 @@
           "source": "Wisevoter",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUUNUQjNwVzgxSm0xTUxHM0ZSNDRoc3FQTDhISmdWenhkYzYyUjEyb2Q2ZGx5LVpfWk1feGRIZTNZcHhkVGdRNlNKbU5PYk9yTWRRVHUxeFBIQzBtc1o3MnZVdDJmbFdHQVE1eVl0QTh0RmdPeEctS05GMGxXc0ktWGFZQzJrZw?oc=5",
           "published": "2026-11-30T10:04:01.000Z"
-        },
-        {
-          "tag": "Earnings",
-          "headline": "Hong Kong Regulator Explores Tokenized Funds, Deposits as AUM Reaches About $1.3B - www.tokenpost.com",
-          "source": "www.tokenpost.com",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RbzlpUldmd1BRZmJuUUJ3S0dYSG9qMG1sQ0RJZWlONXBlRDN6WlVGMlRsZHpXdk5pNTJoUlM2V3p5MUhyWE5qVG5nemdDQlU1NlJlWS1wUXA1Wnc?oc=5",
-          "published": "2026-11-30T01:48:00.000Z"
         }
       ],
       "insight": {
         "tag": "Research",
-        "headline": "EWH – iShares MSCI Hong Kong ETF – ETF Quote - Morningstar",
+        "headline": "ChinaAMC FTSE Hong Kong Growth ETF, 3459:HKG:HKD risk - Financial Times",
         "teaser": null,
-        "source": "Morningstar",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iSDZrdzFaQmY4dC14OG1qNXFiNnNudVZDRTc4RVVOcDY0RHd3cFI5MHlsUHFZWUFRSzJ3Zk1UdGFDYW41X3V4NF9KTm52Z3M1RTRtelhodE9rbGc?oc=5",
-        "published": "2026-11-24T08:00:00.000Z",
+        "source": "Financial Times",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKZERqTmJpSFBOX0w1elBiM0VrbWV1Zk1LVWdyaGdXOHFIbWt2Y0pvUEtxNkJJa0h3Z2oxdVdQNTAtZlhBU3p6anc0S3hsSkwtT0NuaFlidmRmTUpLM2k4UmdEd0pMMDhkUXMtdEpicw?oc=5",
+        "published": "2026-11-30T17:43:51.000Z",
         "paywalled": false
       },
       "companyUpdates": [
@@ -90,9 +76,9 @@
           "company": "Schroders",
           "ticker": "SDR",
           "tag": "Transcript",
-          "headline": "h Tencent HK SDR 10to1 (HTCD.SI) Q3 FY2026 earnings call transcript - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRDZYdkp5WTBpVi1jeTEyT2tUNjFfaU9KY0RVSHZiYzFMU0tEVC1aU1Y3b25NQ3ZqdHp4bHRnNkZ4U3J0N1dWY1NDN05sWUR6OW1vSGkyRXhOVHpaU0dWcXVKUVk0MjB2alBJWWV0YmdnRDBsMlk2ZzFsMktXaEVzaWJ1UjhfS1JBMmxEUHFMRHY3NzJo?oc=5",
-          "published": "2026-11-18T12:00:00.000Z"
+          "headline": "u Sea US SDR 50to1 (UGGD.SI) Q3 FY2026 earnings call transcript - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3VlZVAtNnVyMV82czc3anZuQVhHeElIVk1TR0JFYl9oWi1VblVCVDNmdUxTanZLVkp5WndXckZPUVJqTzJDT3Z6NjlNblh2T1ByeDNsYmJvTlJYeTFzS3NkbWo5Q2xaak43djFwZUFhXzRqS1BKWkZMYjY0NGk5VEs2T19XWGFKNlVHajFmeFI4dkxf?oc=5",
+          "published": "2026-11-10T08:00:00.000Z"
         },
         {
           "company": "BlackRock",
@@ -147,16 +133,16 @@
           "company": "UBS Group",
           "ticker": "UBS",
           "tag": "Transcript",
-          "headline": "Altria Group (MO) Q1 2026 Earnings Call Transcript - Fortune",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44dnctWFpHTmotZGFTQ0hFUDNPQXJacTZ4dkVocElaMWgyMTZSUGtUSExLZUhUY1hSSjJxdWc4cG9IUkk4aWd1bkptWlB5cEdHSnFyXzFac2lmTnlwWVEyYmFrc3BmSDEtblE?oc=5",
-          "published": "2026-11-27T20:43:01.000Z"
+          "headline": "Transcript : Lam Research Corporation Presents at 30th Annual UBS Global Technology and AI Conference, Dec-01-2026 09 -…",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQjZzSDhUOFBJTUQ2dTdJSlNsaEE4VDJKRzFIeFJJZjhVbjhBcS1XcTRRd3YwdkdrWHJhcF96YVRQcGJULXBKWVYwZzIxYWtsNGdXYzUtb0FpU0VWbDd3S01sOF9OT050dzdOUDlFb243NWJodVZUS2hYb3lDUkVlTkNxM19XR2VvdlEtQ3l5XzhVNHpYRXhkV2pQd2kwa3VQano1d0RDU2FieWlCZkFDUlpydmN4VE1JR1dfS3pWZVlDME9acVlIRWZ3cmpQd2QxenNFNVBZRnBqVDR1YUYwNXpXLTdSZw?oc=5",
+          "published": "2026-12-01T17:35:26.000Z"
         },
         {
           "company": "DBS Group",
           "ticker": "D05.SI",
           "tag": "Transcript",
-          "headline": "DBS GROUP HOLDINGS LTD. R (DEVL.DU) Q3 FY2026 TU (Q&A) earnings call transcript - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTTVuS1NoUVo5b21Cb2dOTURVUHQxS0RnUWdRRjhMb0pKWExJemE2RUc2OTBEMERRNU5KVWNCT1JuWGRPNGEwTVpaSXQ4R1Raek4zd3p0ZkhWOVN1c0llc013NUNvOTlzNG9DRDFVRTM3YklES1FoYnZXNDJ5UTJQUWsyekJ4V1F6aDViM2JmUF9ia1Jy?oc=5",
+          "headline": "DBS GROUP HOLDINGS LTD. R (DEVL.DU) Q3 FY2026 TU earnings call transcript - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRnZIQ2VBc2RzVUNuWGZ0c2pPcnNPUlRBUmt1d0g0dnZUVVJSanprZ3plUWVJZjRrTms0Wm40M3pqb0M0ZDc4bjNkb0JUUV85N0t2Vkh4S2V3QnJramFKWkRRM1Y3cVFkdkxGMFg1aUU5aWMtc3lmRVRuYUhCN3lTMFJYZnBxT0tIMnA0cldKYWxVd1V5?oc=5",
           "published": "2026-11-05T08:00:00.000Z"
         }
       ]
@@ -164,33 +150,9 @@
     {
       "id": "insurance",
       "name": "Insurance",
-      "bullets": [
-        {
-          "tag": "Press",
-          "headline": "Japan Weighs Revoking Residence Status Over Foreigners' Health Insurance Abuse - Seoul Economic Daily",
-          "source": "Seoul Economic Daily",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdDVPdUhPREJUZ25XaG9YN2xLTlhWTWVfOThpTkR4aWZNMVNWZUNtQWYteExjczZBXzBpQWNHaldrczQ3b0JCTm1fdkFEQ1BsSnJ0UVBxazBYdWxoV1c3SmtmQUx6MG40QkdyUHVKaEJkNWg2cG9WTlpWVzdLbFVkMHNoR0k0RE05aldESk81ZVhHSS1yTWZF?oc=5",
-          "published": "2026-11-28T05:31:52.000Z"
-        }
-      ],
-      "candidates": [
-        {
-          "tag": "Press",
-          "headline": "Japan Weighs Revoking Residence Status Over Foreigners' Health Insurance Abuse - Seoul Economic Daily",
-          "source": "Seoul Economic Daily",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdDVPdUhPREJUZ25XaG9YN2xLTlhWTWVfOThpTkR4aWZNMVNWZUNtQWYteExjczZBXzBpQWNHaldrczQ3b0JCTm1fdkFEQ1BsSnJ0UVBxazBYdWxoV1c3SmtmQUx6MG40QkdyUHVKaEJkNWg2cG9WTlpWVzdLbFVkMHNoR0k0RE05aldESk81ZVhHSS1yTWZF?oc=5",
-          "published": "2026-11-28T05:31:52.000Z"
-        }
-      ],
-      "insight": {
-        "tag": "Research",
-        "headline": "The Ceding (Retrocession) of “Postal Life Insurance Policies” between Japan Post Insurance and SCOR, and Investment in a Reinsurance Vehicl…",
-        "teaser": null,
-        "source": "Financial Times",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMVpFd2NZN1ZEMGV4RGVYQ0hHQ0xUMFh6SnZkX2ZCQjRmUndCWDVXbUI2bV9hYktmRldEMjVYZzJMdmJwbVk3LUlPLVRIbm5zdDQwYzJ2OV93cmdxMEpndWxDa2dlcTBVYjh6dXc1Q24zSThzaUc4VjdIR25xZ2tsSG9ralZBdTVMMjI5dEVETXozUFZmTWh0VWFDNA?oc=5",
-        "published": "2026-11-27T05:33:58.000Z",
-        "paywalled": false
-      },
+      "bullets": [],
+      "candidates": [],
+      "insight": null,
       "companyUpdates": [
         {
           "company": "Great Eastern",
@@ -224,13 +186,6 @@
       "bullets": [
         {
           "tag": "Press",
-          "headline": "US chip restrictions could slow AI financing, cloud Singapore banks’ loan growth outlook - The Business Times",
-          "source": "Business Times",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOU3JsX01jYzVGLXpEX0dyOVF6UkQzY2JtaXh3UEZNUzFGbWk1bm1HdUQyOVltMFBRLV92UVNMX3RDdnBsRjNySm9oZk5jbVFObHlma0xKQkNEX2NIYUwxOTZPWUJITHJiZGNzRnBpQzVTQ2JBdFlqSkxDeGNrcnd1azhNR3pNS3JSZFdFbWlBcU1acmJjZk5CNF9JZDF5OVE1TEJPcVBhLVA4bFRLYzlWcVVidE5MbTNCSVRoaHE4ZHRYUE9mcmhEZXB4R04tRzY4R0lZ?oc=5",
-          "published": "2026-11-27T11:21:00.000Z"
-        },
-        {
-          "tag": "Press",
           "headline": "Binance Pay, DK Bank and Tether to Bring USDT Payments to Bhutan’s Merchants - Fintech Singapore",
           "source": "Fintech Singapore",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWElwaHhjZ0R0T2FYYjVqTVhmWC1qNFgxdExXcUFxVEVTVjRydEJkbzVTVkZ3bkJlWkxQYjA5Z2o4WEF5STRFMXJxOXR4VmJUbnZMSWsxWU9KZHFMQVZ1QmNMQzh5VEtLUkJYMXJtTGxUa3dBZFNWOER1NFVlMTZmdFFRT0ZXX0lvZFM4Yg?oc=5",
@@ -240,20 +195,21 @@
       "candidates": [
         {
           "tag": "Press",
-          "headline": "US chip restrictions could slow AI financing, cloud Singapore banks’ loan growth outlook - The Business Times",
-          "source": "Business Times",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOU3JsX01jYzVGLXpEX0dyOVF6UkQzY2JtaXh3UEZNUzFGbWk1bm1HdUQyOVltMFBRLV92UVNMX3RDdnBsRjNySm9oZk5jbVFObHlma0xKQkNEX2NIYUwxOTZPWUJITHJiZGNzRnBpQzVTQ2JBdFlqSkxDeGNrcnd1azhNR3pNS3JSZFdFbWlBcU1acmJjZk5CNF9JZDF5OVE1TEJPcVBhLVA4bFRLYzlWcVVidE5MbTNCSVRoaHE4ZHRYUE9mcmhEZXB4R04tRzY4R0lZ?oc=5",
-          "published": "2026-11-27T11:21:00.000Z"
-        },
-        {
-          "tag": "Press",
           "headline": "Binance Pay, DK Bank and Tether to Bring USDT Payments to Bhutan’s Merchants - Fintech Singapore",
           "source": "Fintech Singapore",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWElwaHhjZ0R0T2FYYjVqTVhmWC1qNFgxdExXcUFxVEVTVjRydEJkbzVTVkZ3bkJlWkxQYjA5Z2o4WEF5STRFMXJxOXR4VmJUbnZMSWsxWU9KZHFMQVZ1QmNMQzh5VEtLUkJYMXJtTGxUa3dBZFNWOER1NFVlMTZmdFFRT0ZXX0lvZFM4Yg?oc=5",
           "published": "2026-11-30T01:22:29.000Z"
         }
       ],
-      "insight": null,
+      "insight": {
+        "tag": "Research",
+        "headline": "From Cross-Border Payments to U.S. and Hong Kong Stock Trading, BiyaPay Builds a One-Stop Asset Allocation Platform - Morningstar",
+        "teaser": null,
+        "source": "Morningstar",
+        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOOHVhdU5Qb2haNHlWNEFHcHZkTWlOcjdkQk4tSmJVLUhQVkloek5HcmtfRGJYQ3I0MWpwQVNXVUQ2QWJQTmRyTmxTTW1tcVhlMzhzM3BBYkNCdnppclI4bHoydlBzWEMwYjAzU3FJN0hXZTZobG5lRHhGNzgtVDcxQVdDN1ozZE05bDlyakNkVWRzVnRFa1puYTZUMXRESXB1TVNzcS1YY20yV3NzeTliaXMxbFpENVdMMHViRGgwbm4wTTZET29vb0dWTDJxdTNqeVZVUnk2UXhvdk1YazBocFJQRHlScEpIcHNyeWxFa3B1NHZkM0ZZRGVTV0dQaGZXQjdV?oc=5",
+        "published": "2026-12-01T11:01:00.000Z",
+        "paywalled": false
+      },
       "companyUpdates": [
         {
           "company": "Standard Chartered",
@@ -267,8 +223,8 @@
           "company": "DBS Group",
           "ticker": "D05.SI",
           "tag": "Transcript",
-          "headline": "DBS GROUP HOLDINGS LTD. R (DEVL.DU) Q3 FY2026 TU (Q&A) earnings call transcript - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTTVuS1NoUVo5b21Cb2dOTURVUHQxS0RnUWdRRjhMb0pKWExJemE2RUc2OTBEMERRNU5KVWNCT1JuWGRPNGEwTVpaSXQ4R1Raek4zd3p0ZkhWOVN1c0llc013NUNvOTlzNG9DRDFVRTM3YklES1FoYnZXNDJ5UTJQUWsyekJ4V1F6aDViM2JmUF9ia1Jy?oc=5",
+          "headline": "DBS GROUP HOLDINGS LTD. R (DEVL.DU) Q3 FY2026 TU earnings call transcript - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRnZIQ2VBc2RzVUNuWGZ0c2pPcnNPUlRBUmt1d0g0dnZUVVJSanprZ3plUWVJZjRrTms0Wm40M3pqb0M0ZDc4bjNkb0JUUV85N0t2Vkh4S2V3QnJramFKWkRRM1Y3cVFkdkxGMFg1aUU5aWMtc3lmRVRuYUhCN3lTMFJYZnBxT0tIMnA0cldKYWxVd1V5?oc=5",
           "published": "2026-11-05T08:00:00.000Z"
         }
       ]
