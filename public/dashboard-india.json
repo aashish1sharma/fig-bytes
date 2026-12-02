@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T17:56:57.250Z",
+  "generatedAt": "2026-12-02T23:12:44.501Z",
   "region": "India",
   "title": "India FIG Bytes",
   "regionId": "india",
@@ -35,61 +35,82 @@
       "bullets": [
         {
           "tag": "Regulatory",
-          "headline": "REITs, InvITs scale to Rs 10.5 lakh crore in AUM, ecosystem must remain vigilant on valuations, governance: SEBI's Sandip Pradhan - India…",
-          "source": "India's News.Net",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNR3cyNWg2ZjJXYXRBc3pOc2ZaMWlUaFNQWVFCYlRYSExXblFad0FVMkQzdXVwTERSX3FpNk83RlZtOVltakk5enFfeTRqT1ppVU1NVTNkc0c5X2ZjWEhKblpFemtmOXdiV2FwajNxa0RVZ0ZSOWVQenNyUXE0N1NmS1p3MkF1WW5MTDh0c2tabXlfZzZFYktiQjRxUlRwRWJYWUVLUEJEc1F4RjJqTjQ5SmwtQi1sM3BUa3BlMkxlN1lYTkgtYTlCUE93Z1hPMXF4S2hzNXdxblBCRzRISTA2ZUFqSU5EalFnenJIdU45MVZOVmpSMEl3?oc=5",
-          "published": "2026-12-01T13:06:08.000Z"
+          "headline": "SEBI clarifies norms for dual directorships on AMC and sponsor group company boards - The Economic Times",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPazctMGVqUG94blEtd0Y0emFwVzRGd0FtTVc2VEFvMU1vSG5jVDZTUy1QTXl6UERSa09aZXhuelNsbHhOTG5aTzBRcnBrd2ZsMnRESzNaOVVROGpJZ0RfWkpnOGJ5amFuLTB2NWV6STROZnVYZnBVbTBNbXpjNzFXV2lhUzI4QTJaamZWcnhMc2g2T2czMFVtLUJzUjE4d08wMUJuZU9Ed3M1ck90X1dBcU9ael9JRzFyeU5RN1NmTm0tZUFLcHRQcDZMZk8xVjNpNFJ0M3JPNHlDSW9tLTNkOFE1aUxteUVUNE85d1I5akhwMUpJNmtsRFBXWEx5R2VhNmt5SGNjbHJWWjY1dlFtMWM5SWxHdkhuLWY3NlVYejVMZDhIS3Fiakp3SHpIeTdGSEtRMTFyak01V0ZIZVpRS3FFTzhMSm16RGE1RHg2TGZveXprNFRJ0gHzAUFVX3lxTE1abHRGcExyaUVTb0JyMEFPOXNTU21aRHJSMmJqbXQ1U0FYcVZlVGlHX1RGUmVaQkRsNnQ5UWhZdDd6dHZtZ0o4MkxBM1ppdzd2U2hpU3l3aWhlUWtOYkNGT2t5d3lrSDdtSlp5ZFRfSWdEdV9kWHI1UEJqWUh6RnpobU5YbE0wWEowVFJkVXAzNm5lOER4ajJ4Ql90NWJLbjRhNlBZeUIzRm0zRkNqdFBmeHRwYUVSbkpMUTlRbTlVVUJnNUVsNnhoMWJVelRLOXloTXpadERCNmNnYmZuRUtpNUxTNFVkM2hMUGpsbVd5OWhiTQ?oc=5",
+          "published": "2026-12-02T13:41:56.000Z"
+        },
+        {
+          "tag": "Strategy",
+          "headline": "Gold vs Silver prices: Which one can offer better rate returns to investors? Tata Mutual Fund suggests this strategy - Livemint",
+          "source": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNaTYtWF96TmxfSy0wMnJ4N3lkQW5PYzh1M2pBSU1NamFtdk56VGNYMDlEcGZwb1hqdlRsakJBb1Z0cS00Z2hZamNpWTdaUnR2RzAtenJqMUI0UndpMDdSWER1amlIb09sTkxYSUw3V181MFFtWE1UbFc2YlRfaUp1M2I5N1d6ZmZ2WGhnbG1JR01fYkdpWjFSQmpOSWU2M29UOXROSHlmOHZid01RYkJVR0dWRTE4UjU1enZfbjYteldwRk9hbFBIdFRsLWl2ZHZEN3B2cWotLU9hX1Q0ZTdHbGpzMkVtbWdPdjdOWjhUaUhEbGN3S3JwMG9iUnk4b3lTZ2VxTmNBeEw2ZkVPUXJv0gGPAkFVX3lxTE1pNi1YX3pObF9LLTAycng3eWRBbk9jOHUzakFJTU1qYW12TnpUY1gwOURwZnBvWGp2VGxqQkFvVnRxLTRnaFlqY2lZN1pSdHZHMC16cmoxQjRSd2kwN1JYRHVqaUhvT2xOTFhJTDdXXzUwUW1YTVRsVzZiVF9pSnUzYjk3V3pmZnZYaGdsbUlHTV9iR2laMVJCak5JZTYzb1Q5dE5IeWY4dmJ3TVFiQlVHR1ZFMThSNTV6dl9uNi16V3BGT2FsUEh0VGwtaXZkdkQ3cHZxai0tT2FfVDRlN0dsanMyRW1tZ092N05aOFRpSERsY3dLcnAwb2JSeThveVNnZXFOY0F4TDZmRU9Rcm8?oc=5",
+          "published": "2026-12-02T10:44:59.000Z"
         },
         {
           "tag": "Product",
-          "headline": "Motilal Oswal Nifty500 Growth 50 ETF, null, Motilal Oswal Mutual Fund, Aum(Rs Cr) - 10.23 - Business Standard",
-          "source": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc2lWNU1GWkkydTdQem1pU1VpTlA0T3ZHVnlUR2dWbzQwTWFTVGNubTZfSDA0VkdsZV9kM0s1c2szZkFIeUxhWHpvTldQSDJheXhNZDYtVVNlYkFHYUwtS2FFRm1oeHhGT05XdjdPOXY4cXJwZmJCbFF3ajl3bE45T2Y4OUl2dmFCalREdE95Uk5GM0RyOTJqUXZTYmk?oc=5",
-          "published": "2026-12-01T15:39:00.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "FutureKonnect Launches a New-Age Mutual Fund Distribution Platform - Business Standard",
-          "source": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOazNSNHRiNTN0eUQzcFFSQWc2a1hvdU5RWlBiZ01FWEFYVXJlaHh2b2RBZFBqMWhPUnNuMW43MzVubllCZzNiSXZZSWxQRjdYS0VZRFpVTEJCcDNlNmpFSDJ1TzJzUEg2OC1lMnF2OS16MkZiZGlRZG1mb2d0VWNYQkNSTEpsd0NxeXFHd1N2Vzl1eWZHLUQzLW1xdnpqSXBlSXp3bG55c0RUMXdhTktkc3BVXzJfVHoyRHpCSTdRaEZoQ1g1MTZqSzM0bl9yRXZreFhKa2tkTUpqNnh5QUpBadIB5gFBVV95cUxOS2psdnNac3I1d3kxUDgxQm1fLURFUlhuZ3p6ZkppU204Sm9GbW1jamlUb1VLem9VX3A0QkgyLTZQTGFBdGpoc0gtQVVJejVoU1pQemdDZm5wUkxnU2JjeUU4RUVxQlMyUW56dFNqTW85MHM2Rzg1cFNvUXM2M0VXRVhWdzdTTzlyaGhJZ2lUanRvcmFja2tLVWRPaDNSeGRmUmJEVGFxMGdZSGFxdW1lNEZBa1N1UHpqc0pIRmo5eHU1Nlo2aFRWZXAyMDRnZV8xVnhzTnk2T0lXSFFPUjhvM1EwZ2d4dw?oc=5",
-          "published": "2026-12-01T13:55:08.000Z"
+          "headline": "Mutual fund recommendations by AI: Can investors trust automated advice to choose funds and build the right portfolio? - Livemint",
+          "source": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQUy1iQnR2Z1pIcE9hTTlZR01wYmd0Y09qQkF5dnZlYUhhaEdwZWotODltNzhhR2xHdF9RZEQ5SDU1MEdFaHVJdlhVOEdiSHl1dS1la0RFZGxPSTFOWUlWeFNGbGZiaXVtM3pkOWZORDNFUFN3UV9jYkhtRTlLUFhreXRkOFA2LVdqLUFwSUlNZktQSVJyS200V3ZVb3h1WXRaMHZQSlA1dldqR1lRVDdzYnVtT0hUakxIbXE3eFZNVnAtOWJ5ckN4cElTR1R0SjlZTGhpVUY4RlR3bkhKRDY3eW5jdk1LUlMtZEhMOHZHaFMtcUl0ZkVuaUdOQlBfNW1kREJFamlNdy1IU0NaMUg3LTZPWlY5MEHSAZcCQVVfeXFMUFMtYkJ0dmdaSHBPYU05WUdNcGJndGNPakJBeXZ2ZWFIYWhHcGVqLTg5bTc4YUdsR3RfUWREOUg1NTBHRWh1SXZYVThHYkh5dXUtZWtERWRsT0kxTllJVnhTRmxmYml1bTN6ZDlmTkQzRVBTd1FfY2JIbUU5S1BYa3l0ZDhQNi1Xai1BcElJTWZLUElSckttNFd2VW94dVl0WjB2UEpQNXZXakdZUVQ3c2J1bU9IVGpMSG1xN3hWTVZwLTlieXJDeHBJU0dUdEo5WUxoaVVGOEZUd25ISkQ2N3luY3ZNS1JTLWRITDh2R2hTLXFJdGZFbmlHTkJQXzVtZERCRWppTXctSFNDWjFINy02T1pWOTBB?oc=5",
+          "published": "2026-12-02T17:09:51.000Z"
         }
       ],
       "candidates": [
         {
           "tag": "Regulatory",
-          "headline": "REITs, InvITs scale to Rs 10.5 lakh crore in AUM, ecosystem must remain vigilant on valuations, governance: SEBI's Sandip Pradhan - India…",
-          "source": "India's News.Net",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNR3cyNWg2ZjJXYXRBc3pOc2ZaMWlUaFNQWVFCYlRYSExXblFad0FVMkQzdXVwTERSX3FpNk83RlZtOVltakk5enFfeTRqT1ppVU1NVTNkc0c5X2ZjWEhKblpFemtmOXdiV2FwajNxa0RVZ0ZSOWVQenNyUXE0N1NmS1p3MkF1WW5MTDh0c2tabXlfZzZFYktiQjRxUlRwRWJYWUVLUEJEc1F4RjJqTjQ5SmwtQi1sM3BUa3BlMkxlN1lYTkgtYTlCUE93Z1hPMXF4S2hzNXdxblBCRzRISTA2ZUFqSU5EalFnenJIdU45MVZOVmpSMEl3?oc=5",
-          "published": "2026-12-01T13:06:08.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "Motilal Oswal Nifty500 Growth 50 ETF, null, Motilal Oswal Mutual Fund, Aum(Rs Cr) - 10.23 - Business Standard",
-          "source": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc2lWNU1GWkkydTdQem1pU1VpTlA0T3ZHVnlUR2dWbzQwTWFTVGNubTZfSDA0VkdsZV9kM0s1c2szZkFIeUxhWHpvTldQSDJheXhNZDYtVVNlYkFHYUwtS2FFRm1oeHhGT05XdjdPOXY4cXJwZmJCbFF3ajl3bE45T2Y4OUl2dmFCalREdE95Uk5GM0RyOTJqUXZTYmk?oc=5",
-          "published": "2026-12-01T15:39:00.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "FutureKonnect Launches a New-Age Mutual Fund Distribution Platform - Business Standard",
-          "source": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOazNSNHRiNTN0eUQzcFFSQWc2a1hvdU5RWlBiZ01FWEFYVXJlaHh2b2RBZFBqMWhPUnNuMW43MzVubllCZzNiSXZZSWxQRjdYS0VZRFpVTEJCcDNlNmpFSDJ1TzJzUEg2OC1lMnF2OS16MkZiZGlRZG1mb2d0VWNYQkNSTEpsd0NxeXFHd1N2Vzl1eWZHLUQzLW1xdnpqSXBlSXp3bG55c0RUMXdhTktkc3BVXzJfVHoyRHpCSTdRaEZoQ1g1MTZqSzM0bl9yRXZreFhKa2tkTUpqNnh5QUpBadIB5gFBVV95cUxOS2psdnNac3I1d3kxUDgxQm1fLURFUlhuZ3p6ZkppU204Sm9GbW1jamlUb1VLem9VX3A0QkgyLTZQTGFBdGpoc0gtQVVJejVoU1pQemdDZm5wUkxnU2JjeUU4RUVxQlMyUW56dFNqTW85MHM2Rzg1cFNvUXM2M0VXRVhWdzdTTzlyaGhJZ2lUanRvcmFja2tLVWRPaDNSeGRmUmJEVGFxMGdZSGFxdW1lNEZBa1N1UHpqc0pIRmo5eHU1Nlo2aFRWZXAyMDRnZV8xVnhzTnk2T0lXSFFPUjhvM1EwZ2d4dw?oc=5",
-          "published": "2026-12-01T13:55:08.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "Best mutual fund SIP portfolios to invest in December 2026 - The Economic Times",
+          "headline": "SEBI clarifies norms for dual directorships on AMC and sponsor group company boards - The Economic Times",
           "source": "Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzRkM3N19fQmQ1akxGZFA0TE5HcU1GRkgxdTA1TTdURy1WMl8tMFpzRzNmMUo1UXVwbmNPV0lYUXBzS20zamN0MU5GQ25vTnlPRjhBZHRNYWxUZzl6ZGdlM1dXdDNOSUUwcjZvRzJjTTVDZHNxa1F4djlXOUluZw?oc=5",
-          "published": "2026-12-01T10:56:00.000Z"
+          "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPazctMGVqUG94blEtd0Y0emFwVzRGd0FtTVc2VEFvMU1vSG5jVDZTUy1QTXl6UERSa09aZXhuelNsbHhOTG5aTzBRcnBrd2ZsMnRESzNaOVVROGpJZ0RfWkpnOGJ5amFuLTB2NWV6STROZnVYZnBVbTBNbXpjNzFXV2lhUzI4QTJaamZWcnhMc2g2T2czMFVtLUJzUjE4d08wMUJuZU9Ed3M1ck90X1dBcU9ael9JRzFyeU5RN1NmTm0tZUFLcHRQcDZMZk8xVjNpNFJ0M3JPNHlDSW9tLTNkOFE1aUxteUVUNE85d1I5akhwMUpJNmtsRFBXWEx5R2VhNmt5SGNjbHJWWjY1dlFtMWM5SWxHdkhuLWY3NlVYejVMZDhIS3Fiakp3SHpIeTdGSEtRMTFyak01V0ZIZVpRS3FFTzhMSm16RGE1RHg2TGZveXprNFRJ0gHzAUFVX3lxTE1abHRGcExyaUVTb0JyMEFPOXNTU21aRHJSMmJqbXQ1U0FYcVZlVGlHX1RGUmVaQkRsNnQ5UWhZdDd6dHZtZ0o4MkxBM1ppdzd2U2hpU3l3aWhlUWtOYkNGT2t5d3lrSDdtSlp5ZFRfSWdEdV9kWHI1UEJqWUh6RnpobU5YbE0wWEowVFJkVXAzNm5lOER4ajJ4Ql90NWJLbjRhNlBZeUIzRm0zRkNqdFBmeHRwYUVSbkpMUTlRbTlVVUJnNUVsNnhoMWJVelRLOXloTXpadERCNmNnYmZuRUtpNUxTNFVkM2hMUGpsbVd5OWhiTQ?oc=5",
+          "published": "2026-12-02T13:41:56.000Z"
+        },
+        {
+          "tag": "Strategy",
+          "headline": "Gold vs Silver prices: Which one can offer better rate returns to investors? Tata Mutual Fund suggests this strategy - Livemint",
+          "source": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNaTYtWF96TmxfSy0wMnJ4N3lkQW5PYzh1M2pBSU1NamFtdk56VGNYMDlEcGZwb1hqdlRsakJBb1Z0cS00Z2hZamNpWTdaUnR2RzAtenJqMUI0UndpMDdSWER1amlIb09sTkxYSUw3V181MFFtWE1UbFc2YlRfaUp1M2I5N1d6ZmZ2WGhnbG1JR01fYkdpWjFSQmpOSWU2M29UOXROSHlmOHZid01RYkJVR0dWRTE4UjU1enZfbjYteldwRk9hbFBIdFRsLWl2ZHZEN3B2cWotLU9hX1Q0ZTdHbGpzMkVtbWdPdjdOWjhUaUhEbGN3S3JwMG9iUnk4b3lTZ2VxTmNBeEw2ZkVPUXJv0gGPAkFVX3lxTE1pNi1YX3pObF9LLTAycng3eWRBbk9jOHUzakFJTU1qYW12TnpUY1gwOURwZnBvWGp2VGxqQkFvVnRxLTRnaFlqY2lZN1pSdHZHMC16cmoxQjRSd2kwN1JYRHVqaUhvT2xOTFhJTDdXXzUwUW1YTVRsVzZiVF9pSnUzYjk3V3pmZnZYaGdsbUlHTV9iR2laMVJCak5JZTYzb1Q5dE5IeWY4dmJ3TVFiQlVHR1ZFMThSNTV6dl9uNi16V3BGT2FsUEh0VGwtaXZkdkQ3cHZxai0tT2FfVDRlN0dsanMyRW1tZ092N05aOFRpSERsY3dLcnAwb2JSeThveVNnZXFOY0F4TDZmRU9Rcm8?oc=5",
+          "published": "2026-12-02T10:44:59.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "Mutual fund recommendations by AI: Can investors trust automated advice to choose funds and build the right portfolio? - Livemint",
+          "source": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQUy1iQnR2Z1pIcE9hTTlZR01wYmd0Y09qQkF5dnZlYUhhaEdwZWotODltNzhhR2xHdF9RZEQ5SDU1MEdFaHVJdlhVOEdiSHl1dS1la0RFZGxPSTFOWUlWeFNGbGZiaXVtM3pkOWZORDNFUFN3UV9jYkhtRTlLUFhreXRkOFA2LVdqLUFwSUlNZktQSVJyS200V3ZVb3h1WXRaMHZQSlA1dldqR1lRVDdzYnVtT0hUakxIbXE3eFZNVnAtOWJ5ckN4cElTR1R0SjlZTGhpVUY4RlR3bkhKRDY3eW5jdk1LUlMtZEhMOHZHaFMtcUl0ZkVuaUdOQlBfNW1kREJFamlNdy1IU0NaMUg3LTZPWlY5MEHSAZcCQVVfeXFMUFMtYkJ0dmdaSHBPYU05WUdNcGJndGNPakJBeXZ2ZWFIYWhHcGVqLTg5bTc4YUdsR3RfUWREOUg1NTBHRWh1SXZYVThHYkh5dXUtZWtERWRsT0kxTllJVnhTRmxmYml1bTN6ZDlmTkQzRVBTd1FfY2JIbUU5S1BYa3l0ZDhQNi1Xai1BcElJTWZLUElSckttNFd2VW94dVl0WjB2UEpQNXZXakdZUVQ3c2J1bU9IVGpMSG1xN3hWTVZwLTlieXJDeHBJU0dUdEo5WUxoaVVGOEZUd25ISkQ2N3luY3ZNS1JTLWRITDh2R2hTLXFJdGZFbmlHTkJQXzVtZERCRWppTXctSFNDWjFINy02T1pWOTBB?oc=5",
+          "published": "2026-12-02T17:09:51.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "Quant Mutual Fund bullish on precious metals, strategically accumulates silver and adds large-cap IT stocks - The Economic Times",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdjlCUmtZVDlIVmJDWmRmNWQzanNHT3lpNHpmeUhVcDliT3Z2VDRRRDBDOEJGc2U0Q3p2cUZzSmwxNTQtTGQ5Z2g1c2ROSHdqZ0FfNXloZzBnbEM4bndXSGFVeEotQlpaYndfUkFjRHVTc2hWRWwyMFdSWmROOVlfNQ?oc=5",
+          "published": "2026-12-02T19:16:05.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "Low distributor empanelment stifle growth plans at new & smaller mutual fund houses - The Financial Express",
+          "source": "Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLUhPSUhzSG1tMlk2QmpHWG41SWY4eGctdDdBLWlPM2V2N3ljQnV0SlU3US1uVTU0bDJfckdHWURPcFhFcVM0UXRVM3U2RmtKWnliSlBuZS1yREozblYxQkU0YjJJMWc1dzc1dkdwWGlocnpUY3dVaEFRUG8xalVMb1NMODRydi1EYThTU3ZvTktHM1JTWEFDc1FhQVQ3bTBOR1g2TVBFa1lHUG5nTXVhOWlkdl81NmFxU2JuVERfcDFDWEZzbDNkYTJWcG5pOFVYLTA0NDdDLXdJdVhpbmUw0gHmAUFVX3lxTFBPc2hNLTZIT0pRR1NjRExwb3ZsTjNyZ2dTTUVVb1BuaVA2ZXNfYTBVOENfT1ZWem9JU3R2NHRtQmRNcF9kbGdwWUxXZV9tUmlBLVhlTkpZeVJIc2dDbl9IRlRXOFJIdVpNa0kzVkhnaGhDQkE1UkF4SGoySFdIN2hVMkc3cXBOVVJUVmF6QS1kRS1lNkRqd09TWC1fdmhOSk9MNG5xV2U4NklUOHl2UlJLZlBUa0g2NzZyR3dfNFZycWRWNC1RcGxod3J1cGQxTTVXTVc3ODNTV0YtRDd1OWQ4SzBaX0dB?oc=5",
+          "published": "2026-12-02T15:27:27.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "NFO Portfolio Overlap: 3 Checks Before You Invest - Value Research",
+          "source": "Value Research",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUDJ1U0VlQzZjbjJOekVEV2p1bDRrTVZnQl96MXZSVEd0ODZ2cDI2MDg4OUlyeXlRTmstb0pCNkhWNkd4ZWlWTGtPWXJrc0xjODZjQ0t6d2RoYXJrR29wNnRhZURKNFJNZGRFekZTWTVRY1hWakJGc19aYndoaGRKSmxkYTBnMnYxSk9zZWJIUFBLV3dBeUZiOTVIWk5BWWMybWs1NGFTcGMyOGZRNm5kSVVKX0hFVjU5UGVWdEtJOVNTZw?oc=5",
+          "published": "2026-12-02T13:42:08.000Z"
         },
         {
           "tag": "Press",
-          "headline": "Nippon Share Price, Nippon Stock Price, Nippon Life India Asset Management Ltd. Stock Price, Share Price, Live BSE/NSE, Nippon Life India…",
+          "headline": "Nifty 50 outperformed most SIF categories in November: What should investors check before investing? - Moneycontrol.com",
           "source": "Moneycontrol",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN0xkRjFSLVVpTzNJbVE5a0kwb1NfT0cydU1VSkExdEgtRDh5T3RHbkFxbHdLSDZJOGt2S2ppRS1TVm9iMDJkV2ZFaDdLVUR1aHdYSWVNRnJtNXZwVWxqUGgyRkRhQnBELWJvcTB6UDZPREhKcmxIMXRHbE53VU44Qzh1TGRtOHdMOGpQQVVhRGlDLXQwQXdiV19nYjIteHJR?oc=5",
-          "published": "2026-11-30T22:57:03.000Z"
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNUUo2UGozWjB0ckc5VTl4elNrVmNFanZOMmFVUGtyNDhlaWxfN1BQOXllVi1GejV3ZGxLMklLLUFGMTdDQXBxRVBnbjc2bHFHcTd6aW10YTlacjVjVURVVkNmb2hpdkpxYjhxWGlFaXU5XzNBRTFBdElNREFHa3VnVVJZdGFGQUJKMkpBYllpaXU4blEtTkF2Mk9lb1RrYUplU2QwMXJ3Qi1wbEF2OHJWN0NVV2tUdzJ1UWMwWXJFVW5Ec3diR2lTM3h3ZVVXc3o4bG4tdmRMQlpUblJacnZlOTdqclhJMHdQNzV2d1dheThoY01XMUVwbjRCcmtUb1JScTI4c0MxRQ?oc=5",
+          "published": "2026-12-02T09:25:22.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "Edelweiss Mutual Fund to reopen six international FoFs for lump-sum investments from Dec 7 - Upstox",
+          "source": "Upstox",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQlpXNWNsOEFJY0hSTG1sOXREeUxCdjY2Tk9NLVUwbjBHYVAxOE1XdnRwVFlRSWhjWnNiVkN3UTZlbFFnajY0WDR4UWYtSmpHSzNJREotVDg3M1g0Y2E1RFcyZy1sTHYzMGFtTHNQOW5TcklvRU91eXR4YlZrYWh5T0x2dHU2Z2U5Q0VnaTFDS2taQnh5bXRuWTJjY2ZLc0dJZlh2QllaQm9meFlXNks0a2tNZ2NOTHNwY2c0NHVvOHJMdjhCSWp4a19BQVIteFhsbllieS1mWC1STV9TTUU5ajhWZlRYaTZRS1BfV0dmekE?oc=5",
+          "published": "2026-12-02T06:49:23.000Z"
         }
       ],
       "insight": {
@@ -117,48 +138,20 @@
       "name": "Wealth Management",
       "bullets": [
         {
-          "tag": "Earnings",
-          "headline": "360 ONE WAM Q2FY27 results: PAT down 4.4%; ARR AUM up 19.7% - scanx.trade",
-          "source": "scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWk9uc0VoOWUya0FDYVJOd05JbjNwZkIxV1dkSHhVQS1fYlJIYy1TRlVWT3Z4b1VDX2lFSTUtbFg1TFNtZF9TSWVzSmU5V1BhLXZiUHFFOG54S0llckxvX01MUkJHSG1zbHVkNllGaEZuUHlYZmdxZlRKczBQMU5PclpjZklYWVk4eEVfaUhyeExaaUVtV1pYYXB3TnJ2cEhvcmRMdGFMaFFfendxa1JDLUtONXRFLWJpTXRZbTdMTFdHUQ?oc=5",
-          "published": "2026-11-29T14:47:11.000Z"
-        },
-        {
           "tag": "Press",
           "headline": "Rs 60.79 lakh PMS gains: Why Gujarat HC says salaried investor should pay capital gains tax, not business tax - The Economic Times",
           "source": "Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OcUp6LVNjd0JOZExIenRqLVVLRGs4VWVoYnlMZU9scjc3WllIenJKSkJodHJrOXRwOTlSZTRLNVZZOEZkZjFFaXdLYlllandkMloxSGhGR1NSSWdnSWNPUlhiS1hVWnNYY0dvTERRdGl5eC1kbHJF?oc=5",
-          "published": "2026-12-01T09:27:24.000Z"
-        },
-        {
-          "tag": "Press",
-          "headline": "Nuvama pegs 'buy' tag on Kissht, sees 50% gain: What's behind bullish view? - Business Standard",
-          "source": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeEw2QVVPSzl4Y0cwLVlDcXRuR2tJVjFaY2poUzJZZDN1LVpMV3k4amlaTXRxQ3hmZXRQV0Naam1yRjJ2bFgwSEt6ZXY3UnpzM1BpOUFSY0xmQ1RkeS11ZXljeWkyNlZKNldiLWxFdm1wbTBFMHFvRTZtRlhPb2U2UkdpZUtYZ2I3STBCbVJLbGo2elY1ZWZGVGw5Q3lUeGlPNlowS0EtQ09BYXBpTzZidUgzM0kteTZQZDJpODUzM25CU2tvX3hqcktPdkxqcUFydUHSAdcBQVVfeXFMTTh2ekFTeTNmOUdvLXBmdkFxcnNHbnhvM29USTNqZWUyZDY3M3hCejNZM1F3VmRxRHhONDRYenFSbHFOenFleGdwbEZ3RC13ekJLLUxBSTlIX0NENWNiVlRVRVEyZ1YzT053SmNVTURnMzBBbnRweF95d0c4VHJqVUc5aXdwdWVWQ29IZ0RQcTFIeEVqVHdhVm0wdUlSRGUtRVN5Z2cyTjNzWmtYM09VZVpILS1CV3RtVWgtaTBGbEtGOXh5V1ZoQkxLc2l0NF9MNVlCTVZleWc?oc=5",
-          "published": "2026-12-01T07:44:55.000Z"
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CeEtGMUZHaVBVVndiYi1rMl9BWDQzVmZkbVdRSmN2V3FBU2RUNzdYejhSZjZlTHp1MTBkbmVRU09hY0JYblpBcVk3RmRoODdFRUFndFB3RlR0UkhpaEJUTnE4NGlKOVhYTlhkamhTc24?oc=5",
+          "published": "2026-12-02T21:01:18.000Z"
         }
       ],
       "candidates": [
         {
-          "tag": "Earnings",
-          "headline": "360 ONE WAM Q2FY27 results: PAT down 4.4%; ARR AUM up 19.7% - scanx.trade",
-          "source": "scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWk9uc0VoOWUya0FDYVJOd05JbjNwZkIxV1dkSHhVQS1fYlJIYy1TRlVWT3Z4b1VDX2lFSTUtbFg1TFNtZF9TSWVzSmU5V1BhLXZiUHFFOG54S0llckxvX01MUkJHSG1zbHVkNllGaEZuUHlYZmdxZlRKczBQMU5PclpjZklYWVk4eEVfaUhyeExaaUVtV1pYYXB3TnJ2cEhvcmRMdGFMaFFfendxa1JDLUtONXRFLWJpTXRZbTdMTFdHUQ?oc=5",
-          "published": "2026-11-29T14:47:11.000Z"
-        },
-        {
           "tag": "Press",
           "headline": "Rs 60.79 lakh PMS gains: Why Gujarat HC says salaried investor should pay capital gains tax, not business tax - The Economic Times",
           "source": "Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OcUp6LVNjd0JOZExIenRqLVVLRGs4VWVoYnlMZU9scjc3WllIenJKSkJodHJrOXRwOTlSZTRLNVZZOEZkZjFFaXdLYlllandkMloxSGhGR1NSSWdnSWNPUlhiS1hVWnNYY0dvTERRdGl5eC1kbHJF?oc=5",
-          "published": "2026-12-01T09:27:24.000Z"
-        },
-        {
-          "tag": "Press",
-          "headline": "Nuvama pegs 'buy' tag on Kissht, sees 50% gain: What's behind bullish view? - Business Standard",
-          "source": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeEw2QVVPSzl4Y0cwLVlDcXRuR2tJVjFaY2poUzJZZDN1LVpMV3k4amlaTXRxQ3hmZXRQV0Naam1yRjJ2bFgwSEt6ZXY3UnpzM1BpOUFSY0xmQ1RkeS11ZXljeWkyNlZKNldiLWxFdm1wbTBFMHFvRTZtRlhPb2U2UkdpZUtYZ2I3STBCbVJLbGo2elY1ZWZGVGw5Q3lUeGlPNlowS0EtQ09BYXBpTzZidUgzM0kteTZQZDJpODUzM25CU2tvX3hqcktPdkxqcUFydUHSAdcBQVVfeXFMTTh2ekFTeTNmOUdvLXBmdkFxcnNHbnhvM29USTNqZWUyZDY3M3hCejNZM1F3VmRxRHhONDRYenFSbHFOenFleGdwbEZ3RC13ekJLLUxBSTlIX0NENWNiVlRVRVEyZ1YzT053SmNVTURnMzBBbnRweF95d0c4VHJqVUc5aXdwdWVWQ29IZ0RQcTFIeEVqVHdhVm0wdUlSRGUtRVN5Z2cyTjNzWmtYM09VZVpILS1CV3RtVWgtaTBGbEtGOXh5V1ZoQkxLc2l0NF9MNVlCTVZleWc?oc=5",
-          "published": "2026-12-01T07:44:55.000Z"
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CeEtGMUZHaVBVVndiYi1rMl9BWDQzVmZkbVdRSmN2V3FBU2RUNzdYejhSZjZlTHp1MTBkbmVRU09hY0JYblpBcVk3RmRoODdFRUFndFB3RlR0UkhpaEJUTnE4NGlKOVhYTlhkamhTc24?oc=5",
+          "published": "2026-12-02T21:01:18.000Z"
         }
       ],
       "insight": {
@@ -172,20 +165,20 @@
       },
       "companyUpdates": [
         {
-          "company": "Nuvama Wealth",
-          "ticker": "NUVAMA",
-          "tag": "Presentation",
-          "headline": "Nuvama Wealth to host analyst meet in Mumbai on December 8 - scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdWVhQkdfbjJiWDJoX0N5cUJiQlduUlE5TlRBVUd1b1gzQlJGSmprdzFIcUVtdy1UM2hGLUx2Y2NGdTV5Nkw2Z0xjNjdiTThNeXBMemhqME9scVFlSE1rc2V6TW1EMVVNbWpyQzM1X1ZacjhjOFdLcU5seWpSMVU4ZXk3QU1OUkdXXzdVTW5MalR2SU4wV0VjNHUyOUllOHJHUkxrNGtKeEx0QQ?oc=5",
-          "published": "2026-12-01T07:01:32.000Z"
+          "company": "Motilal Oswal",
+          "ticker": "MOTILALOFS",
+          "tag": "Transcript",
+          "headline": "Motilal Oswal Financial Services Q2 FY27 Earnings Call Transcript - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbGlfMlZ3N3lsOWpjbnJFenlDdFhLekNwdTE3SzdUMFlMNm5OWEJMajE2dDNSMEhZTVI5VkctbFVIVy1kT1hRRFZQM3dkdUFXQXlLUzI3UUMxVTJ0NTJicldYckZhNWR2RnlJOFV0bF9VTU9XWDZLem1kRkJWdDFYR2RtSXBidWR4Z1R1U3dBMnRXSEc4dG1TZ0w5cWNyZjE1dDl6VkdMX28yZUV2Xzgxb3lIQm11ZGdnRVpOSU9XUzZWNnYxbW1KQ2tLdFhDZ3dhTlE?oc=5",
+          "published": "2026-11-06T09:13:00.000Z"
         },
         {
           "company": "Angel One",
           "ticker": "ANGELONE",
           "tag": "Analyst Report",
-          "headline": "VA Tech Wabag Research Report (December 1, 2026): Order Book, Financial Performance, and Growth Outlook - Angel One",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQWxrYlpOTzRMZGRQdXJiZThQYzhURlNlM2tCNjVScl9HczRXNkE5bURkczNieUVsMHdLSUZGT3RUXzkxUi1MbXhxSTdNUjN0Ujc2UUZ2enBTa2FwbkhHdUZYZUtvOF8xX2czc2lYOWRuaDlES3FWTWQweHNEb3FvcjUzV2lqVlUxdzNHck0zWkVMRGpFY1B0c3lrNmZJOE1KVzlKZlB5bUV0VU1YaDEtVlREd2NRMktqLTRsa2FjRmlSSXhESVBBZXdwTjVuOXhY?oc=5",
-          "published": "2026-12-01T10:13:41.000Z"
+          "headline": "Transrail Lighting Research Report (December 2, 2026): Order Book, Financial Performance, and Growth Outlook - Angel One",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZHJJcmJHRTVCU0dkbG1ZNzZleklva3Y3VlhaY0xNZ3FRQW1oLXJUT1RVejdfQTZaOW94cE91ZnlUbmtoTTB0eVc5aVZ1SXN1cDYxYm1pczVSR1haLTVwTGJVX0hJeEtsWkRZMllnTjNJQVV1ZnkydlhLWWo5cVhIOEh6cElzT0MzdzdHV21uSFRDdjdNcXJOSVA4d0NMcktJd2tHS18yTkZQNDU3eDZXVnRGeVdUME9wcEVoQU5Vck5ZbnZOVG0tOFBhNGxpZ1NJaHVuWlh4SQ?oc=5",
+          "published": "2026-12-02T11:10:21.000Z"
         }
       ]
     },
@@ -198,21 +191,21 @@
           "headline": "IRDAI unlikely to roll back insurance distribution reforms, may soften commission norms: Emkay Report - bfsi.economictimes.indiatimes.com",
           "source": "Economic Times",
           "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTlJlNWdYcE9qUWIwYXl0QmpjaDc4b0loenVkZEVfVHF0blg2WUxpYm1hMGRYWUN5X21hSDF3WTFGYlFjNW9IOVpBS0RlR0hnMlRWdEs4YTlnVXZjTTFmeHRpVjYxNzZHd3hocE9qc0lUTjFNTmtGZ1NuQzJsWnBndEg3b1JYaE5IR0E4bnI4Y2p3X2dKejF1bzFGbVBJcWdtOXlMaGpPTjZpaDI4b1hBZXFnLU9WazVfMEZfaFRxS3owZjlURHR3bnZhZEg3REVLRU83NEtBLUdGaFRZc29nOWZlUWdrb0NuQ2VUSkx6bWVRZ9IB9wFBVV95cUxPaVhqZnd2Q294S3RnOUFoTlBJb3JNbGVyUC1kUjA5NWF2eERTZnI1aVVBbmpWSzJqLTdKV0hoR1ROVzdhZ19wTDBIUzBDZjlxZVRUTmN6SGZPVjFvb2ZZZVR4VTlHbnZGWGNCd284dTJVTUdLR0NNZGpBd2xHZW50dHY3MkNncEVsMVZuLWFxRmpCVVFfdnoybTBpcGFqZ2NnVnJiV1psS2pLT3MtVXJJcXM3NHpvZEJvRHoxZ2dCdXpaaG1XN1hFM0pkbWdxMlVnRVNnODIxWnRIbUlyZndBTzBDdC1IU0NOQkE0dUQzLThmQXNCQXlv?oc=5",
-          "published": "2026-12-01T11:05:50.000Z"
+          "published": "2026-12-02T08:57:19.000Z"
         },
         {
-          "tag": "Regulatory",
-          "headline": "IRDAI may raise insurers’ InvIT, REIT investment cap to 6% as private players near limit - here's what we know - ET Now",
-          "source": "ET Now",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPUEdodlJaYXRjQVVYMTU4UEdvdkJiOTVEc0kycjVzWU9SRlpGZ3g3UDFQbDM5dUt1Nm80anYxbXN1VFFyZUNTeGdYSEtVeXpaM1NmbGlIU2wwQlpZbm5HSS1vQmIxVF9KN05LWkNWYzM1bEotWGxVZ3BpQ2dxczB3S1FxUHBoVDdzNkthbmtSVThyZjNJT3BxWFhZYmlzSUdtMDMyR2QyMXU0YTIta2U5bzk0bzhfd1R2R2JXYndhbnlDX0ZaRFhhOEpKM3dJazJ0NmpuYmxjeUlXcFlJeVNzYWhZV3A4SFJKSjJsbmhRZ0g2R2VaaWNVY9IB_gFBVV95cUxQTGF6c3pPcktaU3Z1ZVkyOVFMZXl5dHJOMGpEMHBoQ1VEYkxTSzNEX1pYTUxJSVRvcVljT1dXNU82d2ZlSnZCUEdQVElIaFhIXzl6SXZrU1ktTXJmYTJzemloWldxMzRLNS1tQ0NGNkNaSm1vY25veXBnLVplMlBSUXczU1ZDNWVaempwajBrZ1lES1hlejI5V0ZReTFWMl9FM0J0T0R1aUdCdERzQ0tMQXhYV0tobTVGYXFicWpBRnZ4R1hhZzdJVjRXNTI1WE5HOWk1WUY4bExIbGVsQ3ZtZTl5UFZiSWVQZ0FaSGt4REEwcEpPYnBNRG1ORmtYdw?oc=5",
-          "published": "2026-12-01T10:45:56.000Z"
+          "tag": "Press",
+          "headline": "Critical Illness vs Health Insurance: What’s the Difference? - Livemint",
+          "source": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV1BpT1FmLWZyWjRBbzlvOERsZUlvUVJWUllsR2VGVWE1ejJVNnFCbXo4ZGx5dEVUZmtpNmFxaHVFY3hPWEFzX0N4cE1lczd1SmJWd1doQWJXY0JkY1VOLXREUmxid0N5MktFQVJUZk5zWTNOZGYwenJiR0dwcDBpb2pxa3VQanlsNVA5Mi1keWN5X1ZBX1FzeXY1ZWhNSmJPeWFrdVZHYU9lZ3I4S1E?oc=5",
+          "published": "2026-12-02T14:07:42.000Z"
         },
         {
-          "tag": "Regulatory",
-          "headline": "IRDAI and General Insurance Council along with ICICI Lombard General Insurance concludes Grievance Resolution Camp in Patna - TheWire.in",
-          "source": "TheWire.in",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQc0kxZFFoZVFuVWVGS3pLekhOSDJjYmVnRHBVODExcXRVWmkwWktqNkN1YlFjTVFBd0V4cWtjOHVnWndQWnpQbGFTbEFoTndmWVh3SUZSQ3pXQjlSVWVEZS1WM0ZqUlZMQjMtR0NCdXdLeXduczZ3M0lKT2tPb2JxaVdVam5zNnRxNkZxSE83Z2VXdUlZNmg1WXJWRXR5bGJablcwYmRacTZ2T3UtWVRaQ0hDbUxVOWRfbFQxS0I1TnFhY3RBcmNMdkl3a2pKaFJUdkV2cW0tVjZFZzQteFFNNGRxT2FnT2ZaYzBCYUFyMjRFMjFXRVc2dWNB0gH6AUFVX3lxTFBzSTFkUWhlUW5VZUZLekt6SE5IMmNiZWdEcFU4MTFxdFVaaTBaS2o2Q3ViUWNNUUF3RXhxa2M4dWdad1BaelBsYVNsQWhOd2ZZWHdJRlJDeldCOVJVZURlLVYzRmpSVkxCMy1HQ0J1d0t5d25zNnczSUpPa09vYnFpV1VqbnM2dHE2RnFITzdnZVd1SVk2aDVZclZFdHlsYlpuVzBiZFpxNnZPdS1ZVFpDSENtTFU5ZF9sVDFLQjVOcWFjdEFyY0x2SXdrakpoUlR2RXZxbS1WNkVnNC14UU00ZHFPYWdPZlpjMEJhQXIyNEUyMVdFVzZ1Y0E?oc=5",
-          "published": "2026-12-01T10:04:48.000Z"
+          "tag": "Press",
+          "headline": "Insurance sector round-up: Biggest M&A deals of 2026 - Moneycontrol.com",
+          "source": "Moneycontrol",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTDNJdlhOTTFYUUZld3pwNUs1YVpwNG5jR1R5NXJGZzNXdmdnMEhWeUVkdnJsWmlncmFRSlNmcGpkSnlTMkwxcEJqVHdiaDNvS0tPaU5VVmRjSnNEZlFTTkRVbE9VWkt0dlpaM1ZFV2VvMERuRERIR0xJNkx4OVhGZnotX1NrZDlhZ1hZNkJXXzhlMkJjcDgxZGJON1hwak8xajR0TEJ0VlFSRmdHNTI40gG0AUFVX3lxTE9Cbm50MHhHVmVlUkwxMDN6QVJ4djlveHFraFlTNTVlVU4xQjBhM0hrcC1acTV3OFVSWDhQWkZnN1lCZHFYUEFnNXNYLWRibnBWdDFWQjU2Tk9LbFZPbURvT2ZsaFhBTlNTZUx2SERtMkR0REpodFZKMkRrczE4c0FKWnNybEpmYTdjSXd5NmZ3a1huOHJGLXR0c2lScC13SGlKZnMxdkpMRm03SGtfRVhrVXpzdA?oc=5",
+          "published": "2026-12-02T06:50:34.000Z"
         }
       ],
       "candidates": [
@@ -221,65 +214,51 @@
           "headline": "IRDAI unlikely to roll back insurance distribution reforms, may soften commission norms: Emkay Report - bfsi.economictimes.indiatimes.com",
           "source": "Economic Times",
           "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTlJlNWdYcE9qUWIwYXl0QmpjaDc4b0loenVkZEVfVHF0blg2WUxpYm1hMGRYWUN5X21hSDF3WTFGYlFjNW9IOVpBS0RlR0hnMlRWdEs4YTlnVXZjTTFmeHRpVjYxNzZHd3hocE9qc0lUTjFNTmtGZ1NuQzJsWnBndEg3b1JYaE5IR0E4bnI4Y2p3X2dKejF1bzFGbVBJcWdtOXlMaGpPTjZpaDI4b1hBZXFnLU9WazVfMEZfaFRxS3owZjlURHR3bnZhZEg3REVLRU83NEtBLUdGaFRZc29nOWZlUWdrb0NuQ2VUSkx6bWVRZ9IB9wFBVV95cUxPaVhqZnd2Q294S3RnOUFoTlBJb3JNbGVyUC1kUjA5NWF2eERTZnI1aVVBbmpWSzJqLTdKV0hoR1ROVzdhZ19wTDBIUzBDZjlxZVRUTmN6SGZPVjFvb2ZZZVR4VTlHbnZGWGNCd284dTJVTUdLR0NNZGpBd2xHZW50dHY3MkNncEVsMVZuLWFxRmpCVVFfdnoybTBpcGFqZ2NnVnJiV1psS2pLT3MtVXJJcXM3NHpvZEJvRHoxZ2dCdXpaaG1XN1hFM0pkbWdxMlVnRVNnODIxWnRIbUlyZndBTzBDdC1IU0NOQkE0dUQzLThmQXNCQXlv?oc=5",
-          "published": "2026-12-01T11:05:50.000Z"
-        },
-        {
-          "tag": "Regulatory",
-          "headline": "IRDAI may raise insurers’ InvIT, REIT investment cap to 6% as private players near limit - here's what we know - ET Now",
-          "source": "ET Now",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPUEdodlJaYXRjQVVYMTU4UEdvdkJiOTVEc0kycjVzWU9SRlpGZ3g3UDFQbDM5dUt1Nm80anYxbXN1VFFyZUNTeGdYSEtVeXpaM1NmbGlIU2wwQlpZbm5HSS1vQmIxVF9KN05LWkNWYzM1bEotWGxVZ3BpQ2dxczB3S1FxUHBoVDdzNkthbmtSVThyZjNJT3BxWFhZYmlzSUdtMDMyR2QyMXU0YTIta2U5bzk0bzhfd1R2R2JXYndhbnlDX0ZaRFhhOEpKM3dJazJ0NmpuYmxjeUlXcFlJeVNzYWhZV3A4SFJKSjJsbmhRZ0g2R2VaaWNVY9IB_gFBVV95cUxQTGF6c3pPcktaU3Z1ZVkyOVFMZXl5dHJOMGpEMHBoQ1VEYkxTSzNEX1pYTUxJSVRvcVljT1dXNU82d2ZlSnZCUEdQVElIaFhIXzl6SXZrU1ktTXJmYTJzemloWldxMzRLNS1tQ0NGNkNaSm1vY25veXBnLVplMlBSUXczU1ZDNWVaempwajBrZ1lES1hlejI5V0ZReTFWMl9FM0J0T0R1aUdCdERzQ0tMQXhYV0tobTVGYXFicWpBRnZ4R1hhZzdJVjRXNTI1WE5HOWk1WUY4bExIbGVsQ3ZtZTl5UFZiSWVQZ0FaSGt4REEwcEpPYnBNRG1ORmtYdw?oc=5",
-          "published": "2026-12-01T10:45:56.000Z"
-        },
-        {
-          "tag": "Regulatory",
-          "headline": "IRDAI and General Insurance Council along with ICICI Lombard General Insurance concludes Grievance Resolution Camp in Patna - TheWire.in",
-          "source": "TheWire.in",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQc0kxZFFoZVFuVWVGS3pLekhOSDJjYmVnRHBVODExcXRVWmkwWktqNkN1YlFjTVFBd0V4cWtjOHVnWndQWnpQbGFTbEFoTndmWVh3SUZSQ3pXQjlSVWVEZS1WM0ZqUlZMQjMtR0NCdXdLeXduczZ3M0lKT2tPb2JxaVdVam5zNnRxNkZxSE83Z2VXdUlZNmg1WXJWRXR5bGJablcwYmRacTZ2T3UtWVRaQ0hDbUxVOWRfbFQxS0I1TnFhY3RBcmNMdkl3a2pKaFJUdkV2cW0tVjZFZzQteFFNNGRxT2FnT2ZaYzBCYUFyMjRFMjFXRVc2dWNB0gH6AUFVX3lxTFBzSTFkUWhlUW5VZUZLekt6SE5IMmNiZWdEcFU4MTFxdFVaaTBaS2o2Q3ViUWNNUUF3RXhxa2M4dWdad1BaelBsYVNsQWhOd2ZZWHdJRlJDeldCOVJVZURlLVYzRmpSVkxCMy1HQ0J1d0t5d25zNnczSUpPa09vYnFpV1VqbnM2dHE2RnFITzdnZVd1SVk2aDVZclZFdHlsYlpuVzBiZFpxNnZPdS1ZVFpDSENtTFU5ZF9sVDFLQjVOcWFjdEFyY0x2SXdrakpoUlR2RXZxbS1WNkVnNC14UU00ZHFPYWdPZlpjMEJhQXIyNEUyMVdFVzZ1Y0E?oc=5",
-          "published": "2026-12-01T10:04:48.000Z"
-        },
-        {
-          "tag": "Regulatory",
-          "headline": "Irdai’s Proposed Health Claim Codes May Explain Deductions, But Not Change Cover - Outlook Money",
-          "source": "Outlook Money",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTDFPSGt5WEFFdzF2UzEtOGhlY1VjSUVic1lnbS1NWlNOWWR1dlROV3lMd2ZpcU8zQ2p4aFFRdUNvXzlUN2hUYlFGOURWbHlRQWJsSzNwOGJDMzVrNWpoSDY5ejBPTmJXNlhpQnBXSC1pY3ZRRElYbjVYdXZDQjA5Q1hBbnBVMzVOWkZVaEtBaDl3Vm8wLW1GWi1fektZMC1lS3B6S3J1bk5BampsQVNBMWZRODBHUnNXZDJYWDNzdzdfTUpVYlZVZG1PVE8wMUXSAc8BQVVfeXFMT0wxT0hreVhBRXcxdlMxLThoZWNVY0lFYnNZZ20tTVpTTllkdXZUTld5THdmaXFPM0NqeGhRUXVDb185VDdoVGJRRjlEVmx5UUFibEszcDhiQzM1azVqaEg2OXowT05iVzZYaUJwV0gtaWN2UURJWG41WHV2Q0IwOUNYQW5wVTM1TlpGVWhLQWg5d1ZvMC1tRlotX3pLWTAtZUtwektydW5OQWpqbEFTQTFmUTgwR1JzV2QyWFgzc3c3X01KVWJWVWRtT1RPMDFF?oc=5",
-          "published": "2026-12-01T08:04:45.000Z"
-        },
-        {
-          "tag": "Regulatory",
-          "headline": "IRDAI Commission Caps: Impact On Insurance Selling In India - Business Connect Magazine",
-          "source": "Business Connect Magazine",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWXJ2c2puVGNJRVYtY3F2R015RU92VExfYzljNXFHbHJ3TDByMV9qam9UVjdSbXJQM2hHZkRvR1ZEM1FXZkQwWFR3Q2NBVjlSX1JSeFNjdGU3VFhTVGpYZFZxRmlxQmcxZXUtQlhMNElEUmhfdTI1ckxFSXM5Rk1vZmRJSkI?oc=5",
-          "published": "2026-12-01T06:34:04.000Z"
-        },
-        {
-          "tag": "Regulatory",
-          "headline": "IRDAI imposes Rs 2 crore penalty on Star Health over claim settlement lapses - Mid-Day",
-          "source": "Mid-Day",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTXZ5cnpYclM1VFlyZEJJSk1GVjkyRWw1S3QtNy1qVllNRENiaTFhNE0xWjg5X2hNREZtbjNBTWZiaWFiSmFKVENDcTQ3VG9admZ4Y1RwSkxiU2c1OFJydUczOHVVZzV4X01qa3FBS0IxaF8xXzlvclR0azA0ekVQaG1PQkZYVENwODhJZHB4WHZ6VlFqZmtaSzNoYUpCN1ZBYWNxWW1NRi1nVk1wR1RYUw?oc=5",
-          "published": "2026-11-30T22:29:10.000Z"
+          "published": "2026-12-02T08:57:19.000Z"
         },
         {
           "tag": "Press",
-          "headline": "Insurance sector round-up: Key appointments and exits that shaped 2026 - Moneycontrol.com",
-          "source": "Moneycontrol",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcEZTR0VhUnk2cFF6Qk1SdUZVRkJWTGFLeWE3YWkzU04tY1VuRF9oV3dDX1dQM1B2UTd3OFBQclczN3ByNm81b3R3WjlibXJHSVZGc1ZrTk9ROFRJTnBwaXhPUlI4M3hUbk4tVlduOFR1QUxJRXRBMmpKbVBwUFVqWmRsS2t6WnhmLXJWNnZkc05aTjRUR1RBcDZqTWNLaVROX2dMLTFIQ0t0SzBFR2tRZmVKam00aHIzWmhWTTE2S2Ytek10YU9z0gHMAUFVX3lxTE94RmZVa2xrVnZnRFhrTllBbm9TVVkyeUhZNlM2S3g2ZzhPYkxUZF9Zd2xXMGVWYW9tZWlNMV9PRDliT3JxNkVqS29qOGFMVnBXem1yY3hnTXJ6ZkhMNXVtRnNCNDdYMkY0Ui10V2s1SkhkVy1kMXFzdmRHdUw2Z3BVS2pUZFZPMU5pLUxCcGJpVnB6VDlXNTloRnZmTmN1WXM2aXZTUUNWa0NQT0NRTC1Pa0NBVFM1M1BiQ0l5QTVjcmdWeHlQejRRcWhDSQ?oc=5",
-          "published": "2026-12-01T08:48:43.000Z"
+          "headline": "Critical Illness vs Health Insurance: What’s the Difference? - Livemint",
+          "source": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV1BpT1FmLWZyWjRBbzlvOERsZUlvUVJWUllsR2VGVWE1ejJVNnFCbXo4ZGx5dEVUZmtpNmFxaHVFY3hPWEFzX0N4cE1lczd1SmJWd1doQWJXY0JkY1VOLXREUmxid0N5MktFQVJUZk5zWTNOZGYwenJiR0dwcDBpb2pxa3VQanlsNVA5Mi1keWN5X1ZBX1FzeXY1ZWhNSmJPeWFrdVZHYU9lZ3I4S1E?oc=5",
+          "published": "2026-12-02T14:07:42.000Z"
         },
         {
-          "tag": "Product",
-          "headline": "Insurance reform must deliver cover that pays | Policy Circle - Policy Circle",
-          "source": "Policy Circle",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12bFFiV0ZuVmhZbndPMkVEV3JOSVhfRmJfdVd6N3ZEVFVZekZmYXN2Tjh4U1dLSHRJdjZIaXltbzVYTHJfZzFncG5PT3NscS1vMWZJa1BMeGdIeVFRR3RLa0poQUg0dklTeHpBWDNvZTVBcERV0gF0QVVfeXFMTXZsUWJXRm5WaFlud08yRURXck5JWF9GYl91V3o3dkRUVVl6RmZhc3ZOOHhTV0tIdEl2NkhpeW1vNVhMcl9nMWdwbk9Pc2xxLW8xZklrUEx4Z0h5UVFHdEtrSmhBSDR2SVN4ekFYM29lNUFwRFU?oc=5",
-          "published": "2026-12-01T01:35:52.000Z"
+          "tag": "Press",
+          "headline": "Insurance sector round-up: Biggest M&A deals of 2026 - Moneycontrol.com",
+          "source": "Moneycontrol",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTDNJdlhOTTFYUUZld3pwNUs1YVpwNG5jR1R5NXJGZzNXdmdnMEhWeUVkdnJsWmlncmFRSlNmcGpkSnlTMkwxcEJqVHdiaDNvS0tPaU5VVmRjSnNEZlFTTkRVbE9VWkt0dlpaM1ZFV2VvMERuRERIR0xJNkx4OVhGZnotX1NrZDlhZ1hZNkJXXzhlMkJjcDgxZGJON1hwak8xajR0TEJ0VlFSRmdHNTI40gG0AUFVX3lxTE9Cbm50MHhHVmVlUkwxMDN6QVJ4djlveHFraFlTNTVlVU4xQjBhM0hrcC1acTV3OFVSWDhQWkZnN1lCZHFYUEFnNXNYLWRibnBWdDFWQjU2Tk9LbFZPbURvT2ZsaFhBTlNTZUx2SERtMkR0REpodFZKMkRrczE4c0FKWnNybEpmYTdjSXd5NmZ3a1huOHJGLXR0c2lScC13SGlKZnMxdkpMRm03SGtfRVhrVXpzdA?oc=5",
+          "published": "2026-12-02T06:50:34.000Z"
+        },
+        {
+          "tag": "Press",
+          "headline": "Nexus invests over $10 million in 6 month old Kiwi General Insurance - Asia Insurance Post",
+          "source": "Asia Insurance Post",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE10c3JVN1c3c1FFQXVvY1RKNkdOeDVUdGJDWk5vTzQ5d01pSEUyaXBXdUxuSHNZUlE4RFM3Q3ZqcjdCaFY1dkNLLXljWFNqcGZUQm5KUWZZRQ?oc=5",
+          "published": "2026-12-02T21:41:30.000Z"
+        },
+        {
+          "tag": "Press",
+          "headline": "World AIDS Day: India's progress on HIV treatment undermined by health insurance gaps - Down To Earth",
+          "source": "Down To Earth",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOR1hxM2Z4NmY0aEZPSWNKb3YtdzhveFNieWljV0I4am9KVG1URTVMTUVJN0dlNHFhY3dwNmgxVTBMd2N6V2ttRWRuQU90UkxyWU9hQXQ2dm5oWlc2OTJlSXJkRjVkbExOWDJFY3hDVTFweWROX2VXWTRtUjdrdDlwRG14S2VXYzVvUFdRM3huZmxYOWRMaFdwbHdGaWNmSjkxLU8zaENDMzV6MWtlUGFxd0oza3Y0aGRKV3Z4VmRvcG42bXdJZlZKc1NoMNIBywFBVV95cUxOR1hxM2Z4NmY0aEZPSWNKb3YtdzhveFNieWljV0I4am9KVG1URTVMTUVJN0dlNHFhY3dwNmgxVTBMd2N6V2ttRWRuQU90UkxyWU9hQXQ2dm5oWlc2OTJlSXJkRjVkbExOWDJFY3hDVTFweWROX2VXWTRtUjdrdDlwRG14S2VXYzVvUFdRM3huZmxYOWRMaFdwbHdGaWNmSjkxLU8zaENDMzV6MWtlUGFxd0oza3Y0aGRKV3Z4VmRvcG42bXdJZlZKc1NoMA?oc=5",
+          "published": "2026-12-02T12:05:00.000Z"
+        },
+        {
+          "tag": "Press",
+          "headline": "Mumbai man, 74, charged 75% more for health insurance despite 10% hike cap; Bombay HC orders insurer to r - The Times of India",
+          "source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNNktJa2d4VlJ5SmhHNGF2dzRPSTBpYW9YUk53TUNjWjJWaVNRTXNXTUNSUHI2czdlM3JqWmVhdTlJUHRUNUJVVHJMY1htLW10Tk1xaUZ2SGJuTmJVYTVGRDlMaVFGaWh5YUFQa0xyRVYtOXpQUkZXV1lCeXJJY2VQMDV0R3UxY0J0Tm5XVFJIMkZtSmZ2YzVleVpBSUdXYnRvQkVkSDhWUkNYT0xTSHllbGRtcXBlMngzcmdlckg1d3FzY3dQcFN3dkphUDRvSkJJV3dkZGdiQVh3QnZkaE45SFVzbldUM3E1VVd4SkY5UmtEMTVtc2dhMG5sdk5KUkNKbFdxQVJLTjEyQXhmVmlPYUpndmFVRzFyWkY2LVRKY244Zy1OcC1QQmItLUpubGtReUlUR0NxdTFQblNsWFRObWdLQzdFRUtvQ29yOVBKbENVN0E1TlVpbE1vcTZtaWl1TzE3RDdrcGZHcllPejloZdIB9gJBVV95cUxNdGZ5eWRveTQxbERVTTUwYVpwcTVWNldKb05VSlpsSWJyNmFIOWhYdE5KSnBIRlZ1T0lxTmM3WjZ5cVFLRkdVY2FfSVR1RHI4UFZPeV9qbHVlLWplRVRiUm1XVnRadDRnQ2xrY1ZVSjFFbDJyTEFYNFNzQUx3NEJDcGF4VElURHozUDFkT1pmcEdmOEptbXRocEJwaHNBWE4zM2s5S3JhSFpPOVVmNnZVSGh2ekcwdTJLSEpPcFZuZW9qM1dCNUFGWnF3ajFWSUV3cy1zZDdzQTNSMUNVTHJGc010c3VTVG5hZHFKeUljOWViQ0M4WDFaQ1B4MjFrcXVUMS0xb0kxaEdCcDRMMWRQSG5vTjBKSzhkRW9ldVR4ZGI5bldDYWtLeGRLQ3ZKVEI2VUllVnpzY0M1Zlo0Y0JSNFJNS0I5OUt2alk5VXBMMy1TV0dFZlZMYzVxb2d1S0RnbkVqTEc2Z3hXWjc5Y2JFY3dJZkF2Zw?oc=5",
+          "published": "2026-12-02T02:19:00.000Z"
         }
       ],
       "insight": {
         "tag": "Research",
-        "headline": "RBI should continue measured policy tightening - Livemint",
+        "headline": "India should strive for simplicity in its trade policy in an uncertain world - Livemint",
         "teaser": null,
         "source": "Livemint",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUtaQ0lKRU5uZWVHeDVyUElmQ18tcTNwbi12cXd6UzAwX20wYWRuUTBfZDhTRmF1b0JzZVlkWDN4a0djbUFyeFlEVzBYQ2dWTHlBb1BIMXNNVHRTOUNRdjF3aHFxSmJEeVZGc2dkTXpBOUctTXpQN2VLbWJGa1U1TjFDWXhkOGszWDZVVVNaQi1xTXQ1d0lSdGJITDcwQ1Jm0gGmAUFVX3lxTFBVS0MzcWFTdXBuMmd4VnE5TDYyMTRyall4ejhLeHVnRmdHYl8zelJubXBTUW1lUEZMWHlhT1poa1BxUWUwZ2Q0VXBxRVhiMDlQb256b29TYWFad0t3VTc1QXZ5MWZxUGl0Y2NveW9pR2dKWlFVSTRFYnpRcmt3UXUzLWllR09pVjFTMzAxbXMtV3NFaXljQUl1ZmdaRW9SeENodlRUc1E?oc=5",
-        "published": "2026-12-01T00:30:26.000Z",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTXhuSXVubzVvTHJ1SDBxYk55aFQ4N2NtSG1icDB6VVQzT0ktbHBpV3gxQ0t5WFFqNXVxUWtWMXI3Wks4blRaYl8yY2RGVDVZMWFVLW1WdjFRY3FVRFZHck11ZFVDdTJlSC14MDRXNEVvay1FVGswVUZ2OWFkVW43R0lvRVdjNzRzbk9mUld0RjhLU1c4ZUR6SzZ1dHowdlNPQ1BEOGM2Uk91b1I1UWZOdGFQWjhjOG94ZDkxT3d2QndlTHlzd3l2U2pfdkxaR3JVWk9IbmQyNVpOUdIB3wFBVV95cUxOdVFLSFVrUmxHM2swR2JidFZ5dW42akdUZWY1cHJHQXhOU01fNThfc3RBUHlyMHNtWnc3VHRqdjVfZWJVSExjZTc1NjFSY056VUdVY1dVLUMzMENKcUZRemtPRFRiMjBXbGczNnhHSUNweVlMaVloWElHSFZxcnBfdV80MVNsdGVaUFFYSXJCS3F5MlJwRnppTERLSmJXNWdoSldNV2ZNTlJvLWNjNXM0aWpPZDhOZFYtZkR0WmhUOS1zYmJKa01mbHRNT09JMzZMWThITGpVLW5TOE1jMXRJ?oc=5",
+        "published": "2026-12-02T02:01:00.000Z",
         "paywalled": false
       },
       "companyUpdates": [
@@ -306,95 +285,103 @@
       "name": "Retail Banking",
       "bullets": [
         {
-          "tag": "Strategy",
-          "headline": "RBI pushes back Emirates NBD-RBL Bank branch merger to April 2027 - middleeast.economictimes.indiatimes.com",
+          "tag": "Regulatory",
+          "headline": "RBI proposes interest for early NBFC deposit withdrawals, cuts exit penalties - CNBC TV18",
+          "source": "CNBC-TV18",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOW5XUHpteWxpeG40QjJ4VUswY054ejBHekdmMld3WXpvT0FUN2R0OWFnMlQ2TTI4a2p3RUtSdi1UWU8zSzZ6cEdLZnYyRFVMS2VyYmhSRVZNb2tGTE1iR1pXVzZWUlRvU0ZfcGJzelFrQWw3Mi1CV1BKVUY1RlQ0RGVodlVOY2hPb2ZIQ2xRbjZBTkdqM1lKS3hobFNQWXpWNWFIdC1naEhmYU1FcEFNSUphcVoyVHJ1YjNVWU50QnVFeHlF0gHEAUFVX3lxTE05bldQem15bGl4bjRCMnhVSzBjTnh6MEd6R2YyV3dZem9PQVQ3ZHQ5YWcyVDZNMjhrandFS1J2LVRZTzNLNnpwR0tmdjJEVUxLZXJiaFJFVk1va0ZMTWJHWldXNlZSVG9TRl9wYnN6UWtBbDcyLUJXUEpVRjVGVDREZWh2VU5jaE9vZkhDbFFuNkFOR2ozWUpLeGhsU1BZelY1YUh0LWdoSGZhTUVwQU1JSmFxWjJUcnViM1VZTnRCdUV4eUU?oc=5",
+          "published": "2026-12-02T17:50:47.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "RBI issues draft on deposit repayment norms for NBFCs, HFCs - The Financial Express",
+          "source": "Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMTJMY21aRzFqM21hUTRXM2c5MUV1UzZNSDZtbzhIMWh1TUd6SHR5Qm9yTHVMUnBpcmlrUm9BcXZpRGdPVnJwaHFSdkctRlhjQzFSRVZrcEJuRlVCSG9iNzhxX3RBSW1IWjhoQ2g1MlJNc2NKanJLTnpfRWVwTFRjTWRIMks1T2VVcEpNS2F1WXFfcV9Ba0VWZnBMeUdEV1JMMlNLb0JiTkFZLUQ1QWZ1TTJhT3BoREdUZnJkblc2UDZJZ2PSAcoBQVVfeXFMUHhMdjRBc3ljdVlmS0lkcnJBVGlFc0NFOGJmS2s2MDh4SGxOanUzSU1Xc0k3NnBWVE1Xbnp1RldTVHNFNEJ2RjIzVElSSTVoS1U4NVotZjdUdG4wTS1wb1JTSkFLRDJaQ2Z0UEZfQ2hldC1jRWowMkMtcldrMnA2SGZHT09hQi1hVzlHc3FuYU5aaEZ5NGZuWkZOeXJQTUVrUkhLSTBiTHRZckYyVzdNSTY2bGZsTHFSRlR3NXZCQzZKVzcyTVUtOG5xUQ?oc=5",
+          "published": "2026-12-02T16:41:14.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "Private banks account for highest share of RBI Ombudsman complaints; NBFC grievances surge 44% - bfsi.economictimes.indiatimes.com",
           "source": "Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcXVibTJ2endkd1EyT1RGZEljM2d1bW9ZQTd5X2xMZWZnOHNZWWRBQnMxTndQMFF4c1kyMDExSkd3MWltQUl2SnJXMVNaY3B5RU9qTDJRVDVhd1FaSlo5UkNsR0xONWMxTk1McjZrNmRvdnBLbHpQN0pxMTl2R1FwRkhCTEljcHRHdzdGNkhRWTNEVmM5V0l6ZjN3eGZHc1NvRDJITFhELXNmOUwwS2dlZEZiUkNGdTA3V1pEcVlINjdPcU1KVFhIZ1l4SjFkN3RKNzV2bnpXY3JNekpRNzg40gHkAUFVX3lxTFBJRkVjTHU1RnZKeDNrQV9BdHhfQTFDV2x3M0xjXzUtS3Vaa2RQV01pazJVSDN3bk9qVVNDMGFJT2tXbFY1cTdxM0pzSWQ4bE00eF9pVFVQakZsX20xRnlJM3hnRHZWclVYZ21IOU9JYUVoWWpyT0k4VUxCU3lTTmtuSllYRlNnbXFkelRfazlJSXVVeURKbWI1anZRT1lEWHlDX3ExWjI4YUFyZVZXWnhKeUI2cS0yRlhteWE3YlZXZ29uTld4Z2VxLTdhbC1FQWxoNGc2QXMwOGxBTFdhYWRXSmNyLQ?oc=5",
-          "published": "2026-12-01T14:46:36.000Z"
-        },
-        {
-          "tag": "Regulatory",
-          "headline": "RBI to conduct ₹1 trillion overnight VRR auction to meet liquidity needs - Business Standard",
-          "source": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQlJ5R0YyLWVGY2FaMzhwYkhSVDdjd09Lei11WHBlbFh5UmxGcElWU0NNdTByRjBUV05nN0ozTGhla0VXRzd0NHpuRDFXZnZZdWpRZllyamZsaXdGb0NsMXNqU2RPSktLT0E1aW5pSmxBODNLSFNGS2ZUYS1sR1RtWTVCenBEZ05aNjNoakxNR2loa2pRTjJmSnpvckZJXzZmRDFSQmlBazNRVGRjSTdWOXBhbHhfWlRYSWdHQUhtd2RrZ1VPUmhFQktDejNMdXVIRkFBddIB2gFBVV95cUxNOGtRV1JyVnRkNEJKeFlNMV9UNTBkZklXQ1FHd0ZBaWVxUDhvRDhacWN2MFdTempSX1JRaTZuWGJMUzlLWkpYQjRFNVBiVjNHUTBSSGliUG1DYWstRUJNR294TF9rN210RjhMTXE4TmZhV3U2eTV1c0xsSVRZZXU0UlRETXY2QW5NUlhMdmhzYW5oT3RJcVBhc3o4VW9mZ1hPTEpCVk1Hd1BpdHljQzNIWGpWVlo2WEV1VHRYRVExVmgwLUl3Mk5tQlZMMGJYTU9lbEM3S010WkM3QQ?oc=5",
-          "published": "2026-12-01T16:09:53.000Z"
-        },
-        {
-          "tag": "Regulatory",
-          "headline": "RBI scales back special dollar window for oil companies as rupee recovers - Business Standard",
-          "source": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNWtUTU1RRTBrdG5FWEhmT2sxb2hhTmFnZV9ZcHFZZ2NkMUpvOWxUTE8yNjM5VGgyN1kzT096bU8tbkdQUk1BYUJuemFOUWE4MUthOWxsUzBKQ0plRExLQUVuTWs3UVQ2cDRFNDlJT2xMM0pwWXRkSkdTWXJpSFpRZjdFOEFFWHp3TndJWnFhMlBxZlJlSlFpcEFBS1R4MjRRa1BsZml1Zzk5Y2VfNVdQamtndWhmQVlLS25jNWRDQmc4SzFhLXBDLWQ5NGJ1ZmR0NXRtbVZ1b9IB3AFBVV95cUxObzgyN3NpU2Z6ZVJrOU5HeW15YkRxSmJUeF9mTHpRUFdwaUtvSkl4M3ZIeW1QYVBnSW1WY2FYV0ZiOHh3dzJLZWU0b3hPOWxocGkySUt3Y2JNWUp6NWFaakJwQjBBQWhGWExvMWVjWFg4bmtkaHFpZWVITURFTGJ2SXRhNHFLV2pqZmpSRGJ1NklXcGFiR1o0Q1J4V2Q3aE9MXzlGY2o3R3BWWkluZEJPa3V3Q09zdWMxVXU1b0x1LVRRclg4TnZrazlibXV1Qlh5SDVnTXFWUDFucTh2?oc=5",
-          "published": "2026-12-01T14:23:52.000Z"
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYS12RlJQSXJVOGxRU1hhTEhVbktFWHdqSzFOWDRVZDhPVmJzSlZoQnVnUkF1c1FwN01kbHBxZmVERHZLT0prUF80bTRRVUFMNUZFRmlFMmx2NHRjUjhHNHRtYkNJa0pVNE94WEpFdlRLSFkzR29pTF81REJkVWFXbDVhSXdxVFh6VjlGVzhfbjFZekxTNkpnYXNVU0dmT01XYXFBYzZWNENVcUMtTVcxSXZrd1NRQ2xpeV8xWnNLV3I4WExLR0p6T01RZVAteXdTMGRLZEpBeVNsUnl2alNCX2paTndwYzBidzFnbmhn0gHuAUFVX3lxTFBhLXZGUlBJclU4bFFTWGFMSFVuS0VYd2pLMU5YNFVkOE9WYnNKVmhCdWdSQXVzUXA3TWRscHFmZUREdktPSmtQXzRtNFFVQUw1RkVGaUUybHY0dGNSOEc0dG1iQ0lrSlU0T3hYSkV2VEtIWTNHb2lMXzVEQmRVYVdsNWFJd3FUWHpWOUZXOF9uMVl6TFM2Smdhc1VTR2ZPTVdhcUFjNlY0Q1VxQy1NVzFJdmt3U1FDbGl5XzFac0tXcjhYTEtHSnpPTVFlUC15d1MwZEtkSkF5U2xSeXZqU0JfalpOd3BjMGJ3MWduaGc?oc=5",
+          "published": "2026-12-02T16:03:16.000Z"
         }
       ],
       "candidates": [
         {
-          "tag": "Strategy",
-          "headline": "RBI pushes back Emirates NBD-RBL Bank branch merger to April 2027 - middleeast.economictimes.indiatimes.com",
-          "source": "Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcXVibTJ2endkd1EyT1RGZEljM2d1bW9ZQTd5X2xMZWZnOHNZWWRBQnMxTndQMFF4c1kyMDExSkd3MWltQUl2SnJXMVNaY3B5RU9qTDJRVDVhd1FaSlo5UkNsR0xONWMxTk1McjZrNmRvdnBLbHpQN0pxMTl2R1FwRkhCTEljcHRHdzdGNkhRWTNEVmM5V0l6ZjN3eGZHc1NvRDJITFhELXNmOUwwS2dlZEZiUkNGdTA3V1pEcVlINjdPcU1KVFhIZ1l4SjFkN3RKNzV2bnpXY3JNekpRNzg40gHkAUFVX3lxTFBJRkVjTHU1RnZKeDNrQV9BdHhfQTFDV2x3M0xjXzUtS3Vaa2RQV01pazJVSDN3bk9qVVNDMGFJT2tXbFY1cTdxM0pzSWQ4bE00eF9pVFVQakZsX20xRnlJM3hnRHZWclVYZ21IOU9JYUVoWWpyT0k4VUxCU3lTTmtuSllYRlNnbXFkelRfazlJSXVVeURKbWI1anZRT1lEWHlDX3ExWjI4YUFyZVZXWnhKeUI2cS0yRlhteWE3YlZXZ29uTld4Z2VxLTdhbC1FQWxoNGc2QXMwOGxBTFdhYWRXSmNyLQ?oc=5",
-          "published": "2026-12-01T14:46:36.000Z"
-        },
-        {
           "tag": "Regulatory",
-          "headline": "RBI to conduct ₹1 trillion overnight VRR auction to meet liquidity needs - Business Standard",
-          "source": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQlJ5R0YyLWVGY2FaMzhwYkhSVDdjd09Lei11WHBlbFh5UmxGcElWU0NNdTByRjBUV05nN0ozTGhla0VXRzd0NHpuRDFXZnZZdWpRZllyamZsaXdGb0NsMXNqU2RPSktLT0E1aW5pSmxBODNLSFNGS2ZUYS1sR1RtWTVCenBEZ05aNjNoakxNR2loa2pRTjJmSnpvckZJXzZmRDFSQmlBazNRVGRjSTdWOXBhbHhfWlRYSWdHQUhtd2RrZ1VPUmhFQktDejNMdXVIRkFBddIB2gFBVV95cUxNOGtRV1JyVnRkNEJKeFlNMV9UNTBkZklXQ1FHd0ZBaWVxUDhvRDhacWN2MFdTempSX1JRaTZuWGJMUzlLWkpYQjRFNVBiVjNHUTBSSGliUG1DYWstRUJNR294TF9rN210RjhMTXE4TmZhV3U2eTV1c0xsSVRZZXU0UlRETXY2QW5NUlhMdmhzYW5oT3RJcVBhc3o4VW9mZ1hPTEpCVk1Hd1BpdHljQzNIWGpWVlo2WEV1VHRYRVExVmgwLUl3Mk5tQlZMMGJYTU9lbEM3S010WkM3QQ?oc=5",
-          "published": "2026-12-01T16:09:53.000Z"
-        },
-        {
-          "tag": "Regulatory",
-          "headline": "RBI scales back special dollar window for oil companies as rupee recovers - Business Standard",
-          "source": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNWtUTU1RRTBrdG5FWEhmT2sxb2hhTmFnZV9ZcHFZZ2NkMUpvOWxUTE8yNjM5VGgyN1kzT096bU8tbkdQUk1BYUJuemFOUWE4MUthOWxsUzBKQ0plRExLQUVuTWs3UVQ2cDRFNDlJT2xMM0pwWXRkSkdTWXJpSFpRZjdFOEFFWHp3TndJWnFhMlBxZlJlSlFpcEFBS1R4MjRRa1BsZml1Zzk5Y2VfNVdQamtndWhmQVlLS25jNWRDQmc4SzFhLXBDLWQ5NGJ1ZmR0NXRtbVZ1b9IB3AFBVV95cUxObzgyN3NpU2Z6ZVJrOU5HeW15YkRxSmJUeF9mTHpRUFdwaUtvSkl4M3ZIeW1QYVBnSW1WY2FYV0ZiOHh3dzJLZWU0b3hPOWxocGkySUt3Y2JNWUp6NWFaakJwQjBBQWhGWExvMWVjWFg4bmtkaHFpZWVITURFTGJ2SXRhNHFLV2pqZmpSRGJ1NklXcGFiR1o0Q1J4V2Q3aE9MXzlGY2o3R3BWWkluZEJPa3V3Q09zdWMxVXU1b0x1LVRRclg4TnZrazlibXV1Qlh5SDVnTXFWUDFucTh2?oc=5",
-          "published": "2026-12-01T14:23:52.000Z"
-        },
-        {
-          "tag": "Regulatory",
-          "headline": "RBI Digital Payments Index rises to 536.85, up over 8% in March 2026 - Business Standard",
-          "source": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWjdvS3JrZ2xLbTFlYlRYOFRNcmJXcURrSXM5TTJYMy1kU2pPdThTRS1jWElIRWJpUFphVE9aRThUdHhoMWVhM1dVOFFVbExyUUEyTUtybThjZm9fc2w2Z0QwVzQ0alZGZ0xxNGtxWHVRVy03WWVNQmNRMndKcVRVMGNlR01YcnRJbEhDRFc3QmlGSkdKVVVwN0phSEladlBEWElvN000NUdCY3FWQWNQSlBmMkZfaV9UWmFKWWx3SGFCckpQd0xDdFdDVWtjUdIB0wFBVV95cUxNNmY0QjZRcnFTc2RmVGJzdXhUYVJaUUoxZGxSc0ktUlpFQ1FqYlVyN2UtcHp0TVdRQW9oTDluejZRdnlVMjNsTUZvUEhzQ040ekd1R3YxTXY0dnhZUXprdFBxWWFqejZvd2txRmIzQTBmUnpoSXpDYjZlckt2M2g0LWVmVG45VTZOU0xwSURsempGVjJBU0lqeUttcUtiWW9Dbm9aRTJuTHc1NHZjT19EcXhMQjExejlVejYtOFR0S3pQNVNUbnh1SmhlcVJmWlpVNVg0?oc=5",
-          "published": "2026-12-01T13:21:05.000Z"
-        },
-        {
-          "tag": "Regulatory",
-          "headline": "RBI asks state-run refiners to source half of dollar needs from state banks - Business Standard",
-          "source": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRTQtUFdETzlSNzk0ZFlfcmw3OVJGbHF6clZic0NyOGF5MzBybTZhRVNxRmhhdl9BR21xYTlwbmlpTXprMEdGYmdrNDhFUWdqVnNja3dMamRRSlRudkczTUZHeDdpczF6cUV6SDlvdWp6ZTBmR1JnODg1Q01jUF80Z2hCSHlUaW1yNzYtaDlocE40T1Rvck1LR0lydlRrdmhuZzJ3LTZINjdfTV95eHNmRlpaWUhtWXBZQThRM0ZUeFIwcVgzbmg2QjNhTWVjMkxnODUyMmZaVGlkTWFkdEJR0gHkAUFVX3lxTE4yQWZ2ZmJ6aExUOTUzNWE2dkFiZTR3dXRVaEw4VWhQelg3b2h3cldZdkpvQUx2eFlsOGMwMDdnMUVQS244WE5KYzYtNEtTWGhWOU93bGg0OWRxZEVsZ3duemk0dVFyV0JkeEoyUTJYY2R0aS1OZjI2ZWVpOGllcWJoeG95cEdqOFY3TVpxQmpFT0lGaTFRLWFQMG9wTGxJaUJ1d3JfYWtvc0VKWUxsMy1xSktEdjdjU3JTdlhETGV3eERFOXk0Y2RIUUp6WGVpZDV5VlZQWEhtNDZiWURIS0tNdThoTg?oc=5",
-          "published": "2026-12-01T07:48:21.000Z"
-        },
-        {
-          "tag": "Regulatory",
-          "headline": "Top economists expect bigger rate hike by RBI in Dec on growth, inflation - Business Standard",
-          "source": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUFREUnFITFBrSFNCODV3d2dwQjRvekV0RWRyNEVLdWplLUpiVkdxWDRWRTlSakVFdWlGbHo0YnhDeW4wRi1xQjQ4WG9JdnBlaVp0dVBmU1hjOHlWWUxLZ0lKZlFVZGQwNU11RnBXbjcxMnVSOGFTM09XbTVESXRicGhQTmJwUmZGXzJnLW5zcWxjYVI4UHdMNlh2aXhWSmozTnV5WTZfUFhhaVNsd2I1UmxWekZSdVNfdERuVDVJN25sdTJaSGlyNl9HQWtfZWx3VjM1QlB30gHbAUFVX3lxTE0wY0hIUmwzUGliWkc0SFZPY1FlLWNUUFBYSWNfSFVOZG5GVjdkWVl1M183ZEl1VWFzNUZWNS1MMUwzWHR1SzlZUnlfUWJMd0U3VVg3aUIzSVNiLVNSRHFVbEw2bjRybF9LZThIa2JDNlN3MHFOVVNoTHprMlNrM3NKVWw3OUxiSVRzZzhSY1MtdWxUOTc4VUpYRV92NEYtVDBkenk5YlNaYWkwQkNNeEExdmE3c1FTYVgxRlFZUEJPWXkycW92QWdrd1Q0NTNBVFZHU0drcWdLZFFfUQ?oc=5",
-          "published": "2026-12-01T07:28:06.000Z"
-        },
-        {
-          "tag": "Regulatory",
-          "headline": "RBI trims record short dollar forward book to $231.38 billion in October - Business Standard",
-          "source": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRXo0VWpWY2NGeF9waldzeThTMTNNSFFTMVQ1d2EzQ2dWWEowZWtqcHJjYlFmSXdZblpnMmh6UGFveEtFQVM3OEQ1aDJCQU9mdGFNekQ2YkNYbm1tT2luOGhBV29WOXMzWURkZTVReEdiRlk1Zi16bnJpVC1TY0RBa3lUZ0Fia2FMYlFLWUNMQzJSdG5fT2pJdVNna2trYU81bllQSkpRQzM2YkF2Vl9ydU1ocEJLTndl0gG-AUFVX3lxTE9yb1FiNS1SYjVXUlB2X1lLTHdlcWtGelVhNFFIclZzTUJDY3o0ZGVUV0ZCSHJ3Tkw1cVBoYldJVnpZaFdndlhmMWRYRlRSajMxQjZqbHZQdFFZM0JzOHptY1Q1TkdnRzZaWnI4ZWJoamRSNXVaRGMtT09mVnNTUFlhaUZiVFBJN09mMXpMdU1HYlpGaTNSYzZZa0dlaE1ZUGdmekZiWWQtZk9WcjFaSXJ3MlBabHhxVXk4YlZXNHc?oc=5",
-          "published": "2026-12-01T06:00:33.000Z"
-        },
-        {
-          "tag": "Regulatory",
-          "headline": "RBI's new on-tap licensing framework for urban co-operative banks: Check eligibility criteria - CNBC TV18",
+          "headline": "RBI proposes interest for early NBFC deposit withdrawals, cuts exit penalties - CNBC TV18",
           "source": "CNBC-TV18",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObW53UmdJVnlidzE5Ukc5cFAxUl8zeVRsaHV1NzdUbzFwT3BZTkJ4RXpzOUZfcFJ5NU44M2N1Nl96ZjFhRVFGYVdGTG1UdUV4dmpEYU5wUUl0bmNjR1pRYXg5Zm1fYksyZ1FzeUhhejkyQzkycFNpU1dhMEVhWmp1b0ZVLXl6UW5OM0lLTFpsN29Nb194MTdFYV8tOE52aTdLcFlNenFkc0w2MldHcVNsZUlIcGtBYUpsYmVSWDV3R3k3XzFvWm01d1UxMWnSAdIBQVVfeXFMT3hXRTNyaXZjYm8yYTEzOUpNcTBNWmNXclBESWcxQ2FySHM0TnNWaFAwekdzczJlNjRVRmZXZzBhTGt3dkNUdllqdlVodXhqc3FKV2o5VHZmZGw0dGk0NzFOV0hQbU1Rb3dHb3k4X19ZWEFWMXE3R25XalJ6OE9CMllXaGlhaHp6ME8yRGNnVTJXbW93QkVkOW9xYU44bzN6TDlWWGRSU054eUFSdlZjREEzUV8zQWlLaHZTWWU4ZjZkZDZXRUFGYzRGSHpabUxoa3dB?oc=5",
-          "published": "2026-12-01T02:10:26.000Z"
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOW5XUHpteWxpeG40QjJ4VUswY054ejBHekdmMld3WXpvT0FUN2R0OWFnMlQ2TTI4a2p3RUtSdi1UWU8zSzZ6cEdLZnYyRFVMS2VyYmhSRVZNb2tGTE1iR1pXVzZWUlRvU0ZfcGJzelFrQWw3Mi1CV1BKVUY1RlQ0RGVodlVOY2hPb2ZIQ2xRbjZBTkdqM1lKS3hobFNQWXpWNWFIdC1naEhmYU1FcEFNSUphcVoyVHJ1YjNVWU50QnVFeHlF0gHEAUFVX3lxTE05bldQem15bGl4bjRCMnhVSzBjTnh6MEd6R2YyV3dZem9PQVQ3ZHQ5YWcyVDZNMjhrandFS1J2LVRZTzNLNnpwR0tmdjJEVUxLZXJiaFJFVk1va0ZMTWJHWldXNlZSVG9TRl9wYnN6UWtBbDcyLUJXUEpVRjVGVDREZWh2VU5jaE9vZkhDbFFuNkFOR2ozWUpLeGhsU1BZelY1YUh0LWdoSGZhTUVwQU1JSmFxWjJUcnViM1VZTnRCdUV4eUU?oc=5",
+          "published": "2026-12-02T17:50:47.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "RBI issues draft on deposit repayment norms for NBFCs, HFCs - The Financial Express",
+          "source": "Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMTJMY21aRzFqM21hUTRXM2c5MUV1UzZNSDZtbzhIMWh1TUd6SHR5Qm9yTHVMUnBpcmlrUm9BcXZpRGdPVnJwaHFSdkctRlhjQzFSRVZrcEJuRlVCSG9iNzhxX3RBSW1IWjhoQ2g1MlJNc2NKanJLTnpfRWVwTFRjTWRIMks1T2VVcEpNS2F1WXFfcV9Ba0VWZnBMeUdEV1JMMlNLb0JiTkFZLUQ1QWZ1TTJhT3BoREdUZnJkblc2UDZJZ2PSAcoBQVVfeXFMUHhMdjRBc3ljdVlmS0lkcnJBVGlFc0NFOGJmS2s2MDh4SGxOanUzSU1Xc0k3NnBWVE1Xbnp1RldTVHNFNEJ2RjIzVElSSTVoS1U4NVotZjdUdG4wTS1wb1JTSkFLRDJaQ2Z0UEZfQ2hldC1jRWowMkMtcldrMnA2SGZHT09hQi1hVzlHc3FuYU5aaEZ5NGZuWkZOeXJQTUVrUkhLSTBiTHRZckYyVzdNSTY2bGZsTHFSRlR3NXZCQzZKVzcyTVUtOG5xUQ?oc=5",
+          "published": "2026-12-02T16:41:14.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "Private banks account for highest share of RBI Ombudsman complaints; NBFC grievances surge 44% - bfsi.economictimes.indiatimes.com",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYS12RlJQSXJVOGxRU1hhTEhVbktFWHdqSzFOWDRVZDhPVmJzSlZoQnVnUkF1c1FwN01kbHBxZmVERHZLT0prUF80bTRRVUFMNUZFRmlFMmx2NHRjUjhHNHRtYkNJa0pVNE94WEpFdlRLSFkzR29pTF81REJkVWFXbDVhSXdxVFh6VjlGVzhfbjFZekxTNkpnYXNVU0dmT01XYXFBYzZWNENVcUMtTVcxSXZrd1NRQ2xpeV8xWnNLV3I4WExLR0p6T01RZVAteXdTMGRLZEpBeVNsUnl2alNCX2paTndwYzBidzFnbmhn0gHuAUFVX3lxTFBhLXZGUlBJclU4bFFTWGFMSFVuS0VYd2pLMU5YNFVkOE9WYnNKVmhCdWdSQXVzUXA3TWRscHFmZUREdktPSmtQXzRtNFFVQUw1RkVGaUUybHY0dGNSOEc0dG1iQ0lrSlU0T3hYSkV2VEtIWTNHb2lMXzVEQmRVYVdsNWFJd3FUWHpWOUZXOF9uMVl6TFM2Smdhc1VTR2ZPTVdhcUFjNlY0Q1VxQy1NVzFJdmt3U1FDbGl5XzFac0tXcjhYTEtHSnpPTVFlUC15d1MwZEtkSkF5U2xSeXZqU0JfalpOd3BjMGJ3MWduaGc?oc=5",
+          "published": "2026-12-02T16:03:16.000Z"
+        },
+        {
+          "tag": "Leadership",
+          "headline": "Bank credit growth outpaces deposit growth by 290 bps: Report - cfo.economictimes.indiatimes.com",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbDMzYzlFMHBsaWg4aXV3Q2hJWkktNkFkejFmTlBXUE5aRWx5a1N5STFiZXJZM0xUcklza2d6bF9DY1pHdWV2TU1JVUU0SkM4cUdrX1d3R01tUW9wVDg1THRRcnZQbmZFUXpWOG9la1dxdlA2Qm0wWnJyMGxhQUhiOENyRzNVRFM5LWdQSzhoNHpVMlhTOEtQNHZxYW04WGlfLWM3WkJmbVVEdGpXQ0kxY3NGZ2d6RXF1TThtQVVabkFOcG9ieVRZZFEySFBxSFdRSFl6cG51Z9IB1wFBVV95cUxNbDMzYzlFMHBsaWg4aXV3Q2hJWkktNkFkejFmTlBXUE5aRWx5a1N5STFiZXJZM0xUcklza2d6bF9DY1pHdWV2TU1JVUU0SkM4cUdrX1d3R01tUW9wVDg1THRRcnZQbmZFUXpWOG9la1dxdlA2Qm0wWnJyMGxhQUhiOENyRzNVRFM5LWdQSzhoNHpVMlhTOEtQNHZxYW04WGlfLWM3WkJmbVVEdGpXQ0kxY3NGZ2d6RXF1TThtQVVabkFOcG9ieVRZZFEySFBxSFdRSFl6cG51Zw?oc=5",
+          "published": "2026-12-02T07:48:03.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "Nearly 9 in 10 complaints processed by RBI were inadmissible in FY26. Here's why - Moneycontrol.com",
+          "source": "Moneycontrol",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR3ZyS0lKbU1lUFhKMEdzZjFCaTJJelhCelg0Uy1KZXN5MTNNbUt4RnZadVlPVnBncEg3TzY1enhqQ21XYXZ5eC1jdExpQ205Rng5dExYSzQ0dWE5cVFBS0NtT1pkSUkxR0F1dTUzTVF0OXRCeTZvcFZUY3MyelI4YjFLQU1YQlBNT2lwd3h6LVlTc0lGY1RtYWoxRThxMTFncERKVHprSXl0U2FwNFQ0d0NfaHVqeWQtVFZIUWN3S0hnZnBpZERXaG9wRUVyQjJ6ZXpWdWQwX2Q3UdIB3wFBVV95cUxPNHViaUx5eTdUQWdSY3Y5VkRnWEN1MWd1LTR5YnJEYjdQYnhzaHJHTWlCbE9oNG9UcWFIYU4wcjRiVks5NFJrNEtvUllxN0wwWUtYU1JlOUt0cVZlUXdnYS1uN3o0UDRQQ1l1ZlBTMGxOMkltSVdORlNIbEJ5cmRNZHpDVFZUanlTTC1tYWJTQ09lTHpEVXExYzhrTmVxQjFSX1gyemtVd01MRGpUeEhXNjlndjFmY0xHX0RUOVFmSnhFWGxCVVhNV25maU5xNl8tZUxzcEJCa0c2dlo5VDB3?oc=5",
+          "published": "2026-12-02T13:41:37.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "RBI MPC meeting: 25 bps or 50 bps — what rate hike may Governor Sanjay Malhotra declare? Check date, time, expectations - Livemint",
+          "source": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOdUVGMi1vYU4yX0lrYjVCeEtxWVNMMjBMTG93YlZIMVl6ZU5fSUFWRFU1b2hIRVUzaUZpdFYyalp5SmNFRmlSeHpUblJoNDZuWjRDSU9MN0JkT1l4MEN6WFc2bGpNdFBtckFodHFrOHZRbU1XM3pfTE01VHZwZHZfQWZiVXB6ZEZabkw2SllPTE5hWVNtT08wN19CRFk1bk1maUdvYm9haTVqT2hIMUF0N3VJSWctaDdEbnQzcVVEcGpiMHJPVjlDSHJQbjRLWmktTHpFUmlucE1mTXdrSkFUbXJXM3FGSlliM29mNU0zZExPTld2RFRqeEFiMW0yREtjVnF6VEJQajJXYjFhOGVwMG1kYXN3UdIBmwJBVV95cUxNeHJMX2VILVJST2JwOU1wQ1poR2RfaXZIcVFweHZ3R0JHMFNndVEzeHhUY1BzR2J1cFJKdHZ2UWJ3ZWlkcS1ONGFDS0dmR0wzaFpielZrMldsMG9JLU9UcFpfUDJmdGhjTXZIMXdSd1REYVhWOW92RjdzZjRxLUJ2bzlkOVQ1RG1fU2w5TGpCeWphOW9wWDFIUmNsNzNEQXY0Y2VYcVhURUtFTEwtdU9CdmJZTEpYV01NVzdXa0hENFNxREpqWExMSGVjS21yUVR1TlF1N3BoclRJdTlkaDRzcnpRRElxa19NRWpMbTdaLTVRNnhqbjFUcFU5WERQUXJuMnJRQkNPNEdrczhMQjR5bkZsbWN6NUhkeEVz?oc=5",
+          "published": "2026-12-02T12:46:01.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "RBI Deputy Governor calls for broader bond market liquidity - The Economic Times",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvU1A3YXdwdkdEeEhvQ1lLLVhhUk9sWUdXUFdDb1F4NjUxRDlnVDFkOUNjdFVjbTBBc09kNmNkRl9UbzkyOFVvbjIxYjFoMVQ3MUNJNGFmOA?oc=5",
+          "published": "2026-12-02T19:52:01.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "Rbi+ucb+licensing | Tag | bfsi - bfsi.economictimes.indiatimes.com",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GNm5VbnBxS0U2OGVQQWRBYmY0a0lnSldPS1JIeDJKQkVVaVVSZFN5bFIzbExBOVQ5UkR3cUNEOFV2bVZteHRVdjd0SDhNaXdRZXZpSzFXZFB5QmRLNVRtczRxVzhaOE12bFRwaVlwRWw?oc=5",
+          "published": "2026-12-02T17:30:09.000Z"
         }
       ],
       "insight": {
         "tag": "Research",
-        "headline": "Axis Bank eyes margin recovery from Q4FY27, ₹1,000 crore in AI-led savings - Business Standard",
+        "headline": "RBI proposes doubling wilful defaulter threshold to ₹50 lakh from April - Livemint",
         "teaser": null,
-        "source": "Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcktlb0VKWFBLZHVRMVB0cndMZGpLOTFEMmR3cDRBcUpVZFdYWTVndG5Ba3o2dXZoaWVzdDA4dzc1ZXlrWkhfVmFfSVFvNW9MQjhxaFdvRzhLc09RRWtRZzZWUmk3S1pQRnNoS0JWMldGWHhLNExyNFZhaUp5bjBTSnAyaXU4ck4wMlhiMUhZMTVoZnRYWEl6bGVNNkttWFdRMFBCSEZtYjZBdHo0Q2NxZVE2RHg2Wi1QSFJrb0JhSVZsNDRPYkxBZW5zRi1tTC1fN1BpZHNB0gHbAUFVX3lxTE5rS2lNSllhc3VVbV9JUm5yckFqcnQ1S2NQdzBCUGZFV2VtQWRXTi1wQXdsTG1IaWFSdW9HbG1SdWRhMEJxMXoxZ1VXZk4yak0tMG4tN3hFOFJEckM4ZHhYRlNLN3I4c2p3NkQ3Qm1zMWlRTjZBUlJ3SzJJNGpZM0F3cHdVUzJabVk5dEhMR0ZoVWVmbjE0NlVsQVNNeldpMWpEWC1ya1UxQTRZSUs1NzZaRFF6WmxMbFl5TW1TOHA0OUdlSThKUDdKT2JVN2E0WjBQcDVBd3NvTWpuVQ?oc=5",
-        "published": "2026-12-01T14:06:16.000Z",
+        "source": "Livemint",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdDdyeUtsWWdUMERVRWdTY2d4LXJ6bEs5Qm9TRmJzZEtjUEpoVHhFMGMweks1MFpPaXBOQTdBb2ZVM0dZekxuVjMzbDFVbk92R1hBemNlcWhLb0kzSk56aVlnY1FHM0RTa1pNeE5HYnFqdnBKc25EZ3ZRbk9fRjlVUG1wbDZFQXVVUzZpTUlsYU9NdkpXN0NMUlRVbFc4RTVLOUZVa1QyUjFGMV9WbXZJdXl30gG3AUFVX3lxTE04OE85X1BvbWM2ajFCZ0pUTGdYT1U0UUFVbm9xZll4b0sxUHktYlhlaTV0Tk1kdkx2ekpNN292ODEwN1kwZ2E4WXlVczVzOU1PbVJkU3d2d080c09WREphejlfNmR4SFkzYU1wTC1ZUHowbUVVQUZXbjJyRlF1aUNoN3JpV1JEbFUyTTEyck5ydGY3cVl5Wmx3R0hVNnh4TXdRTjRXRGlEREhaMjhxVTFhLW96cE1Lcw?oc=5",
+        "published": "2026-12-02T16:24:01.000Z",
         "paywalled": false
       },
       "companyUpdates": [
+        {
+          "company": "State Bank of India",
+          "ticker": "SBIN",
+          "tag": "Transcript",
+          "headline": "Q1 2027 State Bank of India Earnings Call Transcript - GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aN2lram5QdjlHck1ZeXJWRTFSOVczTWlySFJ5dzFxV210SGhta1pMRG9FMnFINXpwSkdpNlpfWTZFSWRsbTU1MFhzOHJDRmp4TlNabUVwSTExX2N0bk1NaV9NalZsU0JaSEtKd3Jidw?oc=5",
+          "published": "2026-12-02T16:23:24.000Z"
+        },
         {
           "company": "Axis Bank",
           "ticker": "AXISBANK",
@@ -404,20 +391,12 @@
           "published": "2026-11-29T15:50:33.000Z"
         },
         {
-          "company": "ICICI Bank",
-          "ticker": "ICICIBANK",
-          "tag": "Transcript",
-          "headline": "Q1 2026 ICICI Bank Ltd Earnings Call Transcript - GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IY3Zidy1uNWVNbWI0aF9yV0pON1B2RUNjRE5wbkVhOTJkNXZ0Z0Y1eFJLTUl4S1pMdnZlWURuaVR0dlpoaHRJS0ZTTGNKNFVDWnM2bEVuNGJRdzFxS3VHbk9wWGNXM1ZzdTViY21Taw?oc=5",
-          "published": "2026-11-26T06:33:56.000Z"
-        },
-        {
-          "company": "State Bank of India",
-          "ticker": "SBIN",
-          "tag": "Transcript",
-          "headline": "Earnings call transcript: State Bank of India Q2 2027 profit rises, stock falls 5% - Investing.com India",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY2hkY3MxbkRqWG5uWlpXdXZicGk3VUlPdWtkOVIxOXhKQll3aW1ZTDJXRnZxcXVRSkZBQzJhbG5SWnNjNlhZbjJWazBZV2V0Ykg1RWdrZG1MbWtJdVFIUTFNcHVBSVJrWEFCN3cyVDV0OUdFZllaVmV4NTJvbHBva3luU1RQMFRtUy04akk4VjBNUVoxMUxhSXdxNWFuRGNkTGRDVXhYMlh3NTI1VFZRa1gteU1YUV9TVjFWTGVydmNDQ0ZZQmNlcTdPY2w2MG4xTnNwT0ZkSQ?oc=5",
-          "published": "2026-11-03T08:00:00.000Z"
+          "company": "Bandhan Bank",
+          "ticker": "BANDHANBNK",
+          "tag": "Presentation",
+          "headline": "Bandhan Bank to host analyst meet at Antique's BFSI Conference - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbkJQZjFnRV9Hc0NTTWpLMGtmdlpyMGdSMG9TSHU3T2prUmJRZWtiV3JneUd0MmNBWXBVbWJESHJTYW1zMTNmSlBsZ3FERExtWGRmQWJyamVVX2kxQXBHZ3NzcXowYXJLUWlLWllkaC1ZZEI5d1c2WGhZblI4U1FHT1lzSnJDWU16aEV3Ynk4WVZmeU5CTHRXVnRkbUUxZEhva2toNzBnM2hOVTNzSnpKNUd3aw?oc=5",
+          "published": "2026-11-30T13:38:05.000Z"
         }
       ]
     }
