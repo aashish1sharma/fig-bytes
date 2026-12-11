@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T15:52:30.316Z",
+  "generatedAt": "2026-12-11T16:59:04.950Z",
   "region": "Asia",
   "title": "Asia FIG Bytes",
   "regionId": "asia",
@@ -30,52 +30,8 @@
     {
       "id": "asset-management",
       "name": "Asset Management",
-      "bullets": [
-        {
-          "tag": "Product",
-          "headline": "Da Cheng’s HKEX Bursa Malaysia Large Cap ETF Lists With 60 Stocks - Newswav",
-          "source": "Newswav",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcnhmNlQ2OWdQQlUyWnFMblhPYVJlanc1Nkc5YWsxd0p1UjdtUHRSNTNGX1NGUFltSzBpMFgyRjBoSmhjU0lsM08tN25pd1FYdkJRVVJreUZoQmRGcjB4M0Z3bzZ0bU4zeTd3RU9Ia3ZrNkNmUm5aSjhRYjVrSGxXMkJ6bWU1ZmdZNGxXLWNNTkZFS1RPY0FIendTbFBabDZHWVFidW0tLXd4dw?oc=5",
-          "published": "2026-12-08T01:15:00.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "Chinaamc Choice Fund - Chinaamc FTSE Hong Kong High Dividend Income ETF (3592.HK) company profile and facts - Yahoo Finance UK",
-          "source": "Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wTUhfelRXOV9OOTZHNm9fNlY5M0tCd09EMG5TRkRFamNLeTlLT1ZTVUNoTEFDTC01UlFnREdFWUZfYXN0Yzg0ZS1Pajc3V29wSVM5emp3WUpJc0xOMGNxVQ?oc=5",
-          "published": "2026-12-07T18:48:10.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "Da Cheng Galaxy HKEX Bursa Malaysia Large Cap ETF Lists on Bursa Malaysia as First ETF to Track a Hong Kong-Malaysia Cross-Market Index a…",
-          "source": "Sin Chew Daily",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tSUFSVHFaWkZxLWs3SVFudXc0NTFxckl2clJlNEVGYmRHcE4xY0taRGRNSERYYnBpT1Z3TUtaWXlxY1llS1NoX2k1SUNsTWZMcGZDMmZ3LXhKcXJ6S2JJX08xRVotRmRmc1E?oc=5",
-          "published": "2026-12-07T16:05:12.000Z"
-        }
-      ],
-      "candidates": [
-        {
-          "tag": "Product",
-          "headline": "Da Cheng’s HKEX Bursa Malaysia Large Cap ETF Lists With 60 Stocks - Newswav",
-          "source": "Newswav",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcnhmNlQ2OWdQQlUyWnFMblhPYVJlanc1Nkc5YWsxd0p1UjdtUHRSNTNGX1NGUFltSzBpMFgyRjBoSmhjU0lsM08tN25pd1FYdkJRVVJreUZoQmRGcjB4M0Z3bzZ0bU4zeTd3RU9Ia3ZrNkNmUm5aSjhRYjVrSGxXMkJ6bWU1ZmdZNGxXLWNNTkZFS1RPY0FIendTbFBabDZHWVFidW0tLXd4dw?oc=5",
-          "published": "2026-12-08T01:15:00.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "Chinaamc Choice Fund - Chinaamc FTSE Hong Kong High Dividend Income ETF (3592.HK) company profile and facts - Yahoo Finance UK",
-          "source": "Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wTUhfelRXOV9OOTZHNm9fNlY5M0tCd09EMG5TRkRFamNLeTlLT1ZTVUNoTEFDTC01UlFnREdFWUZfYXN0Yzg0ZS1Pajc3V29wSVM5emp3WUpJc0xOMGNxVQ?oc=5",
-          "published": "2026-12-07T18:48:10.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "Da Cheng Galaxy HKEX Bursa Malaysia Large Cap ETF Lists on Bursa Malaysia as First ETF to Track a Hong Kong-Malaysia Cross-Market Index a…",
-          "source": "Sin Chew Daily",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tSUFSVHFaWkZxLWs3SVFudXc0NTFxckl2clJlNEVGYmRHcE4xY0taRGRNSERYYnBpT1Z3TUtaWXlxY1llS1NoX2k1SUNsTWZMcGZDMmZ3LXhKcXJ6S2JJX08xRVotRmRmc1E?oc=5",
-          "published": "2026-12-07T16:05:12.000Z"
-        }
-      ],
+      "bullets": [],
+      "candidates": [],
       "insight": null,
       "companyUpdates": [
         {
@@ -90,33 +46,17 @@
           "company": "Fidelity International",
           "ticker": "FIL",
           "tag": "Analyst Report",
-          "headline": "Fidelity All Country Equity Research Enhanced UCITS ETF EUR Acc (FACE.MI) performance history - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14YllpdTJRMTd6NnFULVV4dlhCT1RQMWcwTzJGdDVCOEl6Q1pQTGN5Y0RDZ2c4UTgyUmQ1dElIQjdjNENMV2lqQURRZFVlSVFXTzFKT0xFUXh3dE96Ull1amY4WjB6dw?oc=5",
-          "published": "2026-12-07T09:43:49.000Z"
+          "headline": "Fidelity International launches equity research Ucits ETF - Funds Europe",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdmVlS1JCRGE3ME51a3BsYVdfdGhuTlFHaFVnMENTdnYyanZoaGVVaG9YMzFuM1dKc2Q3eUQtYmhNVDBUQXB2QzlqMVRWSlJjOXIwcWtDN2lzWGducDZhc01nUlVNc1loMFhaTHlSak03WEdaOUQ1U0h4bi1XajRhWUpickZ1TkxyV0lr?oc=5",
+          "published": "2026-11-23T08:00:00.000Z"
         }
       ]
     },
     {
       "id": "wealth-management",
       "name": "Wealth Management",
-      "bullets": [
-        {
-          "tag": "Strategy",
-          "headline": "Hong Kong’s Enhanced Family Office Tax Concession Regime: Passage Of The Amendment Bill Including Expansion Of Qualifying Income - Legal 500",
-          "source": "Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQdktYUDhtNlRJVjlLc2J5QzFEcmR5S0tGSndCUXBKYXExX3JsVDVCSHVFSy1oZnM1Q2xVbmxPLTVuUE5la1ozZ2h0clU4OTdmc245c3paZXlyUEgzNVAzRndZcXZuWkgtTW1tSVllcTBtOGljQm93M3ZfZmN6SDRUeGpSMWhLLWpJZE1aSTdnc3JfZ0pPM2JGMlNUU3U5TEFNTktrUGExTGJCbEtCVEh1OS1Ya0JMdzBOYTU5dllPZ2hlR3VxYllTdFk3aTBkNDVGeXhXVHdWTnYtOS1TcDF0Ny1BTEUzRVYzX2JpQVJoYUtDbkp6MGdGYVJUUXZnRkNMd0Nlc2xaWDdNdw?oc=5",
-          "published": "2026-12-10T08:24:08.000Z"
-        }
-      ],
-      "candidates": [
-        {
-          "tag": "Strategy",
-          "headline": "Hong Kong’s Enhanced Family Office Tax Concession Regime: Passage Of The Amendment Bill Including Expansion Of Qualifying Income - Legal 500",
-          "source": "Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQdktYUDhtNlRJVjlLc2J5QzFEcmR5S0tGSndCUXBKYXExX3JsVDVCSHVFSy1oZnM1Q2xVbmxPLTVuUE5la1ozZ2h0clU4OTdmc245c3paZXlyUEgzNVAzRndZcXZuWkgtTW1tSVllcTBtOGljQm93M3ZfZmN6SDRUeGpSMWhLLWpJZE1aSTdnc3JfZ0pPM2JGMlNUU3U5TEFNTktrUGExTGJCbEtCVEh1OS1Ya0JMdzBOYTU5dllPZ2hlR3VxYllTdFk3aTBkNDVGeXhXVHdWTnYtOS1TcDF0Ny1BTEUzRVYzX2JpQVJoYUtDbkp6MGdGYVJUUXZnRkNMd0Nlc2xaWDdNdw?oc=5",
-          "published": "2026-12-10T08:24:08.000Z"
-        }
-      ],
+      "bullets": [],
+      "candidates": [],
       "insight": {
         "tag": "Research",
         "headline": "Hong Kong, Luxembourg eye closer ties on wealth management, green finance - South China Morning Post",
@@ -140,44 +80,14 @@
     {
       "id": "insurance",
       "name": "Insurance",
-      "bullets": [
-        {
-          "tag": "Product",
-          "headline": "Hong Kong regulator plans platform to close mental health insurance gaps - South China Morning Post",
-          "source": "SCMP",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb0hYWWJqOU43M2k1RU85Z2NnQ1NyTHVGXzFwWGZjWXRKYTE4NmlkWVk0MGpTS01jUkY1ajBZenJ5Zi1jci1vM0hPLVpVbHl2VFhMaGk2djZOWjgySE9oQVVjZm1kOS0yLUtncXU3aFhnbTFvZHVJaEtrUENqV0U2OEptcXgyanlwaGFQaURuN3FkcEtiTXBzMUxfVzd5dnp1UDZGNWFEZXAteW8zNkJXWmd5X3dFNjNRZ0t3RFJRb196anYxS3RhZNIByAFBVV95cUxPV1dtYlJ5TWEtSGw1N2NVTnFWaHN1Q214LXBSYk1KLVRBWTBYSnk2a0RwS05kLXNVOXdYRVZOMEEyZlpzbm9UclZnSUd2MWhjcmltUlRwMWlXTENRcmxqWGZVQUV1SWZSc0Q2Z1h2S1p5RnVLbDdzQ05YemJUSW0zVFJwWmhwU1JlSk42bzlVOWpwaW1FSnY1NTdXOFhuT1lFRHcyM05fV3Yzc0pLU1p5R3pvUVUxdkhwUjhpSEdkOUZKQW9EcW9SUg?oc=5",
-          "published": "2026-12-08T10:15:53.000Z"
-        },
-        {
-          "tag": "Press",
-          "headline": "Non-life insurance buoys China Re's balance sheet - Insurance Asia",
-          "source": "Insurance Asia",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRTY0YmUwQm5NcFJoRFBiYzVzaTlQQkV4NlY3NEpOb2Y3eFNQZkw0TDNPdXBOQ05ZdlhxNVptcWNicGJVMFBTSlpuMzMyQk9mN0lXXzJxSGVVNmlrb2RHTEZPSWVsNWNxU25pMTVMaW1tckJzb25OeF9vbG03OTMtOWVSWVdNZ2p1VUE2cFV2VFFsMU0?oc=5",
-          "published": "2026-12-07T21:30:00.000Z"
-        }
-      ],
-      "candidates": [
-        {
-          "tag": "Product",
-          "headline": "Hong Kong regulator plans platform to close mental health insurance gaps - South China Morning Post",
-          "source": "SCMP",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb0hYWWJqOU43M2k1RU85Z2NnQ1NyTHVGXzFwWGZjWXRKYTE4NmlkWVk0MGpTS01jUkY1ajBZenJ5Zi1jci1vM0hPLVpVbHl2VFhMaGk2djZOWjgySE9oQVVjZm1kOS0yLUtncXU3aFhnbTFvZHVJaEtrUENqV0U2OEptcXgyanlwaGFQaURuN3FkcEtiTXBzMUxfVzd5dnp1UDZGNWFEZXAteW8zNkJXWmd5X3dFNjNRZ0t3RFJRb196anYxS3RhZNIByAFBVV95cUxPV1dtYlJ5TWEtSGw1N2NVTnFWaHN1Q214LXBSYk1KLVRBWTBYSnk2a0RwS05kLXNVOXdYRVZOMEEyZlpzbm9UclZnSUd2MWhjcmltUlRwMWlXTENRcmxqWGZVQUV1SWZSc0Q2Z1h2S1p5RnVLbDdzQ05YemJUSW0zVFJwWmhwU1JlSk42bzlVOWpwaW1FSnY1NTdXOFhuT1lFRHcyM05fV3Yzc0pLU1p5R3pvUVUxdkhwUjhpSEdkOUZKQW9EcW9SUg?oc=5",
-          "published": "2026-12-08T10:15:53.000Z"
-        },
-        {
-          "tag": "Press",
-          "headline": "Non-life insurance buoys China Re's balance sheet - Insurance Asia",
-          "source": "Insurance Asia",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRTY0YmUwQm5NcFJoRFBiYzVzaTlQQkV4NlY3NEpOb2Y3eFNQZkw0TDNPdXBOQ05ZdlhxNVptcWNicGJVMFBTSlpuMzMyQk9mN0lXXzJxSGVVNmlrb2RHTEZPSWVsNWNxU25pMTVMaW1tckJzb25OeF9vbG03OTMtOWVSWVdNZ2p1VUE2cFV2VFFsMU0?oc=5",
-          "published": "2026-12-07T21:30:00.000Z"
-        }
-      ],
+      "bullets": [],
+      "candidates": [],
       "insight": {
         "tag": "Research",
         "headline": "Hong Kong insurers may face mass payouts if costs lead to policy exits: report - South China Morning Post",
         "teaser": null,
         "source": "South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWkNaV0JJcF95UTZRWlZEWlI0cUNVRjc3Y3hVcWlhTDhfVndwUjJSSktvcGpsSjFTUHRZa1lsMHhHZjBjWlpJVTJBM05YMTZXN2d1WWc5X1dfRllKbE1sYktBOWppMW0zU1drOTlUWVl5VGx0MlNkU2pSeHJtb21qZmxOLWV4cFJPYVI2OGpXbkJ5TllYSUduM2RoNkZmVUVWLUk0LXdtbmN4emNsVWVneENSWDNmZXg0ejEzMnpsZjJCanR4T1JDaXowQk9zdkRsTEw4Y25uVHVYdE9GQlZiTXZYcURxRnF5TDg5UXUzYw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYnhzVi1ST25HUnlsdmllc2g2SklFQ3ZWUU05S25saGowaWhPaENBWnNQbDZJYlRCQkF0aHZ4RmVXWXJ2LVFXVnBwRDZWeTNySVlFNkgyN1JfV0RyT3ZCOXJaRkNacHM0UmJQUTBGdWszYmZPQXhPbjVLRGJ2WmYzT25VckptY2lYc3FlckVDZmN6bG40M3Q4X0tLbWUtU21tbTZhSkRQZGlHaFJEMnNYVWdjSF9HSDhrYVBmbmdFcTVBdFpibGtmMVp2c0Z3NDB2bkI4V25NaWtRaEhkdEHSAd4BQVVfeXFMTVJQbzNyMHRBNHhHVFpjZElVM1dJdnNNQ2JQMUlNOGFUQ1V2dm1iTjV5d0haVE53ZEo1eXRsa0tuTmNHNEk5aEpUWTZUVGROSXNmTWVyVUZzUzl2WmI5NXo0RzRrT3pJaThxdHJHd0JfejFvMzlzYkpUUHJqS2RaMjhCNEtzbUR0bjVweE40TjV5dHFORjNuR1YtbXU5N04zY05PMG5uOEFZcDV6Vl8yTnJlZEFfVXV4Wm5TNjU5NFZHSFlyMkZtVXRiV1RCNGU4RkVYcE51N2VjbjI5ZDlR?oc=5",
         "published": "2026-12-09T03:00:17.000Z",
         "paywalled": false
       },
@@ -197,14 +107,6 @@
           "headline": "Prudential Financial (PRU) Q1 2026 Earnings Call Transcript - Fortune",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kczVsUEFHTHlSdW1EWXZSWjdCUzc2R2poRlViLVpEQlBlNUFmckRtYXRPQnJmZWl5SVB6OWlfcmFkLV90eWdLY0dIMWFOdllsbFpQSFdEVWdlUUdFUHBXbzhJMi1fTnR0M1ZKMlE2VU1DNG9x?oc=5",
           "published": "2026-12-03T00:32:46.000Z"
-        },
-        {
-          "company": "Great Eastern",
-          "ticker": "GEL",
-          "tag": "Transcript",
-          "headline": "Earnings call transcript: Great Eastern Shipping posts strong Q2 2026 revenue beat - Investing.com India",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd3M4WkVOTDE3SzZkeUNaaDNBTXVHM1Riam9fRXVydGtrZTFGU3d5SFdqRV9iTE5FTkFLQ2VOQkZiSElSdWp1UURFWUZMbzlsMEw4cDlwSFVQU1dpaGdrWm5remV3RFgzTXpxcFNNNXJNY2Rob2hMYy1RNHlZdTNrd3FNM1FscnRSS2FwVnZOTlJ5RVFOZjhkakZkUFVrU1dMZXBSU04tZVZkcE5VWXpsWTMyNnVvcUxyT3VfSnJSSWNhWHRGdlRkUXN4SUxFTVNkUWtqSExxM2t0Zw?oc=5",
-          "published": "2026-11-11T08:00:00.000Z"
         }
       ]
     },
@@ -228,10 +130,10 @@
         },
         {
           "tag": "Press",
-          "headline": "Fixed Deposit Rates in Singapore [December 2026] - Syfe",
-          "source": "Syfe",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xMzlCNE1nQTNlbTQ0ZFR2OHNKREdqd1hraW91c3dkelhiYU9kSW52S056MHl5SGNkeW42TFVXZDhSemhNSzRVOFVkYV9raWxzTmpzWTlMb3VweUVndjEwZ2FuM1Y4QURyTEdoN0tHS1JpLU0?oc=5",
-          "published": "2026-12-08T07:20:36.000Z"
+          "headline": "HKMA Faster Payment System to link with UnionPay for global payments from Monday - South China Morning Post",
+          "source": "SCMP",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOWJjdnA1SWUtYzBJWldNWERhVUFDRGlyZ3A3SHdQVGlXSGxYQ2owX2w1enBPRjdURGk1cldkWUZkeTlTTWVVLTNqZmw3MTdhNE5sdnB3anNGekd0dnlPcjVyWU5DSVBDSFNwNzVwamNDa0hPRm9qUU1JMnE4YUZEVktoS0t4NVpwTEUwUHNCaUFuTmpKQkUyOGp5UnZOZWJaVEktTzJIMHJjRXQ3SC1r0gGvAUFVX3lxTE1IQnRqMWlnY1lIRjBYUDM2cEFqaTV5TzNBbERta2t0R3JzWmwtTjhsRHV1WnhZeHRWUS1mN2VrcE9XM2lMT2NPTjUyLTJBZUphRUJBNlFpaTQwcHpnZzI2LV95TjZ1Z0d4bEFUczYyR1F5Sm9DVFpObkdtQ3dyRFdjT1dpTGFkWkdPS3N4YVBseGRWME5nd1h2ZGdheF9od2FPVXZ5cEdTVnEtMTBvSm8?oc=5",
+          "published": "2026-12-11T08:19:19.000Z"
         }
       ],
       "candidates": [
@@ -251,10 +153,10 @@
         },
         {
           "tag": "Press",
-          "headline": "Fixed Deposit Rates in Singapore [December 2026] - Syfe",
-          "source": "Syfe",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xMzlCNE1nQTNlbTQ0ZFR2OHNKREdqd1hraW91c3dkelhiYU9kSW52S056MHl5SGNkeW42TFVXZDhSemhNSzRVOFVkYV9raWxzTmpzWTlMb3VweUVndjEwZ2FuM1Y4QURyTEdoN0tHS1JpLU0?oc=5",
-          "published": "2026-12-08T07:20:36.000Z"
+          "headline": "HKMA Faster Payment System to link with UnionPay for global payments from Monday - South China Morning Post",
+          "source": "SCMP",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOWJjdnA1SWUtYzBJWldNWERhVUFDRGlyZ3A3SHdQVGlXSGxYQ2owX2w1enBPRjdURGk1cldkWUZkeTlTTWVVLTNqZmw3MTdhNE5sdnB3anNGekd0dnlPcjVyWU5DSVBDSFNwNzVwamNDa0hPRm9qUU1JMnE4YUZEVktoS0t4NVpwTEUwUHNCaUFuTmpKQkUyOGp5UnZOZWJaVEktTzJIMHJjRXQ3SC1r0gGvAUFVX3lxTE1IQnRqMWlnY1lIRjBYUDM2cEFqaTV5TzNBbERta2t0R3JzWmwtTjhsRHV1WnhZeHRWUS1mN2VrcE9XM2lMT2NPTjUyLTJBZUphRUJBNlFpaTQwcHpnZzI2LV95TjZ1Z0d4bEFUczYyR1F5Sm9DVFpObkdtQ3dyRFdjT1dpTGFkWkdPS3N4YVBseGRWME5nd1h2ZGdheF9od2FPVXZ5cEdTVnEtMTBvSm8?oc=5",
+          "published": "2026-12-11T08:19:19.000Z"
         }
       ],
       "insight": null,
