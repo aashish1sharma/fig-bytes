@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T16:59:04.950Z",
+  "generatedAt": "2026-12-12T15:57:58.375Z",
   "region": "Asia",
   "title": "Asia FIG Bytes",
   "regionId": "asia",
@@ -55,8 +55,24 @@
     {
       "id": "wealth-management",
       "name": "Wealth Management",
-      "bullets": [],
-      "candidates": [],
+      "bullets": [
+        {
+          "tag": "Strategy",
+          "headline": "Hong Kong’s Enhanced Family Office Tax Concession Regime: Passage Of The Amendment Bill Including Expansion Of Qualifying Income - Legal 500",
+          "source": "Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQdktYUDhtNlRJVjlLc2J5QzFEcmR5S0tGSndCUXBKYXExX3JsVDVCSHVFSy1oZnM1Q2xVbmxPLTVuUE5la1ozZ2h0clU4OTdmc245c3paZXlyUEgzNVAzRndZcXZuWkgtTW1tSVllcTBtOGljQm93M3ZfZmN6SDRUeGpSMWhLLWpJZE1aSTdnc3JfZ0pPM2JGMlNUU3U5TEFNTktrUGExTGJCbEtCVEh1OS1Ya0JMdzBOYTU5dllPZ2hlR3VxYllTdFk3aTBkNDVGeXhXVHdWTnYtOS1TcDF0Ny1BTEUzRVYzX2JpQVJoYUtDbkp6MGdGYVJUUXZnRkNMd0Nlc2xaWDdNdw?oc=5",
+          "published": "2026-12-10T08:24:08.000Z"
+        }
+      ],
+      "candidates": [
+        {
+          "tag": "Strategy",
+          "headline": "Hong Kong’s Enhanced Family Office Tax Concession Regime: Passage Of The Amendment Bill Including Expansion Of Qualifying Income - Legal 500",
+          "source": "Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQdktYUDhtNlRJVjlLc2J5QzFEcmR5S0tGSndCUXBKYXExX3JsVDVCSHVFSy1oZnM1Q2xVbmxPLTVuUE5la1ozZ2h0clU4OTdmc245c3paZXlyUEgzNVAzRndZcXZuWkgtTW1tSVllcTBtOGljQm93M3ZfZmN6SDRUeGpSMWhLLWpJZE1aSTdnc3JfZ0pPM2JGMlNUU3U5TEFNTktrUGExTGJCbEtCVEh1OS1Ya0JMdzBOYTU5dllPZ2hlR3VxYllTdFk3aTBkNDVGeXhXVHdWTnYtOS1TcDF0Ny1BTEUzRVYzX2JpQVJoYUtDbkp6MGdGYVJUUXZnRkNMd0Nlc2xaWDdNdw?oc=5",
+          "published": "2026-12-10T08:24:08.000Z"
+        }
+      ],
       "insight": {
         "tag": "Research",
         "headline": "Hong Kong, Luxembourg eye closer ties on wealth management, green finance - South China Morning Post",
@@ -80,8 +96,24 @@
     {
       "id": "insurance",
       "name": "Insurance",
-      "bullets": [],
-      "candidates": [],
+      "bullets": [
+        {
+          "tag": "Earnings",
+          "headline": "Sunlife remains the Philippines’ No. 1 life insurance company for Q3 2026 - Inquirer.net",
+          "source": "Inquirer.net",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYWxWd2o5Y3J1U2Y3ekJmMjVIaFhVRFVScnFabjRKeUtkUnZCSGdCcmZBX1RsQnNrT2ZEOG85Vm43WW1yTV9qdy1DRWZSME4wX3M1M1preEhTUUp4WFp0eVNqRERhUTFwdmJOejM4VGlHR3F0ajRMeTVzdFBIRkUxNzVidmhrclB4TjRyel9nSVdHeUtEUXllVXJxLVVtaTVlMUdLUnFzcHFrbjdI0gGyAUFVX3lxTE1nLVB3RTVRd3dRUjF4d1JZNDlwcmw3eXNBc3F3ckJIZFcxRXY2cFJvRHczNEtycjJ4X2tXdm1lU1hucmtVanh6VXU2dS1WZVlJWk1ieGduVW1valFwQnFyQmF6cVNlSk5jTHZrVmloR2VGWXRlVkE1SjBRdzB6WUtOUHJIM1RwcU94WTNYdnd3SF9KMGhYaVNVTmxDQ3hWMkNVMlA2YS1EeHJRS1ZlMGZQc2c?oc=5",
+          "published": "2026-12-11T06:12:00.000Z"
+        }
+      ],
+      "candidates": [
+        {
+          "tag": "Earnings",
+          "headline": "Sunlife remains the Philippines’ No. 1 life insurance company for Q3 2026 - Inquirer.net",
+          "source": "Inquirer.net",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYWxWd2o5Y3J1U2Y3ekJmMjVIaFhVRFVScnFabjRKeUtkUnZCSGdCcmZBX1RsQnNrT2ZEOG85Vm43WW1yTV9qdy1DRWZSME4wX3M1M1preEhTUUp4WFp0eVNqRERhUTFwdmJOejM4VGlHR3F0ajRMeTVzdFBIRkUxNzVidmhrclB4TjRyel9nSVdHeUtEUXllVXJxLVVtaTVlMUdLUnFzcHFrbjdI0gGyAUFVX3lxTE1nLVB3RTVRd3dRUjF4d1JZNDlwcmw3eXNBc3F3ckJIZFcxRXY2cFJvRHczNEtycjJ4X2tXdm1lU1hucmtVanh6VXU2dS1WZVlJWk1ieGduVW1valFwQnFyQmF6cVNlSk5jTHZrVmloR2VGWXRlVkE1SjBRdzB6WUtOUHJIM1RwcU94WTNYdnd3SF9KMGhYaVNVTmxDQ3hWMkNVMlA2YS1EeHJRS1ZlMGZQc2c?oc=5",
+          "published": "2026-12-11T06:12:00.000Z"
+        }
+      ],
       "insight": {
         "tag": "Research",
         "headline": "Hong Kong insurers may face mass payouts if costs lead to policy exits: report - South China Morning Post",
@@ -123,13 +155,6 @@
         },
         {
           "tag": "Press",
-          "headline": "Deep Sky Secures Green Loan from National Bank of Canada to Advance Carbon Removal Infrastructure - Yahoo Finance Singapore",
-          "source": "Yahoo Finance Singapore",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWmR2TzA5VVJDZV8tUGMzTVBrNFlncVk3bi0xYXktVW80NEg3TkhrX3pLVmFwMEpnTlAyVUg2WDZ3d01rNzR3bmdNaGk1THBsV0xiR28wNlJRZm5UYWxkQThpWmRGeEkxRGt4OHZNTElwTTAxOFdCbVB0SHBiWG5CVmlR?oc=5",
-          "published": "2026-12-09T11:00:00.000Z"
-        },
-        {
-          "tag": "Press",
           "headline": "HKMA Faster Payment System to link with UnionPay for global payments from Monday - South China Morning Post",
           "source": "SCMP",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOWJjdnA1SWUtYzBJWldNWERhVUFDRGlyZ3A3SHdQVGlXSGxYQ2owX2w1enBPRjdURGk1cldkWUZkeTlTTWVVLTNqZmw3MTdhNE5sdnB3anNGekd0dnlPcjVyWU5DSVBDSFNwNzVwamNDa0hPRm9qUU1JMnE4YUZEVktoS0t4NVpwTEUwUHNCaUFuTmpKQkUyOGp5UnZOZWJaVEktTzJIMHJjRXQ3SC1r0gGvAUFVX3lxTE1IQnRqMWlnY1lIRjBYUDM2cEFqaTV5TzNBbERta2t0R3JzWmwtTjhsRHV1WnhZeHRWUS1mN2VrcE9XM2lMT2NPTjUyLTJBZUphRUJBNlFpaTQwcHpnZzI2LV95TjZ1Z0d4bEFUczYyR1F5Sm9DVFpObkdtQ3dyRFdjT1dpTGFkWkdPS3N4YVBseGRWME5nd1h2ZGdheF9od2FPVXZ5cEdTVnEtMTBvSm8?oc=5",
@@ -143,13 +168,6 @@
           "source": "Sydney Times",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORnNaaUItNENtRi12bVNoTGdfelpmeklfdWlubEJROUhGbHhtMFpJd1FONG5SMG13cnVlVm9Xa1BnaFkyQ00zLUtoQ3Vnb3ZVQUFNWHZwZm50SlZ3RzF6ZDRIa0JWeS1hU25TUUJULU9rclpINWhZNEh2UWNyQldYMDN2dWFnSGV3UGlsTUFFdHlYUktIY3ZWRDhOWkJ5c2pGdUpPdllJU2JsbDRyYmowYUxQdUxPLV84VHFUbU9ZVXNwYU1lbS1ucmFwYVVoRWtiN3c?oc=5",
           "published": "2026-12-09T22:06:09.000Z"
-        },
-        {
-          "tag": "Press",
-          "headline": "Deep Sky Secures Green Loan from National Bank of Canada to Advance Carbon Removal Infrastructure - Yahoo Finance Singapore",
-          "source": "Yahoo Finance Singapore",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWmR2TzA5VVJDZV8tUGMzTVBrNFlncVk3bi0xYXktVW80NEg3TkhrX3pLVmFwMEpnTlAyVUg2WDZ3d01rNzR3bmdNaGk1THBsV0xiR28wNlJRZm5UYWxkQThpWmRGeEkxRGt4OHZNTElwTTAxOFdCbVB0SHBiWG5CVmlR?oc=5",
-          "published": "2026-12-09T11:00:00.000Z"
         },
         {
           "tag": "Press",
