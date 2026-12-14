@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T14:53:09.992Z",
+  "generatedAt": "2026-12-14T16:12:35.878Z",
   "region": "India",
   "title": "India FIG Bytes",
   "regionId": "india",
@@ -32,305 +32,34 @@
     {
       "id": "asset-management",
       "name": "Asset Management",
-      "bullets": [
-        {
-          "tag": "Product",
-          "headline": "Mutual Fund Lite faces tax hurdle as industry seeks clarity from CBDT - Business Standard",
-          "source": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVkdqcFNDaVBlc2hwVmF2eFVzekhvNlQzdGdVT21DZ2R2VE4wVXFRX0ltQ1VteGgzWFAxRENKNWFYX0NBaXZnV3pabWg0alI5WjQ5cGRrdGlpd0hJOXhEeXFqN1piWkNwN1NlVUhReUw5NGRyWUF5Z2YtamNsU2ZoVEVEa3kySkNlVTRvVE04S0lLUnZjeURqM3BHQ0M3Qk1QaEhLWDZkeGhKR1BhM0prc0s3dHhmTzB3V1RCVXBaZDVvTnh1V0Z3YVdsRzbSAdIBQVVfeXFMTWRYSXVCMHdkaVpaTmpzNVhVSGZlLWhPd2ZlUlk0Z09LSHNPQm1RcTVJdGZRWmh6eVpWOC11aEc1ajJCSVJOYUg3UU9BakxHYWVSejZuSmVRdWhpWnZseG16WjUtUUhLRzA5T0dBLXZhNXIxZnkzSThwX2Y4S3J4RjdBMkdjS2FtZXVmUVNvSTQtcUVVVXV5RldkdmY4YTd4VWw4X2RKU2dYbHhILVpKVjZNc21nOHBkd0F0V29pSV9hc0tCU0p1RTkzZXF1VW1ZaXhn?oc=5",
-          "published": "2026-12-13T07:59:36.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "New fund offers: 5 mutual funds and 1 SIF will open for subscription this week. Check dates and key detailsME - The Economic Times",
-          "source": "Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPTnpTQUl2QTczeFFWYVN4OG04T3E0bXNkLUVtcjhNYThCWk90cjY0NVc1TjYzYjhIQWRyTUM3OEVQekFRRUNWampESHNoUWpZTGpJNEl5YlB3SVdaMnctdlUtcU1PeTdUOFJZck1DWXlhRUl1WWxzNnF3Wk9kRUd4Y1NLekZKdFhGZFBDNDcyakFjTmVtX3B2a05WQ1hkWWpMR1JMemR0UEtIeDV6TWNaMHgzSW9uTF8xQkdjUXdQMnRvUV8xUGM2dUNzY1BnTkp4STMyS2RBX21BbERkVnhxbEFtYm9IQmhnczM5UXR3akZiMVI1VnpESFRKM0cxOVBpSE9nclFwQ2NQQkpr?oc=5",
-          "published": "2026-12-13T06:18:02.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "HDFC Life Gets IRDAI Approval for ICICI Prudential Mutual Fund to Acquire Up to 9.95% Stake in Six Months - Kotak Neo",
-          "source": "Kotak Neo",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWHRJZ2N6YXFHLTItOFBHVEhRcmpuVzNtRVdSSl9DUkYyWjFlMi1Ra21LY3liT0R4cEhuc3FlLWFLcmlfVHNzOGRHMGtlSmxmWHVrUkxaSWdvYmxpa0pNUWhEa0pMZFlNa3I4V0FSOUphRXJLb1l3LWRvaC1xby15Q253LVdSdlpuNDRFTVAtRVkwODEtWmNBbkg3VjlKZS1sdWtnTzJjWGoxbjd0NHZUS2p4V2R4ZGotbG0yUzV0ZkFUeXNvTjkweEZJNnVVMTBRN3ZUVzZBYmszdW1nd010S0xUTDk?oc=5",
-          "published": "2026-12-13T06:47:03.000Z"
-        }
-      ],
-      "candidates": [
-        {
-          "tag": "Product",
-          "headline": "Mutual Fund Lite faces tax hurdle as industry seeks clarity from CBDT - Business Standard",
-          "source": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVkdqcFNDaVBlc2hwVmF2eFVzekhvNlQzdGdVT21DZ2R2VE4wVXFRX0ltQ1VteGgzWFAxRENKNWFYX0NBaXZnV3pabWg0alI5WjQ5cGRrdGlpd0hJOXhEeXFqN1piWkNwN1NlVUhReUw5NGRyWUF5Z2YtamNsU2ZoVEVEa3kySkNlVTRvVE04S0lLUnZjeURqM3BHQ0M3Qk1QaEhLWDZkeGhKR1BhM0prc0s3dHhmTzB3V1RCVXBaZDVvTnh1V0Z3YVdsRzbSAdIBQVVfeXFMTWRYSXVCMHdkaVpaTmpzNVhVSGZlLWhPd2ZlUlk0Z09LSHNPQm1RcTVJdGZRWmh6eVpWOC11aEc1ajJCSVJOYUg3UU9BakxHYWVSejZuSmVRdWhpWnZseG16WjUtUUhLRzA5T0dBLXZhNXIxZnkzSThwX2Y4S3J4RjdBMkdjS2FtZXVmUVNvSTQtcUVVVXV5RldkdmY4YTd4VWw4X2RKU2dYbHhILVpKVjZNc21nOHBkd0F0V29pSV9hc0tCU0p1RTkzZXF1VW1ZaXhn?oc=5",
-          "published": "2026-12-13T07:59:36.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "New fund offers: 5 mutual funds and 1 SIF will open for subscription this week. Check dates and key detailsME - The Economic Times",
-          "source": "Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPTnpTQUl2QTczeFFWYVN4OG04T3E0bXNkLUVtcjhNYThCWk90cjY0NVc1TjYzYjhIQWRyTUM3OEVQekFRRUNWampESHNoUWpZTGpJNEl5YlB3SVdaMnctdlUtcU1PeTdUOFJZck1DWXlhRUl1WWxzNnF3Wk9kRUd4Y1NLekZKdFhGZFBDNDcyakFjTmVtX3B2a05WQ1hkWWpMR1JMemR0UEtIeDV6TWNaMHgzSW9uTF8xQkdjUXdQMnRvUV8xUGM2dUNzY1BnTkp4STMyS2RBX21BbERkVnhxbEFtYm9IQmhnczM5UXR3akZiMVI1VnpESFRKM0cxOVBpSE9nclFwQ2NQQkpr?oc=5",
-          "published": "2026-12-13T06:18:02.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "HDFC Life Gets IRDAI Approval for ICICI Prudential Mutual Fund to Acquire Up to 9.95% Stake in Six Months - Kotak Neo",
-          "source": "Kotak Neo",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWHRJZ2N6YXFHLTItOFBHVEhRcmpuVzNtRVdSSl9DUkYyWjFlMi1Ra21LY3liT0R4cEhuc3FlLWFLcmlfVHNzOGRHMGtlSmxmWHVrUkxaSWdvYmxpa0pNUWhEa0pMZFlNa3I4V0FSOUphRXJLb1l3LWRvaC1xby15Q253LVdSdlpuNDRFTVAtRVkwODEtWmNBbkg3VjlKZS1sdWtnTzJjWGoxbjd0NHZUS2p4V2R4ZGotbG0yUzV0ZkFUeXNvTjkweEZJNnVVMTBRN3ZUVzZBYmszdW1nd010S0xUTDk?oc=5",
-          "published": "2026-12-13T06:47:03.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning - Livemint",
-          "source": "Livemint",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWx4YTBueUhDTTZMenlSYVRCS2ZtdnZwRlBSNGhnTGtxLWZwelpDckdiT0dMM0p2bkVRT290Smp5bUZ2cDd0a0t3eVBOZm5pc2gtanJzMGExOHZyLXgxZnFWbk44QWJYZWdodDMxQ1ZWd0N6VkVuWXhCOFhtdGtDUnFCWHowaDVFRGZOajJrS2RZZGQ3bl9fWWY4VjNTS3BGcV9oQk9ZSGcwazRUV3lSUWwtdEtWd9IBuwFBVV95cUxOcmdZY0JiTXo4dzhqS1h3ODYwMWoyYWxYMWJveEtIWkFLeXU0S3VoRmo5Q09XVUNvSnNQYV9kS2l0UmYtWU1NZVBWMXpRZlU1QmxNRjM4TWgwSVlHb3N3ZEQwM19FWlRab3BXUk4zMlRLRWh5eVpwaFN1OU9GaERFbWVGRXNXQ0p5UjRaR29BbkdlWWpYN2NLeHlESmpHdC1kdWxBSHZINHdRanRPc0hUc3pUcGw0VUEteDhB?oc=5",
-          "published": "2026-12-13T00:23:40.000Z"
-        },
-        {
-          "tag": "Press",
-          "headline": "10 Mutual Funds Delivered Up to 21.88% SIP Returns Over 15 Years - Myinvestmentideas",
-          "source": "Myinvestmentideas",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWHBwU3NTTE44NmhwVGFtZGtPYjVhVTVSemFrTE4tNnUzazh1eHdTeEV4Wkx3Q1ptUWV6Z1dBbTVSd2V3VnF0cXZIT0RGdTNqcVc1d0xVSmhDWjA0b1lOdWRzSFh3bHE2eG9lekVqbHpCeUtmYktqQWJUTFBJWHBpQjlPMUtoZw?oc=5",
-          "published": "2026-12-13T13:26:31.000Z"
-        },
-        {
-          "tag": "Press",
-          "headline": "National Fittings Limited Receives Scheme Observation Letter From BSE - Multibagg AI",
-          "source": "Multibagg AI",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWGttX1Yzc0F3MWJiTWp5Z2FkNWhjam9ZSnc3YXRCcmlYZHF2dFRzakVleDBwMTVWM0piblBuQjRuQlFfb1ZCWVRxdHZ4QjBBUnEyekJIcFFzUnFIWHBhVVZSZ2Q2Y0lBeER2YTVKNnFDNlVJWGZFTFpNT1RpYktuWTNTV01mX0xSb1BmZUlKS0g5QndLLXc?oc=5",
-          "published": "2026-12-13T01:33:45.000Z"
-        }
-      ],
-      "insight": {
-        "tag": "Research",
-        "headline": "Nifty 50, gold, silver or crypto: Which asset delivered the best returns for SIP investors in 2026? - Livemint",
-        "teaser": null,
-        "source": "Livemint",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeVhkRGQ3U2liWDViRFY0UDlPT0JQYWZOVTdwa2EweDhwQjhYbGlHX0wxb21JUEZmSzFYVkh6NmJNOUFRMTVUZVJnTW9LTjhFbEE0OU01cHhhWGhfT1BINHBYMFVjaWUyeU5yemQwY1BYUGh2dmRMNkh5LU52S09QUGZFSHRoN1pmOC1zWWt1bmhjMWY5Q2REeldlUGt2bFpQYThPZkZ5aW5LTWtORGNKS0RqY3dKMFV5NW5raU1CMW5kRjRlalo4VGx4OHRkRWZXa0lUVUE3N0FPNHNPcE1PUUhZTFgyNnplV0ZZQ0hzN3U1bVNXQnfSAfsBQVVfeXFMTlE4ZEpET3ZIblZseFo0R25yNm1YWlJINEI4M2pjRTRCUUFhemZTRWNMY1MtbzA1N0xGYXA4VklGQ3VmUG15empFVzBqdEZoMm93bmMzV0JuR2R5a2lSWkkwZEt5OE1KMlB2c000U09VWC11T21FUXd1T0lJLTlWM1BFVzBvb1NBOFhUTXJFQ2lsMGxCcDFCZnJvSDh2MThEVVVualdEMzk1Q1FvLWs4aWF2T2puaWxpTl9mZ0MyX0piejN4cTJiMGplcmc0S0llV2ZjZkg3eFYzQ3lscXY3M1lGME1QX0hOb1NMclN4bFo2RUFvYkZrMmI5bDQ?oc=5",
-        "published": "2026-12-12T16:49:16.000Z",
-        "paywalled": false
-      },
-      "companyUpdates": [
-        {
-          "company": "UTI AMC",
-          "ticker": "UTIAMC",
-          "tag": "Presentation",
-          "headline": "UTI AMC schedules analyst meet for November 16, 2026 - scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTkN5d3BudE9weThFaTMwYnF4WkpqSGVfbjFRclo3VVJmZFRSTFAxcVlUU0xVdXIxcnJYSkl6NlBQMkMwOG9RSzNpdkd4OXdMRDFMTkR3bWpGYUxVa24wVmJDMUpVUFlycXBxWVE1Y3FCel81OW5PUUY1aDFCeDdxSVEwaE0xOWZveFhDUUVzQ09aZVZMN1owTTgxTWRoaU1RMUJ2OVVsUQ?oc=5",
-          "published": "2026-11-16T08:00:00.000Z"
-        }
-      ]
+      "bullets": [],
+      "candidates": [],
+      "insight": null,
+      "companyUpdates": []
     },
     {
       "id": "wealth-management",
       "name": "Wealth Management",
       "bullets": [],
       "candidates": [],
-      "insight": {
-        "tag": "Research",
-        "headline": "NAREDCO NextGen Leadership Conclave 2026 Identifies New Capital, Infrastructure and Wealth Management Pathways for India's Real Estate Sect…",
-        "teaser": null,
-        "source": "Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNTDNyTnYzWV9Vd2xGZGg5S3JCLXJpMU01OXJQelhlanN2SkM0NG9HUHRsVmlnWWRQYUtFdXB2VF9qX3pQVzJiTGhTZXI1UDY3QzVsaGRtSnBDdlRHdzMzNUVwb3VrbWswbG9peW9ZUExBRWhpbkJhNmtBczFzYlhndFNCcUI2c0MwUXFIWndEV3lsSElCcVZ3LUU4UG4xVW1Gcm54dG9vWlZZOF82WV9SclRuVjlreHFDVEdGSThjWDh3QWtGSzY0RjZtTnpUTU1BLXRjbUM5S2Zid3F0R2diVHUxRlVXRVBPUGs5YVFmZkZXN1Rvc0pORnRmMWJYcWM0WF9ibVFWMVJWN09aTXpfNjNzYVN4Ynp5WjhFSVZqVHFaaG1MMWRGSDZkNFprYnotZldrTUhaZHc5WWg5bXQtTDl6UdIByAJBVV95cUxOclItbkFpeVlvZzJabUhmeE8wbHZlYnhSSXZRWEI4bzQydmVTdi1qRGE3Y3F3clJLU2lUWEFfcGEtNE1GY080MTM5b0F3Sl9oZjhtam1zeHFWSFlJMm55ZHFTNTNvOVExMjVJRU53c05BS3dpTjVEOC1JS1RzLTJUYzFKYW9ITlVSM1ZPWWtnU3FkNWJUcDhrMU52ZHZMWldnRHVBUVVfbEoyNTNYTXJYYmFkVnF0Rjl2cjNfRGh4U2NkeU1TUjRvRms0UTlTS0ZFYTJCajZmT1RpUlI3aVB6SGJ1SE5faUZiWUV2ajRuT0M4SkZWeWZLTG9DdDREejc2UnhBVXFHb3FLcHZhZnNMaTNmWjVkdmhLbWpMM19BSld0Y3RNdUpyTE96c01SWHZtY3d2c3kyX0YtY05mQ0l2MjVUWVZHV1J3?oc=5",
-        "published": "2026-12-10T08:10:06.000Z",
-        "paywalled": false
-      },
-      "companyUpdates": [
-        {
-          "company": "JM Financial",
-          "ticker": "JMFINANCL",
-          "tag": "Presentation",
-          "headline": "Kolte Patil Developers to host analyst meet with JM Financial on Dec 17 - scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFh2bkc2TmFobm1YRW5VLVdiblJTLWthZUQ3dzlkNnlFX05YbF9sZnJndlgxbEllWC13RkVaV0R3RmJoV2NUWDhUTjQzWUxJekI3RC1Ed05wX05Gb3lLQUs0bENlSTVPazBGQWM0Z1JsWlNsTjdlbDVVRHBUbTBQaWJkbUEyX280U2p3ejBpcnFwVXJfSUtGLTY4Qzc5MzRlN3FUT3FydVpmTnhVMUJNWC1RYnRDWmdN?oc=5",
-          "published": "2026-12-10T12:59:21.000Z"
-        },
-        {
-          "company": "Angel One",
-          "ticker": "ANGELONE",
-          "tag": "Presentation",
-          "headline": "Bajaj Finance Share Price Gains in Intraday on December 8, 2026, Post Investor Day 2026 Presentation - Angel One",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ0ZvR3VWRDcyNHhvcml0a0NhbmZYMjA3QlN6OVA0LUFsVFVVX2RBTDhSR1F0Wl9YU3RFczMxY0lVb3k4QlFmVzR0aVFjVl95cTBxcWRsbk9KT0phN0NKWmlxTUlNaEs1RU1zVDBWYjFjTzZwSTFaLXBxZmtCSy04YjBYb1NvRWZicERKcXRBdVd6MjRnZkJKRFdiU0xiVXh0NnRoNGRGcGdyY2stVk9qZUlmNVdMeEF5bXB2SDBmbkdpQUx3dUpNd2k0bGtNb0U?oc=5",
-          "published": "2026-12-08T06:31:15.000Z"
-        }
-      ]
+      "insight": null,
+      "companyUpdates": []
     },
     {
       "id": "insurance",
       "name": "Insurance",
-      "bullets": [
-        {
-          "tag": "Regulatory",
-          "headline": "IRDAI fines HDFC Ergo ₹2 crore; orders refund of excess premiums to loan customers - Livemint",
-          "source": "Livemint",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTXltd3lNUEVnVmVNZUUzSXUzeTNJWElaMUhfeGQ5QVJ5RklBcU1KRUwyWGh4WGVtMUVteF9kWFVhQnBHRnhmOEdNMjgwNkRzejhoRFZCcElCcmktMVlzOTBfanBiMWV1cXAxanpWQjE2T09NT1YzRFJXZzhFVGNsQXRsZnhaTTk1cUhnWEFwNzkxMmNmTWV0d25oQ1ZMUDdYYm4wYURwYmM1ZGxwTG1oSlhPV2ZQdFo5aEU0QWRSTmhxcTZGaGF6aUhGVGotZ2_SAdQBQVVfeXFMUHViOGJ5YXJMNkdxQmxGMENJc1ZtTW1yajdWMjhRTXFUaWJpSm9YSVl0aG5Zakk1WExWX2dpTUUzdVp5VURNbUYxdVFnNl95MzhPSVdNNG1TX0pJbVo5dW1DZndKbHdZWnlWQXl2TXkzQ0taZlVLdkxmdnBERzQzSGF1bE9FSEttbk9rUm1HMHhkcVN4ZWtUdGoyTzNHOW0xaU9DX1BQejh5eUdXdHNZRjVzRlE3bU92WV92Y3JxZmZzVG9CaHU2ak9KT3ROWHFiUlJ2Mk0?oc=5",
-          "published": "2026-12-13T07:26:09.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "IRDAI clears ICICI Prudential Mutual Fund to acquire up to 9.95% stake in ICICI Lombard - Moneycontrol.com",
-          "source": "Moneycontrol",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbTJNZ2FUVXdNT2tsbjF0MDhKRFdBSVBERkhUSmNJbE9tWjNXY2Y1VHRCTGlLc19sVHhkU0VBb2dGSVlyNXFzQnc4NXpLVTEwN09hWWZUcl9JLW1OYUo3YmtldkdfdGdGX0EtR19uYmQtRGhFNnNERjlITDdCeTlQbUtiQ05qd19Ic2o1bEZJUHVnMzBuaU1DT0w0SzJaWmxrQVJxWUFiN0hlS2hrTElpUlp5emY5RW4tMmZYSXFqS3ZlS0VwaEtvVEpvMFVseVFhYVI3WnI0ZkNxdjlKV3lSY01pOW1qUdIB6wFBVV95cUxOa2pXWGdfQ0FrYkRhTW5pX0xUS0J4UU5keU5hRW5IakdlMmwxNzlvZ045RmFxZ1VJMlN2Rjg3a2Q2SWJ5WFRaOHFES0JjRzJMcGw5OFh2VjIwVmswcldXQlFMdVN2RzM5YmJORTlQRmE2U0RnT05DUFlpMFpHOFNjUlI1eUd4bnRMTEplM0lLNlR4S21kXzVQenJjV090ZVRwRy1paWowMzdaVC1ESy1nS0l6VWNNWENRamY2czk1R0VGanZWSW1SSGpKOXFQaDFPNkMzUF91SjJzS3hhRjEtc3YtRkFwTy1ONkdZ?oc=5",
-          "published": "2026-12-12T15:41:37.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "Families' out-of-pocket health spending decline with health insurance coverage rise in India: NHA Report - Jharkhand State News",
-          "source": "Jharkhand State News",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOR1dBY20yMlR6djRleERZUzhkeWNrOEJrbGVYc1FuOEVHVXJtZS1YOFd3MXlBbjJfNjZzWVJKTlpna2J5SlJ4NnlfRGFmMXJzQ0hPX0NFU3V4UmxGY2I0QUZTalVLaGg4TWdKNHl5LUZzZWtOZGtVWXVnSzRhaFpBM1JPbHBRVGR5V3MyY2NtaVptTndXR3lUUTlNbW4xV3JEbFUzdnVfVkhlMTR2TXBicG1BMHBUSzhZR083SUY1b1BhT1BxbXhrY0hQTGRqNDdRTEd1V3l6VU5DSzdEMzhhT2YtemFaOEhVWXFjdnpldXU?oc=5",
-          "published": "2026-12-13T04:20:45.000Z"
-        }
-      ],
-      "candidates": [
-        {
-          "tag": "Regulatory",
-          "headline": "IRDAI fines HDFC Ergo ₹2 crore; orders refund of excess premiums to loan customers - Livemint",
-          "source": "Livemint",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTXltd3lNUEVnVmVNZUUzSXUzeTNJWElaMUhfeGQ5QVJ5RklBcU1KRUwyWGh4WGVtMUVteF9kWFVhQnBHRnhmOEdNMjgwNkRzejhoRFZCcElCcmktMVlzOTBfanBiMWV1cXAxanpWQjE2T09NT1YzRFJXZzhFVGNsQXRsZnhaTTk1cUhnWEFwNzkxMmNmTWV0d25oQ1ZMUDdYYm4wYURwYmM1ZGxwTG1oSlhPV2ZQdFo5aEU0QWRSTmhxcTZGaGF6aUhGVGotZ2_SAdQBQVVfeXFMUHViOGJ5YXJMNkdxQmxGMENJc1ZtTW1yajdWMjhRTXFUaWJpSm9YSVl0aG5Zakk1WExWX2dpTUUzdVp5VURNbUYxdVFnNl95MzhPSVdNNG1TX0pJbVo5dW1DZndKbHdZWnlWQXl2TXkzQ0taZlVLdkxmdnBERzQzSGF1bE9FSEttbk9rUm1HMHhkcVN4ZWtUdGoyTzNHOW0xaU9DX1BQejh5eUdXdHNZRjVzRlE3bU92WV92Y3JxZmZzVG9CaHU2ak9KT3ROWHFiUlJ2Mk0?oc=5",
-          "published": "2026-12-13T07:26:09.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "IRDAI clears ICICI Prudential Mutual Fund to acquire up to 9.95% stake in ICICI Lombard - Moneycontrol.com",
-          "source": "Moneycontrol",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbTJNZ2FUVXdNT2tsbjF0MDhKRFdBSVBERkhUSmNJbE9tWjNXY2Y1VHRCTGlLc19sVHhkU0VBb2dGSVlyNXFzQnc4NXpLVTEwN09hWWZUcl9JLW1OYUo3YmtldkdfdGdGX0EtR19uYmQtRGhFNnNERjlITDdCeTlQbUtiQ05qd19Ic2o1bEZJUHVnMzBuaU1DT0w0SzJaWmxrQVJxWUFiN0hlS2hrTElpUlp5emY5RW4tMmZYSXFqS3ZlS0VwaEtvVEpvMFVseVFhYVI3WnI0ZkNxdjlKV3lSY01pOW1qUdIB6wFBVV95cUxOa2pXWGdfQ0FrYkRhTW5pX0xUS0J4UU5keU5hRW5IakdlMmwxNzlvZ045RmFxZ1VJMlN2Rjg3a2Q2SWJ5WFRaOHFES0JjRzJMcGw5OFh2VjIwVmswcldXQlFMdVN2RzM5YmJORTlQRmE2U0RnT05DUFlpMFpHOFNjUlI1eUd4bnRMTEplM0lLNlR4S21kXzVQenJjV090ZVRwRy1paWowMzdaVC1ESy1nS0l6VWNNWENRamY2czk1R0VGanZWSW1SSGpKOXFQaDFPNkMzUF91SjJzS3hhRjEtc3YtRkFwTy1ONkdZ?oc=5",
-          "published": "2026-12-12T15:41:37.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "Families' out-of-pocket health spending decline with health insurance coverage rise in India: NHA Report - Jharkhand State News",
-          "source": "Jharkhand State News",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOR1dBY20yMlR6djRleERZUzhkeWNrOEJrbGVYc1FuOEVHVXJtZS1YOFd3MXlBbjJfNjZzWVJKTlpna2J5SlJ4NnlfRGFmMXJzQ0hPX0NFU3V4UmxGY2I0QUZTalVLaGg4TWdKNHl5LUZzZWtOZGtVWXVnSzRhaFpBM1JPbHBRVGR5V3MyY2NtaVptTndXR3lUUTlNbW4xV3JEbFUzdnVfVkhlMTR2TXBicG1BMHBUSzhZR083SUY1b1BhT1BxbXhrY0hQTGRqNDdRTEd1V3l6VU5DSzdEMzhhT2YtemFaOEhVWXFjdnpldXU?oc=5",
-          "published": "2026-12-13T04:20:45.000Z"
-        },
-        {
-          "tag": "Press",
-          "headline": "Primer: ICICI Lombard General Insurance Company (ICICIGI IN) - Dec 2026 - Smartkarma",
-          "source": "Smartkarma",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWGM2WWRlMjBRYW9rV3pJYVROc1hwWGRVNkRCYUhpdGVQMnhucUVPc21tMVhudjlJZGRUYXZYUGdhaTRVYWpFaEp4N2dyUTVpX1hPM0QzS0JJTUx0UnpPdWpTWHZTMzlzREdlQW00OHdWVDRpMU1uSWVfVGN6QWlZZnRpenRCdndDaFJUNHRmcFZWekhacUJpdGF5LTdkMWZ1QlFJV2VEODNpSGR3VW1UOEUwVF9ZM0VXWjcxYTJTTG5xYkZZZ0N5YnBtTDhaZw?oc=5",
-          "published": "2026-12-13T03:57:49.000Z"
-        },
-        {
-          "tag": "Press",
-          "headline": "Multiple states take health insurance marketplaces offline over ‘unusual’ cyber activity - Yahoo",
-          "source": "Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVy1hSDEwSWpqdkZvekc0XzQ5eGRPX2JqOXhuMlIyQk9UWE5HQ09qMVY5WVBnNUQzR19JQUt6MDVsREh2cnUtYkN4VlB2bVZiWEtVWW96cnpoWUlueVhSdkxORGM5ZXJnTGIwLXZiSjU2d215TG1JOHZ4NzBicDNiWThjTmEydF9rc1Q2VFZBX0pRWU1NekFUa2VlU3lNTnJx?oc=5",
-          "published": "2026-12-12T16:32:04.000Z"
-        }
-      ],
-      "insight": {
-        "tag": "Research",
-        "headline": "Canara HSBC Life Insurance appoints former LIC MD Mini Ipe as independent director - ETLegalWorld",
-        "teaser": null,
-        "source": "ETLegalWorld",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQamFYdTU0VHZEZUVsc1NZMnJXNVAyaER1SXNrNnI0bUJFZmVSV3BzbThwMDROS01zNHBMaWk5MGMyVlNHVEZIOS1lQUIzc2FxQnNUN3lKYzJqSEFJb2N5dzhHQnNQRkJ4X2I2Z0NGTFY4MnlQSF91WXgyMWR5THBhUWIxUy15TmRXTU90bXB2cEZCSWVkOEkyR3M2b053Tlc0U1piVGhiT3pBSVA2cVQtUTU1VFJTNUtsMm9DdmJGX29KQmRYZzBVa19zb1phbjk2TkdHamI4STV1Yjc2LW5lRnlaZ1o1b3VkSUktSF90a2LSAfYBQVVfeXFMTk9fXzZxR05EeVNJOVBwTUJlU3o4NURzdzBqTnFhckVMR0t0ZGJqMmM0anVrbjJXUGZ1VWV6STdaTEZ4c1REd1RwWWtvd0hMcjFGVkczckNPdHhOQVBtNUhtekFnaHQ3UzlKU2pONERBbUNWN01FMGc5ZWl3VlRsME95WWtfTTd4WU93cWhIVVMyZUF1RXJ0OTFLd0dOdi1oc2V6RHJGejhmYzFYb1h3RE1BTXoydWRtenJndTVDSUZJM2xCSHBSbExiMzYyMXFYcThpVVozVnJVNWRoTTlLX1g0eGRDdkxkVXZ5Y1IxV2hyYTFqUVd3?oc=5",
-        "published": "2026-12-13T03:56:26.000Z",
-        "paywalled": false
-      },
-      "companyUpdates": [
-        {
-          "company": "General Insurance Corp",
-          "ticker": "GICRE",
-          "tag": "Transcript",
-          "headline": "General Insurance Corporation of India Q1 FY27 Concall: Transcript, Recording & Investor Presentation - Multibagg AI",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUkdDZlY2TDBDTTF2a2xxcmNWVlhJRjZtUkJRb3NoSVYtLXlqZGNUNWdpb2VVUUNBV2tqcElMNG9HSk1VMkFyVS1tdWZicS1KdS11YXhOVXRnN2h0MnZvTlUwQXJyOVhNWTNCU2pWUl9PN05NU0dEZG1iaDV5eGlVRmlvQlZpZWVXY2w0ZTJNZ3o3RTZoNWp6ZVhPZDdJNHE5SzNucURkWVVaZEU?oc=5",
-          "published": "2026-12-01T22:02:58.000Z"
-        }
-      ]
+      "bullets": [],
+      "candidates": [],
+      "insight": null,
+      "companyUpdates": []
     },
     {
       "id": "retail-banking",
       "name": "Retail Banking",
-      "bullets": [
-        {
-          "tag": "Regulatory",
-          "headline": "Bank holidays next week: SBI, HDFC branches will be closed these three days from 14-20 December. Check RBI calendar - Livemint",
-          "source": "Livemint",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPMXlvaE1JbDZlLURRUVJQOXdYYnhwLTc4empDT2p6MVpXOTMyNkZjbnNuVy01aUN6NHpRLWVNdm1IbTRiR05XeFh6a1hjNloyTWNRWTFIMWQ3V21Rd0R6UUF6SWJKeV93VHlOdklydXJRUXhvRWs5dXNyT0xsYzlSRjZNcXowaU9rMEJuWGhDWDN4aUVTbkUwaHBRaHhBc2h3MWdyYXRKXzVPbGtkLW80eW1lRjc2blNrRlJSSFo5d01kTVZYVF9Wcll4dldRTU1FWkIyZDFUYzdyU2RzRUxkanM0VXhQNVJLMUR2eWRGSnQ1LWJKazZ4RVdQUG1EVEXSAYQCQVVfeXFMUFdxdUtlUnpJbHBzNUhmT085Wll2VnM5d1ZEQ0RTRlJEUVBVVTlEQ1JVRWVSdVRYUmhjMjZsMEQwUkFnRU9hbjNudVBxb2RRRnFLMXhIR0NxR0lRdFliQmlKODdoM3ZJRS00VG91MkxGcFh2dEZ5MGp4emo4SHNLaDdablp0OW44d3VUSHdFbHJ4dWhvTmk2N1BmYzV0T0NEd3hMQzZYMzlUMHVwUUwyTWlBMFZ1bElMdUROQzN0Nk1Jbm9qbUhsNzFqNmNBMm1uT0JZMTBzUi1KRHNqOEZmNUU1NEZjWFRxUzBMNEx3TElkMzF3ZGRVS2p0bGY2dVBGMk5UTng?oc=5",
-          "published": "2026-12-13T02:06:15.000Z"
-        },
-        {
-          "tag": "Regulatory",
-          "headline": "RBI's rupee measures dominate Sanjay Malhotra's 2-year governorship - Business Standard",
-          "source": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTF9sNVgzTWVNV0hKTW5IRVlFTzliMUllb181M0cyQzQ5dldycDVLU1BtdDk5MzRBYnVzM3IzN0x5ckVhQW0wS29VWEhydkEzcHd1eng5aUhWQmtyNWZZWEpWazBROGZobGF1eGJtRmxVdkJqdDl2S3hBU1kxTWxxdEt1cVgzTXNWXy0xZWxENW5jNnZBX0tmYnpPSVlfYkczWUZQejh2N1B2U0tYUkJkc0FMWDR2S2d0OTIyaHo4QV9rMUg4dkx4eXdhdHpBelHSAdQBQVVfeXFMTUJKUy1UQjRZVXhSWS1wSjIyYlFhUnJBVjZaSmhlY05TMERJUS1FUUxQUUhfV3JURUQzMzhjUklhbXB4Q1N1ZDJ6VUZOTlNZLXBBclNuV1lTQzRWMjN2WVlIU25OS2R3ZHl5dUpBaUN3TG9lbXRTekRRaGg2cTFudmk0UFZwcW5FVGxfR3B1akMzSlFLYjJ3cFhyaWFEYWxYd0JKQV9lX1EzT1ExdXI3VllsNC1kS1pKbV8xMDA3Rlp4Z3lNOUFCbVdDcVUtcjUwQklJa2g?oc=5",
-          "published": "2026-12-13T10:46:59.000Z"
-        },
-        {
-          "tag": "Regulatory",
-          "headline": "Rbi+bond+buying | Tag | bfsi - bfsi.economictimes.indiatimes.com",
-          "source": "Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpWjRzUW5IcS16V0ZrY3JGTV9pQjV1TnQyWkVzUjRETF92bTBmSjNBQndzNVJibmozUnByR3BiN1pXREJKbGpNbUcyZFZid2d0OGNILVZPVXd1dG1xeUoxQkdndXdpWHNERTF3NDlR?oc=5",
-          "published": "2026-12-12T18:39:29.000Z"
-        }
-      ],
-      "candidates": [
-        {
-          "tag": "Regulatory",
-          "headline": "Bank holidays next week: SBI, HDFC branches will be closed these three days from 14-20 December. Check RBI calendar - Livemint",
-          "source": "Livemint",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPMXlvaE1JbDZlLURRUVJQOXdYYnhwLTc4empDT2p6MVpXOTMyNkZjbnNuVy01aUN6NHpRLWVNdm1IbTRiR05XeFh6a1hjNloyTWNRWTFIMWQ3V21Rd0R6UUF6SWJKeV93VHlOdklydXJRUXhvRWs5dXNyT0xsYzlSRjZNcXowaU9rMEJuWGhDWDN4aUVTbkUwaHBRaHhBc2h3MWdyYXRKXzVPbGtkLW80eW1lRjc2blNrRlJSSFo5d01kTVZYVF9Wcll4dldRTU1FWkIyZDFUYzdyU2RzRUxkanM0VXhQNVJLMUR2eWRGSnQ1LWJKazZ4RVdQUG1EVEXSAYQCQVVfeXFMUFdxdUtlUnpJbHBzNUhmT085Wll2VnM5d1ZEQ0RTRlJEUVBVVTlEQ1JVRWVSdVRYUmhjMjZsMEQwUkFnRU9hbjNudVBxb2RRRnFLMXhIR0NxR0lRdFliQmlKODdoM3ZJRS00VG91MkxGcFh2dEZ5MGp4emo4SHNLaDdablp0OW44d3VUSHdFbHJ4dWhvTmk2N1BmYzV0T0NEd3hMQzZYMzlUMHVwUUwyTWlBMFZ1bElMdUROQzN0Nk1Jbm9qbUhsNzFqNmNBMm1uT0JZMTBzUi1KRHNqOEZmNUU1NEZjWFRxUzBMNEx3TElkMzF3ZGRVS2p0bGY2dVBGMk5UTng?oc=5",
-          "published": "2026-12-13T02:06:15.000Z"
-        },
-        {
-          "tag": "Regulatory",
-          "headline": "RBI's rupee measures dominate Sanjay Malhotra's 2-year governorship - Business Standard",
-          "source": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTF9sNVgzTWVNV0hKTW5IRVlFTzliMUllb181M0cyQzQ5dldycDVLU1BtdDk5MzRBYnVzM3IzN0x5ckVhQW0wS29VWEhydkEzcHd1eng5aUhWQmtyNWZZWEpWazBROGZobGF1eGJtRmxVdkJqdDl2S3hBU1kxTWxxdEt1cVgzTXNWXy0xZWxENW5jNnZBX0tmYnpPSVlfYkczWUZQejh2N1B2U0tYUkJkc0FMWDR2S2d0OTIyaHo4QV9rMUg4dkx4eXdhdHpBelHSAdQBQVVfeXFMTUJKUy1UQjRZVXhSWS1wSjIyYlFhUnJBVjZaSmhlY05TMERJUS1FUUxQUUhfV3JURUQzMzhjUklhbXB4Q1N1ZDJ6VUZOTlNZLXBBclNuV1lTQzRWMjN2WVlIU25OS2R3ZHl5dUpBaUN3TG9lbXRTekRRaGg2cTFudmk0UFZwcW5FVGxfR3B1akMzSlFLYjJ3cFhyaWFEYWxYd0JKQV9lX1EzT1ExdXI3VllsNC1kS1pKbV8xMDA3Rlp4Z3lNOUFCbVdDcVUtcjUwQklJa2g?oc=5",
-          "published": "2026-12-13T10:46:59.000Z"
-        },
-        {
-          "tag": "Regulatory",
-          "headline": "Rbi+bond+buying | Tag | bfsi - bfsi.economictimes.indiatimes.com",
-          "source": "Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpWjRzUW5IcS16V0ZrY3JGTV9pQjV1TnQyWkVzUjRETF92bTBmSjNBQndzNVJibmozUnByR3BiN1pXREJKbGpNbUcyZFZid2d0OGNILVZPVXd1dG1xeUoxQkdndXdpWHNERTF3NDlR?oc=5",
-          "published": "2026-12-12T18:39:29.000Z"
-        },
-        {
-          "tag": "Press",
-          "headline": "Shriram Finance raises fixed deposit rates by up to 40 basis points - CNBC TV18",
-          "source": "CNBC-TV18",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNazAwNHp3UlVRTVV1TFBtMUVnY2dpSWphaGUtUHNpcTgtN0xxdVdBZkVCbnJUSDdWSUJsS0hIYTRyTnN6Rm1henRISzlXREU1b3Z1UkU4NTBramlYYTRxRGlvbXlzOE9JWE9wQ3ZKN1VmTkJLZXB6MzFOMTNHa1VaMFhEQ3UwdkdBV3RJQWlNNXFrNjBla3ZUOXJoUDlISFdFaDFmX25FWHlBWDJfdVE3WnVhNGxqOEtGWFJXYzFWY9IBxAFBVV95cUxPbWJNVlhseFJOdEp4LWNCcWplYTE2VE9rblNNN3J1czd1bW5VSTlNQTJ0U2ZhMml6ZWprRDRDUmdqallONXpndVpLak11c2N3eE1hOXJ4RkFUMk8zRWlrczVvbGxWeWJheklraGc5d2RfckVNRTk3dUJaWGJwTXN6N2VPSC1fMnhwUFdxUHh6Vi01dUlOM3h1VERBOUdxMVA5ck11Vzdjcm1GR0pqWXdoQVJOWHNHdjRmQnpkdm5ER0dpY01H?oc=5",
-          "published": "2026-12-13T13:18:17.000Z"
-        },
-        {
-          "tag": "Press",
-          "headline": "Gold loan repayment trouble? How borrowers can save jewellery from auction: Part-payment, settlement among 7 ways - Livemint",
-          "source": "Livemint",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPXzVlVmFPZlFYNl8yYTRRTmtOd0FQVGdPOG5samc2d2pLNUZYVVlKMmFKZV9vaHU2Mk50UzRkSngzT2k0NE9BdzFBbmlBSGlLZGwxV2k1cDFmMXg4UWFDNkFiR0ctbTFRSDFpUVB4YWgzSXd5Y0VWT21pa2RnLXdtYUZVXzdSb0ktdmhEU080cXFrRXBXaXVWdGM4SjZKeFZOaEpiNGdwX0pEcVVuaEJxUzBSZDQwdHMtNTBuck5RVzJYSGNESXFvUVlUcHl6OE9mdUxRdzk5MTFiUGhzYzBoNFpYaVFrNXFDcElGbjRPM0JJTjDSAfgBQVVfeXFMUEVSN2VFQzFlWnN4RnlUenhuS1lZQmJIU1JKcnVxUWJka3g3eEd3eGJBbHBmbkJBUlkxMUxreG8xc1ZGTmtjeHZHbGdZVmF5Nk85QmFaUW1CSEhlNlJqSE9oN1JDNGFLT3lNY2pNNTc4ekgzWGo0SnoyVExqeUVWYVlRZWVNSnNaX3BmdUhEOUQ3SnNJU3JTNUc0SmM2cnM2TlktT3ktUWtmc1BpZXZRVk5mX2QzRkF1MklwWWxtaFBLVEJZME9XTXZwdU9WenVlLTBFaW04VFBXRmlXVUZqR0FsRmYzLXp0VlYtYTlDUllDTVMtM01vWHM?oc=5",
-          "published": "2026-12-13T14:13:56.000Z"
-        },
-        {
-          "tag": "Press",
-          "headline": "India's 10-year G-sec yield may ease to 7.1% by December-end, 6.75-7% by March 2027: SBI - The Economic Times",
-          "source": "Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPM1FXRF9EUmlCdEhQZHBtdkRCU3NBRGs2WTJiLXhNbzNwaEtOMzh1U1hIbDlfOWY1WUljTlIxUGRIalFEWUFOclFhOWpCWktlX1lHWS1HbmZHY29mdVUtNXhhRjE1Z0NEcklHT0NxMGR0V3VMcFhmTUpsVUl3ajJhcUpYajhNY3BLVjNMTmttUlRuT2hTUG8yRkc3alNmdzk3emRNOU82a01RUlc0ZGZVOVBkeVdMX2w4Y1NDWXBIZk9qeHA5dnlldTN1Zi1Zb04tVjhNN09OTDdWamVHSXpab29jVU9tRDUwcmN2cGVDdXpkVEVKclZhcGtMU1J5Y2F2T3hFei0wR0dwSVN3NnFKNmdwR2xXMVRSSUhXYk1GRE9sMnFqREswN3lHYTRTQjVyd0tET08yV0lLN1oxanBEc1NlY2x4Nllrc09vVVJMc9IB6wFBVV95cUxPc19idk9Hd0NqYzFQeC1BUGZ2dzF6R0JNeXNGa2E1R25VWFJObk8wWEVpWGJaTmUyR3dnLXlBZzFGa3B3V2REMElYUFlldm5rV1BRWFNXQnhsbVoyQmhaN2c3ZmJBUDA0bW9GNzRIU2pneFNlWHFKVHVBd3F1dldQX0pab2ZIVW53VmRKNDJMSUZwRE9leW9QUnB5V1RXUXhKNzVNYWJEdHhKTC1OdmtrNnpWSTktYWJ3WlBlczdBc1hiMGVyVDBNdnJIQTB2OGNIMVRyRktRWnAtcnRHcmhPRTlINW5uVW1WaGlJ?oc=5",
-          "published": "2026-12-13T06:01:25.000Z"
-        },
-        {
-          "tag": "Press",
-          "headline": "Bank holidays this week: SBI, HDFC, ICICI, PNB & others to remain shut for 2 days; check city-wise list - ET Now",
-          "source": "ET Now",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOODJuOTR2eElVMmlxMTR5eWJQNk50Q0tkeURCU3N4N1BVVlFlN1I2VmVveFJKNjlBckxrdzRFZnpZc0JFUERNSFFOVlNoYk42bTY2MU95NkowSmNXZkd6dEsxVmI1X2xXRnA0VnBYbG1pamNfZ19QVHozandGVXBqeVp0cXB1MGdlSXFLV0VvaExQel8wU0hKTHBBYU44c29WeTdzRXoyVTZ5UnozSUlEWFRKSUp6RUlIS0dDaW1nOXBTczQ1dWtKbDJTbXR2RWRaNzM4ZGxJdWQ1SUhOOHRycVpFbXVpaTNZR01XWGd30gHzAUFVX3lxTE10aEt6dUVCbGplSUpHUGJaMEQ4Sk5NSE41RXpqWW1jRjZYOVRzbmVmazJtTFR3X2E3bnpUeVFyR1R5VnA3REUxeE56S0VodWlzazJaaHV4azNURmt1aExDOGo1Tll5cGRYX1BGQzZ5cnFJRTBFNjl6Y3Q0R0doUHNYMXBDeEZBUTE2YVhpZ1hPcDN5alh0SnVlZ25OdnlDbE1oOU5lbjR0MUFDdWtnWXhIRHhyOUM5NHNRd3lHWUJwLTA5a0VNWDhYZzRXNEFzQl8tX1E4ck5QUHN4eWFsSFNXRldUMEpKTUg1TWRDT0VMMGFfOA?oc=5",
-          "published": "2026-12-13T06:23:20.000Z"
-        }
-      ],
-      "insight": {
-        "tag": "Premium",
-        "headline": "HDFC Bank senior executive Rakesh Singh resigns after a 15-year stint - The Morning Context",
-        "teaser": null,
-        "source": "The Morning Context",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN3AwZlloaUFPMW1FVVVOTFBKdHkxY3ZaeHJDM0VhdGJsUUwxNHhKTW1VYkhMSjY1bHd2SzViSjZ6R2ZuSWwweG5YaDhWeVFzWXZJOFJGc0Nha2xaT3lTNU9ueThRN2pYLXFaeXk2TzdwUEwxdk5IbHJkUHh0SURySVBHWUpRU0tlZFhfQVdjak4zZTloRFB2TDBTc0xYSERvQVE0YWhiaTJHTkZ4?oc=5",
-        "published": "2026-12-08T11:20:15.000Z",
-        "paywalled": true
-      },
-      "companyUpdates": [
-        {
-          "company": "Axis Bank",
-          "ticker": "AXISBANK",
-          "tag": "Presentation",
-          "headline": "Axis Bank (NSE:AXISBANK) Releases Investor Presentation from November 2026 Analyst and Institutional Investor Meet - Ka…",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdHNKMUEzbnRZUTRQRzN1cUZIckxMcVd2TTZvaW1HVk5sOExSWEJRcXJHZnVUSzdFLXVwcGkyWWhMTG5sZWxFSVhDeW40VGZCbkN3d0pHUzdiLXhzYm1ORWU2SS1PcnY3dUtfVER1LUhKTGVIQXFjbHdTTm5qR2dXQ2Y2LXZucXVwcW5mdTNmWVp0Snh1YzNZU3lHM2xWNGFUSGJuWlQ1Zi12R1dhOTdDLVlQNE04NkdrRGlaWTN4S25BbmNFYWZXVjJQQi0weWRXYTUyMWUzdC1Eb2N1YkF2eXRMZTI0ckFKOGhjU19TMA?oc=5",
-          "published": "2026-11-30T08:00:00.000Z"
-        }
-      ]
+      "bullets": [],
+      "candidates": [],
+      "insight": null,
+      "companyUpdates": []
     }
   ]
 }

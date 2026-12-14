@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T14:53:47.828Z",
+  "generatedAt": "2026-12-14T16:23:52.342Z",
   "region": "Asia",
   "title": "Asia FIG Bytes",
   "regionId": "asia",
@@ -33,148 +33,29 @@
       "bullets": [],
       "candidates": [],
       "insight": null,
-      "companyUpdates": [
-        {
-          "company": "Schroders",
-          "ticker": "SDR",
-          "tag": "Transcript",
-          "headline": "Earnings call transcript: Schroders European Real Estate H2 2026 NAV falls as sales progress - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZktUVWpHREw4Y0pNWWFXTnZ5ejF1OXBMeDNhU09YZmM5TkJvX0w3bkQtcnFfem9uZGlmUUdVaWNYUDRhRHN0TkZpdV9neG5mM1JCSFFVMV9mWXJFcnl4MVM4dzN6WXNwNWtpSEMyenN6YzVKUFREdFZsa0piaDJodXNKX3FUQXNUWEtvcW1WYUx1Q1pGMkxrMEN3ZFgxOUN3SVNYb0JBWnBEX0FDaEpuZ1M5QXVSSXc2Tzl4RFF1TjVRZHRXTVBpbEJPQlpFbVpjOVNEUHhjM1p6UENwREkyNg?oc=5",
-          "published": "2026-12-04T09:55:39.000Z"
-        },
-        {
-          "company": "Fidelity International",
-          "ticker": "FIL",
-          "tag": "Analyst Report",
-          "headline": "Fidelity International launches equity research Ucits ETF - Funds Europe",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdmVlS1JCRGE3ME51a3BsYVdfdGhuTlFHaFVnMENTdnYyanZoaGVVaG9YMzFuM1dKc2Q3eUQtYmhNVDBUQXB2QzlqMVRWSlJjOXIwcWtDN2lzWGducDZhc01nUlVNc1loMFhaTHlSak03WEdaOUQ1U0h4bi1XajRhWUpickZ1TkxyV0lr?oc=5",
-          "published": "2026-11-23T08:00:00.000Z"
-        }
-      ]
+      "companyUpdates": []
     },
     {
       "id": "wealth-management",
       "name": "Wealth Management",
       "bullets": [],
       "candidates": [],
-      "insight": {
-        "tag": "Research",
-        "headline": "Hong Kong, Luxembourg eye closer ties on wealth management, green finance - South China Morning Post",
-        "teaser": null,
-        "source": "South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa0RBV0x0d0R5YnJxU3MyWjVpYUt5VnZBb2QxMUc2ekdmQkFETGJfZEwzcGlRTDIzSGJsRUczRHd0SDkwQXpaazE0TENJdVVYdVZNenMtOXFVN09teHhPa3A1X1g2dXc4dENzTzd3dENQV1luaC16VnQ4S2JtU001OE9YcXpWdjc1MTZHWk9mVTQzUHRHNFJ6SzVsZ1lHbzk5TjJkRGNtLVlNdUIySlNMaDliRlZlajd1a3FjdkNDQTBJUWtTcS1yMdIByAFBVV95cUxQTW9Vb0pVaVJyeTZrdDA0NEo5cTFJQm1yam1ocm5ud3ByaUd2Q3JZYWdBNzdUN1R1cmFjTGNOMzQta1AydmhES00wZ0JWeVBxeG92T2gtYkhVcExNMmdEN1ZDaVJ4NmR1c3d0QTNmZ3ZZbG96T25EVzEtZlZVTmVaV1VzZGJkVi0yeThaTndnRk54N0VSbC02eFR2UGMyTVpBdFFvRk4xMi1HdnNzckRzSXl3VWp2NGt2enVSTHdrSWFOcHZQdXJMeg?oc=5",
-        "published": "2026-12-07T11:24:32.000Z",
-        "paywalled": false
-      },
-      "companyUpdates": [
-        {
-          "company": "UBS Group",
-          "ticker": "UBS",
-          "tag": "Transcript",
-          "headline": "Transcript : AT&T Inc. Presents at UBS Global Media and Communications Conference, Dec-08-2026 08 - www.marketscreener.…",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZXBEcDRWRFNIYUtJS1VQeGZoanRtM0cxSzB2RVBGMy1vb0lVZFRQbEhtek5YRFBuSkpxVVNIcVRWY29adjA2a2dOQm92ajdDX2ZjWW9EUW01c2x4RW83Ymg5RmdabzNrSW53R25mbEQ0blVXX3BkVHloQnRHVko0cmFScWcxNVhrZmcxWXNtRFlLYjR1bXU5UUctVEVPOUhKdGs4dE5xeFhHZ2liQXlELXd2ZGVBNjhHb1JrdVRiMURCSGx0NW50UGJKTVQtUURaU2RBeF9vaVBFSFFGREtmQWNETQ?oc=5",
-          "published": "2026-12-08T14:20:15.000Z"
-        }
-      ]
+      "insight": null,
+      "companyUpdates": []
     },
     {
       "id": "insurance",
       "name": "Insurance",
-      "bullets": [
-        {
-          "tag": "Earnings",
-          "headline": "BUSINESS HEADLINES (Sunday, December 13, 2026)\nSubscribe to the paper: https://philstarsubscribe.com/\n\nDOF, JICA sign P40 billion loan de…",
-          "source": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRkNtekRYUUxtOG5rS1pvT0l1aXBUWnZXSnN5MWNmakQ3c0xGU2E5RkxJbUNNNjRJYjZTbmpfQ2RiUU9IR19LeW9GVlhpcDB3dWdXM204dXdkVGZDbFBqajVGdUtPZmRBSVh4VXdZQTVROGdia0M2OHRsMDJwalpuNjBQQnBmTW9LalFmbjJCbl9oeEtQcFVpcjNOczgwb0tVLVBPU2p6eTNQMnBfOUtreHpUbHNjbTlLVEVDclBKMENXQnI1SEVOeTJ5OU94WnVEQmJyRnRQV0l1ZWg5?oc=5",
-          "published": "2026-12-13T00:55:29.000Z"
-        },
-        {
-          "tag": "Earnings",
-          "headline": "Sunlife remains the Philippines’ No. 1 life insurance company for Q3 2026 - Inquirer.net",
-          "source": "Inquirer.net",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYWxWd2o5Y3J1U2Y3ekJmMjVIaFhVRFVScnFabjRKeUtkUnZCSGdCcmZBX1RsQnNrT2ZEOG85Vm43WW1yTV9qdy1DRWZSME4wX3M1M1preEhTUUp4WFp0eVNqRERhUTFwdmJOejM4VGlHR3F0ajRMeTVzdFBIRkUxNzVidmhrclB4TjRyel9nSVdHeUtEUXllVXJxLVVtaTVlMUdLUnFzcHFrbjdI0gGyAUFVX3lxTE1nLVB3RTVRd3dRUjF4d1JZNDlwcmw3eXNBc3F3ckJIZFcxRXY2cFJvRHczNEtycjJ4X2tXdm1lU1hucmtVanh6VXU2dS1WZVlJWk1ieGduVW1valFwQnFyQmF6cVNlSk5jTHZrVmloR2VGWXRlVkE1SjBRdzB6WUtOUHJIM1RwcU94WTNYdnd3SF9KMGhYaVNVTmxDQ3hWMkNVMlA2YS1EeHJRS1ZlMGZQc2c?oc=5",
-          "published": "2026-12-11T06:12:00.000Z"
-        }
-      ],
-      "candidates": [
-        {
-          "tag": "Earnings",
-          "headline": "BUSINESS HEADLINES (Sunday, December 13, 2026)\nSubscribe to the paper: https://philstarsubscribe.com/\n\nDOF, JICA sign P40 billion loan de…",
-          "source": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRkNtekRYUUxtOG5rS1pvT0l1aXBUWnZXSnN5MWNmakQ3c0xGU2E5RkxJbUNNNjRJYjZTbmpfQ2RiUU9IR19LeW9GVlhpcDB3dWdXM204dXdkVGZDbFBqajVGdUtPZmRBSVh4VXdZQTVROGdia0M2OHRsMDJwalpuNjBQQnBmTW9LalFmbjJCbl9oeEtQcFVpcjNOczgwb0tVLVBPU2p6eTNQMnBfOUtreHpUbHNjbTlLVEVDclBKMENXQnI1SEVOeTJ5OU94WnVEQmJyRnRQV0l1ZWg5?oc=5",
-          "published": "2026-12-13T00:55:29.000Z"
-        },
-        {
-          "tag": "Earnings",
-          "headline": "Sunlife remains the Philippines’ No. 1 life insurance company for Q3 2026 - Inquirer.net",
-          "source": "Inquirer.net",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYWxWd2o5Y3J1U2Y3ekJmMjVIaFhVRFVScnFabjRKeUtkUnZCSGdCcmZBX1RsQnNrT2ZEOG85Vm43WW1yTV9qdy1DRWZSME4wX3M1M1preEhTUUp4WFp0eVNqRERhUTFwdmJOejM4VGlHR3F0ajRMeTVzdFBIRkUxNzVidmhrclB4TjRyel9nSVdHeUtEUXllVXJxLVVtaTVlMUdLUnFzcHFrbjdI0gGyAUFVX3lxTE1nLVB3RTVRd3dRUjF4d1JZNDlwcmw3eXNBc3F3ckJIZFcxRXY2cFJvRHczNEtycjJ4X2tXdm1lU1hucmtVanh6VXU2dS1WZVlJWk1ieGduVW1valFwQnFyQmF6cVNlSk5jTHZrVmloR2VGWXRlVkE1SjBRdzB6WUtOUHJIM1RwcU94WTNYdnd3SF9KMGhYaVNVTmxDQ3hWMkNVMlA2YS1EeHJRS1ZlMGZQc2c?oc=5",
-          "published": "2026-12-11T06:12:00.000Z"
-        }
-      ],
-      "insight": {
-        "tag": "Research",
-        "headline": "Hong Kong insurers may face mass payouts if costs lead to policy exits: report - South China Morning Post",
-        "teaser": null,
-        "source": "South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYnhzVi1ST25HUnlsdmllc2g2SklFQ3ZWUU05S25saGowaWhPaENBWnNQbDZJYlRCQkF0aHZ4RmVXWXJ2LVFXVnBwRDZWeTNySVlFNkgyN1JfV0RyT3ZCOXJaRkNacHM0UmJQUTBGdWszYmZPQXhPbjVLRGJ2WmYzT25VckptY2lYc3FlckVDZmN6bG40M3Q4X0tLbWUtU21tbTZhSkRQZGlHaFJEMnNYVWdjSF9HSDhrYVBmbmdFcTVBdFpibGtmMVp2c0Z3NDB2bkI4V25NaWtRaEhkdEHSAd4BQVVfeXFMTVJQbzNyMHRBNHhHVFpjZElVM1dJdnNNQ2JQMUlNOGFUQ1V2dm1iTjV5d0haVE53ZEo1eXRsa0tuTmNHNEk5aEpUWTZUVGROSXNmTWVyVUZzUzl2WmI5NXo0RzRrT3pJaThxdHJHd0JfejFvMzlzYkpUUHJqS2RaMjhCNEtzbUR0bjVweE40TjV5dHFORjNuR1YtbXU5N04zY05PMG5uOEFZcDV6Vl8yTnJlZEFfVXV4Wm5TNjU5NFZHSFlyMkZtVXRiV1RCNGU4RkVYcE51N2VjbjI5ZDlR?oc=5",
-        "published": "2026-12-09T03:00:17.000Z",
-        "paywalled": false
-      },
-      "companyUpdates": [
-        {
-          "company": "QBE Insurance",
-          "ticker": "QBE.AX",
-          "tag": "Transcript",
-          "headline": "One-page transcript, 25-page truth: QBE fraud conviction tossed - Insurance Business",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUjBQSVk5M0ZObDBfbk1PN2pNZU9aTjdrMlgtS2lQaURibWVvOERuNkFBOUF0eVBkeTIwTVk0Z2lOS0N4WWozVVRZMVNPZlE4eFBqX0dxNFp2MTFCWDJHQWhkVnp5UFV3bE9pdFVpX21iajY0NWhTTXJnYl9jRDdTLXZULTh1ZHBKXzVMQTNSUVM1SDBzeXpLRTM5R3NtRUZTX19BalIyQkIwV21HSGx1Q1IySll4Y0ZPWFVaUTBwU3d3bEZTS2UxQ1h4dw?oc=5",
-          "published": "2026-12-07T20:47:05.000Z"
-        },
-        {
-          "company": "Prudential plc",
-          "ticker": "PRU",
-          "tag": "Transcript",
-          "headline": "Prudential Financial (PRU) Q1 2026 Earnings Call Transcript - Fortune",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kczVsUEFHTHlSdW1EWXZSWjdCUzc2R2poRlViLVpEQlBlNUFmckRtYXRPQnJmZWl5SVB6OWlfcmFkLV90eWdLY0dIMWFOdllsbFpQSFdEVWdlUUdFUHBXbzhJMi1fTnR0M1ZKMlE2VU1DNG9x?oc=5",
-          "published": "2026-12-03T00:32:46.000Z"
-        }
-      ]
+      "bullets": [],
+      "candidates": [],
+      "insight": null,
+      "companyUpdates": []
     },
     {
       "id": "retail-banking",
       "name": "Retail Banking",
-      "bullets": [
-        {
-          "tag": "Press",
-          "headline": "HKMA Faster Payment System to link with UnionPay for global payments from Monday - South China Morning Post",
-          "source": "SCMP",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOWJjdnA1SWUtYzBJWldNWERhVUFDRGlyZ3A3SHdQVGlXSGxYQ2owX2w1enBPRjdURGk1cldkWUZkeTlTTWVVLTNqZmw3MTdhNE5sdnB3anNGekd0dnlPcjVyWU5DSVBDSFNwNzVwamNDa0hPRm9qUU1JMnE4YUZEVktoS0t4NVpwTEUwUHNCaUFuTmpKQkUyOGp5UnZOZWJaVEktTzJIMHJjRXQ3SC1r0gGvAUFVX3lxTE1IQnRqMWlnY1lIRjBYUDM2cEFqaTV5TzNBbERta2t0R3JzWmwtTjhsRHV1WnhZeHRWUS1mN2VrcE9XM2lMT2NPTjUyLTJBZUphRUJBNlFpaTQwcHpnZzI2LV95TjZ1Z0d4bEFUczYyR1F5Sm9DVFpObkdtQ3dyRFdjT1dpTGFkWkdPS3N4YVBseGRWME5nd1h2ZGdheF9od2FPVXZ5cEdTVnEtMTBvSm8?oc=5",
-          "published": "2026-12-11T08:19:19.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "Google Wallet launches QR payments for int'l travellers in Singapore - Asian Banking & Finance",
-          "source": "Asian Banking & Finance",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZk1mdUR5bTV4UnZkSkdEQjdDTGU1a1FyUHducjA2Q2xhZUV0Ry1iVXF3ZWVhb2M0MHZUTmVKSHpSZVZVNk8yZ0s5MDExR1lmckhaRkNnZVp6aUgxck5hWUE2c0g0RE1LQ2U4OFhGWEN6ZUxINDQ4YzgyYUdKZ2xrYTByQlZwcW9ENi1tbVdDZmxkTkxSSXFydGdobjRoZi1PcFg5d0V3?oc=5",
-          "published": "2026-12-11T03:20:01.000Z"
-        }
-      ],
-      "candidates": [
-        {
-          "tag": "Press",
-          "headline": "HKMA Faster Payment System to link with UnionPay for global payments from Monday - South China Morning Post",
-          "source": "SCMP",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOWJjdnA1SWUtYzBJWldNWERhVUFDRGlyZ3A3SHdQVGlXSGxYQ2owX2w1enBPRjdURGk1cldkWUZkeTlTTWVVLTNqZmw3MTdhNE5sdnB3anNGekd0dnlPcjVyWU5DSVBDSFNwNzVwamNDa0hPRm9qUU1JMnE4YUZEVktoS0t4NVpwTEUwUHNCaUFuTmpKQkUyOGp5UnZOZWJaVEktTzJIMHJjRXQ3SC1r0gGvAUFVX3lxTE1IQnRqMWlnY1lIRjBYUDM2cEFqaTV5TzNBbERta2t0R3JzWmwtTjhsRHV1WnhZeHRWUS1mN2VrcE9XM2lMT2NPTjUyLTJBZUphRUJBNlFpaTQwcHpnZzI2LV95TjZ1Z0d4bEFUczYyR1F5Sm9DVFpObkdtQ3dyRFdjT1dpTGFkWkdPS3N4YVBseGRWME5nd1h2ZGdheF9od2FPVXZ5cEdTVnEtMTBvSm8?oc=5",
-          "published": "2026-12-11T08:19:19.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "Google Wallet launches QR payments for int'l travellers in Singapore - Asian Banking & Finance",
-          "source": "Asian Banking & Finance",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZk1mdUR5bTV4UnZkSkdEQjdDTGU1a1FyUHducjA2Q2xhZUV0Ry1iVXF3ZWVhb2M0MHZUTmVKSHpSZVZVNk8yZ0s5MDExR1lmckhaRkNnZVp6aUgxck5hWUE2c0g0RE1LQ2U4OFhGWEN6ZUxINDQ4YzgyYUdKZ2xrYTByQlZwcW9ENi1tbVdDZmxkTkxSSXFydGdobjRoZi1PcFg5d0V3?oc=5",
-          "published": "2026-12-11T03:20:01.000Z"
-        }
-      ],
+      "bullets": [],
+      "candidates": [],
       "insight": null,
       "companyUpdates": [
         {
