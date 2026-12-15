@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T16:12:35.878Z",
+  "generatedAt": "2026-12-15T20:47:01.881Z",
   "region": "India",
   "title": "India FIG Bytes",
   "regionId": "india",
@@ -32,34 +32,385 @@
     {
       "id": "asset-management",
       "name": "Asset Management",
-      "bullets": [],
-      "candidates": [],
-      "insight": null,
-      "companyUpdates": []
+      "bullets": [
+        {
+          "tag": "Regulatory",
+          "headline": "SEBI rationalises AMC remuneration disclosures, removes individual salary details - ETLegalWorld",
+          "source": "ETLegalWorld",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNLWQtaTVWNFVUTTJkTlRHWldPVFRwOVhWbTJ1Mnp2ZmQxNjFvUjFXUkNDR3N5emlvaDhPbFZSMEdGeEhwbVk4SW9DbFJLRzVVLVJmbENUMUFaUTF0dFJ0N0RrYnVHMUdwcVlWeFdPWHV3ZXMwSUFXLUlxc3dwSjRYM2c4MmVzdDN6MTFRZ2g2R2V0U0kySkl3Mk12Q05TRnZFQjZacFRadVlvWDcwTUlWUmVvR0hCY0EyZEwtWDZwNDlXcUJZNC1yazZ6THJQOGpoS0N0Z3ZRRzVFQkZHVFZwY2k3TdIB6AFBVV95cUxQSEVGWjhHbTlWSVlDNXA3ZmFzZXhkSzBuTTV1ME1nRGZaZ1Q3ZWdWdU5jQk1IRkhrWVNSM2tWenFJX2MxeWZZVmVnVVBXUkdKVkNzSzU0UHZmT0VFQ3RHekp3aGViUkUtZXJMWkhwQ0pQV00yTHJPMjhCeDd6dFYwV1FaMjdBSUhKS1UxN0NkOGcwWmN3bUtsMTI2Q1BnOEhhMVFLQnBITGdTSmlRdUZyeVRJN01ORGdnMXBwQk1Ra3BTNW1HM3loenlieUFhcERhQ3kzSFN4RXE0REo2b3VDTEVYVmVGdW9W?oc=5",
+          "published": "2026-12-15T17:28:26.000Z"
+        },
+        {
+          "tag": "Leadership",
+          "headline": "Amc+executive+salary+disclosure | Tag | bfsi - bfsi.economictimes.indiatimes.com",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSWtRaXFzMjlKN0NhczhLSDZod1h1c2xRNWpRc3lWWVk5ZFNlTjVlOTZzelNRMWdlZFBwWHQzSGRha1NyaURnVjhTS25OZXdFX1JtZURsYnFLZHUyOU5KbnJ1NTh6ZU4ybDlGcktTWW1UMXpyZ3VCN0VQckY4cnRuUUFpWQ?oc=5",
+          "published": "2026-12-15T17:15:22.000Z"
+        },
+        {
+          "tag": "Leadership",
+          "headline": "Sebi Relaxes Executive Salary Disclosure Norms For Mutual Fund Houses - Times Now",
+          "source": "Times Now",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQVRVNm9fRFMyV2xCS09PekVUZ2JFandhZktNWHZaS1lYQmJxMGVzR05kMGw0N01wM3QzUGZ2dXlEVUFZZUxFeXhfYWZmU19VYlZ3VFJzMWdMRVIyOXF5MXd2cFhsa2JOd0pydFlXYk1Ca3NHMkxFSjEtSWRpTXhvZmg2R25vTndCa3FrY0FfbmhScWZLLTNXM3d1bm5DTEs0YXZ2RU1wRWxEZ3NvUm1YVVd1Mkw3N19Vd0luRGNzWWZ0VmxHeEh4VVhwemEyaVJCTkdaMmRDa3fSAd4BQVVfeXFMTzU0VWxWTXpDclV5cW9LaFhZVTFrRl9WVlR4VTlGc1pBNmxwTlhGUFhRY3hWLWhPcllGYzVtTWdjNms0Yko5eVd3NUt1VHpVRkYyamNKWWdORzNsc280bG9pMlE2UTRSeUM4MUgxUDRaOEw4NVBrYlRMUWkzWi1KTDJYbDNRY1lWNEItNEU5a3F6Vy1FLXNpeXBvcFBuMTZ5NjlMMjNnYTJmVE15WGlMQzdNUkFkSUhxbnRPTWNhX2F5Nkc4TWF3ZDcyR3F6VVlsaVlEVkJXM294TzhnZTRR?oc=5",
+          "published": "2026-12-15T14:41:42.000Z"
+        }
+      ],
+      "candidates": [
+        {
+          "tag": "Regulatory",
+          "headline": "SEBI rationalises AMC remuneration disclosures, removes individual salary details - ETLegalWorld",
+          "source": "ETLegalWorld",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNLWQtaTVWNFVUTTJkTlRHWldPVFRwOVhWbTJ1Mnp2ZmQxNjFvUjFXUkNDR3N5emlvaDhPbFZSMEdGeEhwbVk4SW9DbFJLRzVVLVJmbENUMUFaUTF0dFJ0N0RrYnVHMUdwcVlWeFdPWHV3ZXMwSUFXLUlxc3dwSjRYM2c4MmVzdDN6MTFRZ2g2R2V0U0kySkl3Mk12Q05TRnZFQjZacFRadVlvWDcwTUlWUmVvR0hCY0EyZEwtWDZwNDlXcUJZNC1yazZ6THJQOGpoS0N0Z3ZRRzVFQkZHVFZwY2k3TdIB6AFBVV95cUxQSEVGWjhHbTlWSVlDNXA3ZmFzZXhkSzBuTTV1ME1nRGZaZ1Q3ZWdWdU5jQk1IRkhrWVNSM2tWenFJX2MxeWZZVmVnVVBXUkdKVkNzSzU0UHZmT0VFQ3RHekp3aGViUkUtZXJMWkhwQ0pQV00yTHJPMjhCeDd6dFYwV1FaMjdBSUhKS1UxN0NkOGcwWmN3bUtsMTI2Q1BnOEhhMVFLQnBITGdTSmlRdUZyeVRJN01ORGdnMXBwQk1Ra3BTNW1HM3loenlieUFhcERhQ3kzSFN4RXE0REo2b3VDTEVYVmVGdW9W?oc=5",
+          "published": "2026-12-15T17:28:26.000Z"
+        },
+        {
+          "tag": "Leadership",
+          "headline": "Amc+executive+salary+disclosure | Tag | bfsi - bfsi.economictimes.indiatimes.com",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSWtRaXFzMjlKN0NhczhLSDZod1h1c2xRNWpRc3lWWVk5ZFNlTjVlOTZzelNRMWdlZFBwWHQzSGRha1NyaURnVjhTS25OZXdFX1JtZURsYnFLZHUyOU5KbnJ1NTh6ZU4ybDlGcktTWW1UMXpyZ3VCN0VQckY4cnRuUUFpWQ?oc=5",
+          "published": "2026-12-15T17:15:22.000Z"
+        },
+        {
+          "tag": "Leadership",
+          "headline": "Sebi Relaxes Executive Salary Disclosure Norms For Mutual Fund Houses - Times Now",
+          "source": "Times Now",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQVRVNm9fRFMyV2xCS09PekVUZ2JFandhZktNWHZaS1lYQmJxMGVzR05kMGw0N01wM3QzUGZ2dXlEVUFZZUxFeXhfYWZmU19VYlZ3VFJzMWdMRVIyOXF5MXd2cFhsa2JOd0pydFlXYk1Ca3NHMkxFSjEtSWRpTXhvZmg2R25vTndCa3FrY0FfbmhScWZLLTNXM3d1bm5DTEs0YXZ2RU1wRWxEZ3NvUm1YVVd1Mkw3N19Vd0luRGNzWWZ0VmxHeEh4VVhwemEyaVJCTkdaMmRDa3fSAd4BQVVfeXFMTzU0VWxWTXpDclV5cW9LaFhZVTFrRl9WVlR4VTlGc1pBNmxwTlhGUFhRY3hWLWhPcllGYzVtTWdjNms0Yko5eVd3NUt1VHpVRkYyamNKWWdORzNsc280bG9pMlE2UTRSeUM4MUgxUDRaOEw4NVBrYlRMUWkzWi1KTDJYbDNRY1lWNEItNEU5a3F6Vy1FLXNpeXBvcFBuMTZ5NjlMMjNnYTJmVE15WGlMQzdNUkFkSUhxbnRPTWNhX2F5Nkc4TWF3ZDcyR3F6VVlsaVlEVkJXM294TzhnZTRR?oc=5",
+          "published": "2026-12-15T14:41:42.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "Mutual fund CEOs, top executives get relief as SEBI eases AMC remuneration disclosure norms - Moneycontrol.com",
+          "source": "Moneycontrol",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOTBSOGpXRFFrMkp6cHpTd3NZRzg4VzZNdVZfNm40XzUwU0trOTNnMWpuRVlUbGtTbGV5Z1NuVk90Nmo4ajdldmM2OWt5VGVHYnRfcGg5bzBUOXdFZEx4Z3E2NjhOZmNCNTNVaEhpUk9iWVBMUHZVMU5KWEVidVhaWEFHX1ZLMUpQSTRKY21QY2J5X0Y1blh5VGtnSVoyMXdWazJTQ2l3SEVWeXgyQ2dkZV9VamZTWE5Tb3c3N1NtR3FEUXg1QjFVb0JoSzJSd0g1RVotMDFSdTRXbkZNckpPT0FsSWFRR1M5OVgw0gHwAUFVX3lxTFAzNWlFOVBEX18zRlR6RXR1ZV9EU0ZCeTJJMy01a1pCOHlONnhNWV9UNHlCcmFZbWxnbnBCd1NhWXVXYTNlVW5PekwyWk9IUkhLeENrYnVZaC1iQ2xOMEhfUVI3dWlWejFPZjBHbTFqVGxnSGNOX19WdFZhUGtmU3RRUERWU2hmYzVpUHFGTUJrZFJCRm11c0dkeUUzb2NoVkRmSUJnc3VyZER0elNTUmJ3a0F2ZnJzN0NpQU4yaDR2UnFablRjRHBPeXVjSGlOS2d0TGpscGxkZHc2MU84WGx1Zk5UOWZuRzZ1eDJxalN0SA?oc=5",
+          "published": "2026-12-15T13:01:33.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "AMFI launches ‘Chalo, Naam Kamaate Hain’ campaign, announces personal accident cover for mutual fund distributors - The Economic Times",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00V0FrSGlsRENUQlZoU3BqZTI0SHFsY2FoMkRwQWswU3gwRld2SWYzNEt1RldBM0V3M3F3dk5jZ1RRQUE3bXB1MXNwUy1KZFd5Q0UxQ1VXcmpaRXdGNW9sVkNoV3VNbE03SkZza1l1RWc?oc=5",
+          "published": "2026-12-15T14:17:42.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "PGIM India Mutual Fund announces reopening of existing SIP subscriptions in two international funds - The Economic Times",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQU9uVG1DTUxlaTBFSXBZUG16b0xpc3AxOVZzdEZFSTRFVHNkdlJsazg3dUdjeV9pMjFrbU01TXJoellxWGFRbmpLbG95R2ZyaS15Z2lneTd4TjBUUHd5ZnBETHVvLVRKSUkyTW5lTWV6UGFEejdVc0syQWtuVGdRUw?oc=5",
+          "published": "2026-12-15T10:14:48.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "How can an SIP calculator help you plan your mutual fund investments? - The Economic Times",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JZl9UVTRUTkMzdWtBRlBDcGRFbVV2VUwyeE5ldWN5OFBxOUVmMUNKNEdlNENfWUdfT0dMTFg2ajZHU3dyQml4S2JHUlQ3TEdQN0lWT2hUYll4akFMTU16WTlkWVZUR1J3bHZ2SlQ5eENzVGw2MnRGakVtaUpMNWM?oc=5",
+          "published": "2026-12-15T07:11:49.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "NFO Update: Kotak Mutual Fund launches active asset allocator long-short fund through its SIF platform Infinity - The Economic Times",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16eWNHQWVrRWRHdzZRUlhpLXR0M1g5bWIzLW5hWWcyZGhwUU84cHp0T3ZPaUtxRHZsU2EtMGFuSnhmTTBySGZ1UzliR2VnRm1VaU5CZGpPMzh6OVdZU19lQjVpRFNfZk9mZDU3ZVc5NFZlZEFx?oc=5",
+          "published": "2026-12-15T03:15:09.000Z"
+        }
+      ],
+      "insight": {
+        "tag": "Research",
+        "headline": "Sebi rationalises remuneration disclosure norms for mutual funds' executives - The Economic Times",
+        "teaser": null,
+        "source": "Economic Times",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWlk0ZnZ5QW1icElSblJ0M3h5N1BwOTYyMWRab1N1TXhKYjR4WFFOa2V2NGRoXzVpMGkyNXNSaFBnWUN2Um1TVFVZa0gxSzFsMzROUzA5UzhjWWxxXzNEeUtvQTN3VlN5czBlaWI2b3lTUERrbkdGWkdCcFUycU1EQngyeDRjZw?oc=5",
+        "published": "2026-12-15T15:34:58.000Z",
+        "paywalled": false
+      },
+      "companyUpdates": [
+        {
+          "company": "UTI AMC",
+          "ticker": "UTIAMC",
+          "tag": "Presentation",
+          "headline": "UTI AMC schedules analyst meet for November 16, 2026 - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTkN5d3BudE9weThFaTMwYnF4WkpqSGVfbjFRclo3VVJmZFRSTFAxcVlUU0xVdXIxcnJYSkl6NlBQMkMwOG9RSzNpdkd4OXdMRDFMTkR3bWpGYUxVa24wVmJDMUpVUFlycXBxWVE1Y3FCel81OW5PUUY1aDFCeDdxSVEwaE0xOWZveFhDUUVzQ09aZVZMN1owTTgxTWRoaU1RMUJ2OVVsUQ?oc=5",
+          "published": "2026-11-16T08:00:00.000Z"
+        }
+      ]
     },
     {
       "id": "wealth-management",
       "name": "Wealth Management",
-      "bullets": [],
-      "candidates": [],
-      "insight": null,
-      "companyUpdates": []
+      "bullets": [
+        {
+          "tag": "Press",
+          "headline": "Income Tax conducts searches at Anand Rathi Group's offices in Mumbai; matter relates to client transactions: Report - Livemint",
+          "source": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaXZjZ1IyaVVqNTdFbkt3eE5WSHh3S2JwRmIwUVo3SU5GNmMwbWI2MUVnRm1WMDkxdlB2bXlvdkhrdDFfWGJqVzhQUUV1N2lMLTNHQUtTWlhqbFlmdkRITHU2UzBWRnlIcDBFVnJLWm43LXRXWUhBQWdXcEdIUmlrQ3FMbGdub3M1TlpmMFR0VEJ1UTBvWVdtMWpLcDBSTjdUUnBtT3Q0R01CdVJkOEJDUUpn0gG3AUFVX3lxTFB3SmpvVE9KeVBmbktPTkNmZ1p2WWdJbGdYeVZiVEdfcUQ1Nk1aUi1ta0ZkV3JoUDNmYk9ibHpwaG1MWGJGTEJsSVNXZUVYWjZJTEd0LXA4UzlOYWk3V3dONTJKV2dnSlJ5VEI2dWxDeHp5UVVsc0JYU2FZWTdQa2lwT3NsQnY2cDJmaVE3MEdjX1hWRkdYRV9ZUU9xQXB5RXQ3TjBSN2UtU0J3U2dKcXVKTkhpN3ZTQQ?oc=5",
+          "published": "2026-12-15T14:07:14.000Z"
+        },
+        {
+          "tag": "Press",
+          "headline": "Motilal Oswal Sector of the Week: Capital Markets; top pick Nuvama Wealth - Business Standard",
+          "source": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdFBBQ3RQZmNBRlgxTXlRbnludWJhNVl3d2xBNTdpaVBxM01Ec2dUd255SzVnX083dWVOR0w2TjgzVlo3ZEpyVG1DSEJJUVBRbDkwcWxwLVNNQVBKMlZDVnhXS28tcHVmOHlCc0hpZzZxcldYRTd6amhrbWVBOUx4NmdiWVdtZDgyX1hVc01uYzVHdjZxZFJfNTdHU1JaT09ldl95bU1OOVlCeFF3Sl8yMWZVNHdDTTRRNWVrUWc4cWRJa1E4aGt5dGxKUjVDSFpYRHlIS9IB2gFBVV95cUxOdlR4dTlzUDExMkJwTTNYcmpKRUNrOGFYQ1ZWQW5QT0ZoMmh0X1lpRXdJU29BSnhNUDlBR2ZvVkdCaGYtMXZ0Wlhva0thLUpfWkZQT3Jab0xoVGd4MTVTWUJHUFQwcUYzZm81R1RJRk1QQUVlblhsR2tpUTlDeWhDaEZ6X0pudzJwNlFhTnJFeDFfelZ1ZXJjNHBRRjNPSUt4RFJtOWJLV1ZQYVhoOE84ZGR5MUk4Q0g5aDJSVWVQdTd0OS03WkhXX2VCRU85TldyNWlFYW5nWGoxQQ?oc=5",
+          "published": "2026-12-15T03:36:34.000Z"
+        }
+      ],
+      "candidates": [
+        {
+          "tag": "Press",
+          "headline": "Income Tax conducts searches at Anand Rathi Group's offices in Mumbai; matter relates to client transactions: Report - Livemint",
+          "source": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaXZjZ1IyaVVqNTdFbkt3eE5WSHh3S2JwRmIwUVo3SU5GNmMwbWI2MUVnRm1WMDkxdlB2bXlvdkhrdDFfWGJqVzhQUUV1N2lMLTNHQUtTWlhqbFlmdkRITHU2UzBWRnlIcDBFVnJLWm43LXRXWUhBQWdXcEdIUmlrQ3FMbGdub3M1TlpmMFR0VEJ1UTBvWVdtMWpLcDBSTjdUUnBtT3Q0R01CdVJkOEJDUUpn0gG3AUFVX3lxTFB3SmpvVE9KeVBmbktPTkNmZ1p2WWdJbGdYeVZiVEdfcUQ1Nk1aUi1ta0ZkV3JoUDNmYk9ibHpwaG1MWGJGTEJsSVNXZUVYWjZJTEd0LXA4UzlOYWk3V3dONTJKV2dnSlJ5VEI2dWxDeHp5UVVsc0JYU2FZWTdQa2lwT3NsQnY2cDJmaVE3MEdjX1hWRkdYRV9ZUU9xQXB5RXQ3TjBSN2UtU0J3U2dKcXVKTkhpN3ZTQQ?oc=5",
+          "published": "2026-12-15T14:07:14.000Z"
+        },
+        {
+          "tag": "Press",
+          "headline": "Motilal Oswal Sector of the Week: Capital Markets; top pick Nuvama Wealth - Business Standard",
+          "source": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdFBBQ3RQZmNBRlgxTXlRbnludWJhNVl3d2xBNTdpaVBxM01Ec2dUd255SzVnX083dWVOR0w2TjgzVlo3ZEpyVG1DSEJJUVBRbDkwcWxwLVNNQVBKMlZDVnhXS28tcHVmOHlCc0hpZzZxcldYRTd6amhrbWVBOUx4NmdiWVdtZDgyX1hVc01uYzVHdjZxZFJfNTdHU1JaT09ldl95bU1OOVlCeFF3Sl8yMWZVNHdDTTRRNWVrUWc4cWRJa1E4aGt5dGxKUjVDSFpYRHlIS9IB2gFBVV95cUxOdlR4dTlzUDExMkJwTTNYcmpKRUNrOGFYQ1ZWQW5QT0ZoMmh0X1lpRXdJU29BSnhNUDlBR2ZvVkdCaGYtMXZ0Wlhva0thLUpfWkZQT3Jab0xoVGd4MTVTWUJHUFQwcUYzZm81R1RJRk1QQUVlblhsR2tpUTlDeWhDaEZ6X0pudzJwNlFhTnJFeDFfelZ1ZXJjNHBRRjNPSUt4RFJtOWJLV1ZQYVhoOE84ZGR5MUk4Q0g5aDJSVWVQdTd0OS03WkhXX2VCRU85TldyNWlFYW5nWGoxQQ?oc=5",
+          "published": "2026-12-15T03:36:34.000Z"
+        }
+      ],
+      "insight": {
+        "tag": "Research",
+        "headline": "Income Tax conducts searches at Anand Rathi Group's offices in Mumbai; matter relates to client transactions: Report - Livemint",
+        "teaser": null,
+        "source": "Livemint",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaXZjZ1IyaVVqNTdFbkt3eE5WSHh3S2JwRmIwUVo3SU5GNmMwbWI2MUVnRm1WMDkxdlB2bXlvdkhrdDFfWGJqVzhQUUV1N2lMLTNHQUtTWlhqbFlmdkRITHU2UzBWRnlIcDBFVnJLWm43LXRXWUhBQWdXcEdIUmlrQ3FMbGdub3M1TlpmMFR0VEJ1UTBvWVdtMWpLcDBSTjdUUnBtT3Q0R01CdVJkOEJDUUpn0gG3AUFVX3lxTFB3SmpvVE9KeVBmbktPTkNmZ1p2WWdJbGdYeVZiVEdfcUQ1Nk1aUi1ta0ZkV3JoUDNmYk9ibHpwaG1MWGJGTEJsSVNXZUVYWjZJTEd0LXA4UzlOYWk3V3dONTJKV2dnSlJ5VEI2dWxDeHp5UVVsc0JYU2FZWTdQa2lwT3NsQnY2cDJmaVE3MEdjX1hWRkdYRV9ZUU9xQXB5RXQ3TjBSN2UtU0J3U2dKcXVKTkhpN3ZTQQ?oc=5",
+        "published": "2026-12-15T14:07:14.000Z",
+        "paywalled": false
+      },
+      "companyUpdates": [
+        {
+          "company": "Angel One",
+          "ticker": "ANGELONE",
+          "tag": "Presentation",
+          "headline": "Bajaj Finance Share Price Gains in Intraday on December 8, 2026, Post Investor Day 2026 Presentation - Angel One",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ0ZvR3VWRDcyNHhvcml0a0NhbmZYMjA3QlN6OVA0LUFsVFVVX2RBTDhSR1F0Wl9YU3RFczMxY0lVb3k4QlFmVzR0aVFjVl95cTBxcWRsbk9KT0phN0NKWmlxTUlNaEs1RU1zVDBWYjFjTzZwSTFaLXBxZmtCSy04YjBYb1NvRWZicERKcXRBdVd6MjRnZkJKRFdiU0xiVXh0NnRoNGRGcGdyY2stVk9qZUlmNVdMeEF5bXB2SDBmbkdpQUx3dUpNd2k0bGtNb0U?oc=5",
+          "published": "2026-12-08T06:31:15.000Z"
+        }
+      ]
     },
     {
       "id": "insurance",
       "name": "Insurance",
-      "bullets": [],
-      "candidates": [],
-      "insight": null,
-      "companyUpdates": []
+      "bullets": [
+        {
+          "tag": "Regulatory",
+          "headline": "Buying car or bike insurance? IRDAI’s 4 new rules come into effect today; what vehicle owners should know - Livemint",
+          "source": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTjV2S1ZqVmU2RE1NWGRMWFVkQ3luSEpYSDdyT1lIZDhfbDRpcmdfZl9BYXpiQXlOdTNjYXNWb1dPRlNsTng1X0U3aFZ0Z000aWZQS2Yzck1ENXdVdk9menNzbUVwc2VfU3dZSE9NQ3pBV1dNSnBCYUxvUXVtVURXUjdzRkNnczFJZGpZS0pJQkJJQzRVVHdWMW5VaEVma2FsTTRVSm9NZ3ZSR0M2Y0NaVjJvM3ZxLVp5aU9TSHlPUGItdDVGb0xUWlhjVklBNWlWOTdEZmFjMlUwZTBLejNFbmw5MmFuaU5XTlHSAe8BQVVfeXFMTUx3OVN5clp5VUFURnVrVzFaOHYzcnFLbU9TNFVGVkVFSEUwbklzczk0ajEzbTdIUDZFYXFoTkV0dngxTnM1SDU4YWVDMFJaQTRnZWhTR2pZZ00zNHpvSURPNy1YTDFqSjlvSm9zVlZwMzluNHpFT0d2YWhpTmJ6emVmZmJrendLbnVrelBGeTlUdDFkTHN0Qi03bE45anh6aUdEMHRmdm05VHp1dHVXVlNRVmZPQWhKQWNPS2Z3N19jaUlXVDdnaUhuc3FVZ1ZJLTdPRmgtVkFpVjNYRjJXMm5ubExRSnV5NUhTUFdfWWc?oc=5",
+          "published": "2026-12-15T15:02:46.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "Zee Business. . IRDAI का गेम चेंजर लॉन्च\n\nबीमा खरीदना आसान और सस्ता\n\n#IRDAI #BimaSugam #BimaSugamLaunch #BimaSugamPortal #OnlineInsurance…",
+          "source": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi4gRBVV95cUxQUWhRSDBFOEhYRUEwVS1YanBoczBsYzdCX3FRa1J3QmI2eVJBMDhrUGRXc0lZb1VkNVBsWXFZM2t4NHJZaU5GcGsxSVNybFJWNTl6YmlrV0NtMTF4a0FSZkxpNnBsa3YydXVkSXBCWndELXRCamhza2dNZmNwM0wzUzBCcEkxeUh2WmtRaEVwcWhmWjY2b2RObFB2N2RPV1MydEg2Mmg2cDQyc2p4aUZJcUdvVDYzdDVja1JtVE1rSzBsX2hGTmcxNG5FMEpVWGRDUWlrNmxNSUc1WVlpZzZlY1VmcFNLT3h1bXpFb3lVa1VWbEx4Rl90QlBiRHlna0lSQnNBcVhseVBOdTRUZGdXU2VIRjktU1gtS2Y2bWI3XzduaFdQT3VjRFlqRGU4SExyMzR6S0xxTUprSmI1N2NDZVNLc1VtRXRFNDkydHNocGl0X3E0aW9MMHZ2Q1NUYzJCTm82MkNDcEgyaGxUV1N1V2Z2cTFtX3FfS09zZS0yUjUyNnU4M1RGSDQzZ2Qyby1XNEJLODVIVEdRY183cndZSElVUk01djVNSElZTUZ0dDF2WFBGVWR4MGFSUU5YRlhQandiSFFEYjhObDB3Z0YwQlYxX2ZoNV9leTBNVnRScWc2cFNldnItM3Y4X2dLdVdEZTJIZkg1YjJabXFwejByeVJGT3g1bkEwclZmVHZjTE9nZVZMMmk4bGpVTlNZSGhJVG9lYUVSYXpJcm9WMUlvMzJNdFJiVTNZOTQxU0RxblJyb1lkbkwzdkFkaWEzSmQxMHJSNTlqbDNpZjN1WUF1NHpR?oc=5",
+          "published": "2026-12-15T13:50:22.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "IRDAI’s motor insurance gets a four-layer makeover: What changes for car and two-wheeler owners from today? - Fortune India",
+          "source": "Fortune India",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdGhGcmNYRFIzNFRNZWJ4b3ZWQV9lREE2UTNabzVmWEM0bkNDbEhyQ2hVdk8yTUFMazdSbkNOVmMxQWNlTGx0RFFVeWNqN0ZIT0V6UVVhQ2ZPY2tSOFdmZE9xVFBIUnBQTi13WlVoVDRaS0o0Z3VjYTQtSExYSllvSDhyMzJNQVZjSGtWSVBIY0FEZDVEVHk0VEJCWDVQNlJNQ0thMmF4Z0tPankzYU1IU1lpWGh3TFJUaXBINnZzOXFheVRvRjNicU4tb0ZyMGdiZGZWS3lyb0l1MURqLTVQeXVicUtSYzlQY0dZeVp30gH7AUFVX3lxTE9fd2haU2ZpR01iRzFpeHFFOUN2QnFrQjRqbkIybllHZVpsMDMyWTB3R0lUeHlKTF84VjRlZ1MtUlJ3Q2l2UVdQY21aTGg0dzJ0endQdkJuN29wdlNaeFc4YjRDWmNSOVlfWEwyY2c1b1VBWGQ5cDd1eTcwSklwNHI0ZGxiUTU0eEduVnVKSUlpcFhOWnJ6dl81SFdLUkZqYVhjZThWcFlPOHMtV3VYMm4tTDlFaHkxdk5fQzZULTBmWWJYbzVaVUQwZVRWTXdaTEdrQ2lDMlIzdW9PczJvVHlHZVZoQlhFRWFOSlJfRnlFbWhoeHFxb0xHUkVr?oc=5",
+          "published": "2026-12-15T12:31:06.000Z"
+        }
+      ],
+      "candidates": [
+        {
+          "tag": "Regulatory",
+          "headline": "Buying car or bike insurance? IRDAI’s 4 new rules come into effect today; what vehicle owners should know - Livemint",
+          "source": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTjV2S1ZqVmU2RE1NWGRMWFVkQ3luSEpYSDdyT1lIZDhfbDRpcmdfZl9BYXpiQXlOdTNjYXNWb1dPRlNsTng1X0U3aFZ0Z000aWZQS2Yzck1ENXdVdk9menNzbUVwc2VfU3dZSE9NQ3pBV1dNSnBCYUxvUXVtVURXUjdzRkNnczFJZGpZS0pJQkJJQzRVVHdWMW5VaEVma2FsTTRVSm9NZ3ZSR0M2Y0NaVjJvM3ZxLVp5aU9TSHlPUGItdDVGb0xUWlhjVklBNWlWOTdEZmFjMlUwZTBLejNFbmw5MmFuaU5XTlHSAe8BQVVfeXFMTUx3OVN5clp5VUFURnVrVzFaOHYzcnFLbU9TNFVGVkVFSEUwbklzczk0ajEzbTdIUDZFYXFoTkV0dngxTnM1SDU4YWVDMFJaQTRnZWhTR2pZZ00zNHpvSURPNy1YTDFqSjlvSm9zVlZwMzluNHpFT0d2YWhpTmJ6emVmZmJrendLbnVrelBGeTlUdDFkTHN0Qi03bE45anh6aUdEMHRmdm05VHp1dHVXVlNRVmZPQWhKQWNPS2Z3N19jaUlXVDdnaUhuc3FVZ1ZJLTdPRmgtVkFpVjNYRjJXMm5ubExRSnV5NUhTUFdfWWc?oc=5",
+          "published": "2026-12-15T15:02:46.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "Zee Business. . IRDAI का गेम चेंजर लॉन्च\n\nबीमा खरीदना आसान और सस्ता\n\n#IRDAI #BimaSugam #BimaSugamLaunch #BimaSugamPortal #OnlineInsurance…",
+          "source": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi4gRBVV95cUxQUWhRSDBFOEhYRUEwVS1YanBoczBsYzdCX3FRa1J3QmI2eVJBMDhrUGRXc0lZb1VkNVBsWXFZM2t4NHJZaU5GcGsxSVNybFJWNTl6YmlrV0NtMTF4a0FSZkxpNnBsa3YydXVkSXBCWndELXRCamhza2dNZmNwM0wzUzBCcEkxeUh2WmtRaEVwcWhmWjY2b2RObFB2N2RPV1MydEg2Mmg2cDQyc2p4aUZJcUdvVDYzdDVja1JtVE1rSzBsX2hGTmcxNG5FMEpVWGRDUWlrNmxNSUc1WVlpZzZlY1VmcFNLT3h1bXpFb3lVa1VWbEx4Rl90QlBiRHlna0lSQnNBcVhseVBOdTRUZGdXU2VIRjktU1gtS2Y2bWI3XzduaFdQT3VjRFlqRGU4SExyMzR6S0xxTUprSmI1N2NDZVNLc1VtRXRFNDkydHNocGl0X3E0aW9MMHZ2Q1NUYzJCTm82MkNDcEgyaGxUV1N1V2Z2cTFtX3FfS09zZS0yUjUyNnU4M1RGSDQzZ2Qyby1XNEJLODVIVEdRY183cndZSElVUk01djVNSElZTUZ0dDF2WFBGVWR4MGFSUU5YRlhQandiSFFEYjhObDB3Z0YwQlYxX2ZoNV9leTBNVnRScWc2cFNldnItM3Y4X2dLdVdEZTJIZkg1YjJabXFwejByeVJGT3g1bkEwclZmVHZjTE9nZVZMMmk4bGpVTlNZSGhJVG9lYUVSYXpJcm9WMUlvMzJNdFJiVTNZOTQxU0RxblJyb1lkbkwzdkFkaWEzSmQxMHJSNTlqbDNpZjN1WUF1NHpR?oc=5",
+          "published": "2026-12-15T13:50:22.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "IRDAI’s motor insurance gets a four-layer makeover: What changes for car and two-wheeler owners from today? - Fortune India",
+          "source": "Fortune India",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdGhGcmNYRFIzNFRNZWJ4b3ZWQV9lREE2UTNabzVmWEM0bkNDbEhyQ2hVdk8yTUFMazdSbkNOVmMxQWNlTGx0RFFVeWNqN0ZIT0V6UVVhQ2ZPY2tSOFdmZE9xVFBIUnBQTi13WlVoVDRaS0o0Z3VjYTQtSExYSllvSDhyMzJNQVZjSGtWSVBIY0FEZDVEVHk0VEJCWDVQNlJNQ0thMmF4Z0tPankzYU1IU1lpWGh3TFJUaXBINnZzOXFheVRvRjNicU4tb0ZyMGdiZGZWS3lyb0l1MURqLTVQeXVicUtSYzlQY0dZeVp30gH7AUFVX3lxTE9fd2haU2ZpR01iRzFpeHFFOUN2QnFrQjRqbkIybllHZVpsMDMyWTB3R0lUeHlKTF84VjRlZ1MtUlJ3Q2l2UVdQY21aTGg0dzJ0endQdkJuN29wdlNaeFc4YjRDWmNSOVlfWEwyY2c1b1VBWGQ5cDd1eTcwSklwNHI0ZGxiUTU0eEduVnVKSUlpcFhOWnJ6dl81SFdLUkZqYVhjZThWcFlPOHMtV3VYMm4tTDlFaHkxdk5fQzZULTBmWWJYbzVaVUQwZVRWTXdaTEdrQ2lDMlIzdW9PczJvVHlHZVZoQlhFRWFOSlJfRnlFbWhoeHFxb0xHUkVr?oc=5",
+          "published": "2026-12-15T12:31:06.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "IRDAI Standardises Motor Insurance Policies: Will Comparing Insurers Become Easier For Customers? - Business Today",
+          "source": "Business Today",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQUNsVkUyUmNIeF9kSlFmUHdPcWE3S2MtZG5MWkxsRXJEX3hVa1hkRXJ1M1dNbnFfNG1JSjFEZVZJNXoxY24wTG9GTl9ubkVMa1FXbjVyWEdwOGxWeDIxaEhER2xxZ3ZBdi1DV1JmTkNON2V6MjdaU3FIT3NNOUFWdjdsZzN1M25ybEFhLXBpV3pCVnI0TV96S0tpQ0kwc1BWdzBmLVVNbzVabE9ZdmNmTkszNjllb3Y0eFhWRHFFZ0pJTEJKZnhYSHRuZ0lrWTlyZXlJZmdoRXlVX2ozajFzUEZFUklaNVZyeDl6RDFiZDFEanlVQlFtVXVWODjSAfwBQVVfeXFMUEFDbFZFMlJjSHhfZEpRZlB3T3FhN0tjLWRuTFpMbEVyRF94VWtYZEVydTNXTW5xXzRtSUoxRGVWSTV6MWNuMExvRk5fbm5FTGtRV241clhHcDhsVngyMWhIREdscWd2QXYtQ1dSZk5DTjdlejI3WlNxSE9zTTlBVnY3bGczdTNucmxBYS1waVd6QlZyNE1fektLaUNJMHNQVncwZi1VTW81WmxPWXZjZk5LMzY5ZW92NHhYVkRxRWdKSUxCSmZ4WEh0bmdJa1k5cmV5SWZnaEV5VV9qM2oxc1BGRVJJWjVWcng5ekQxYmQxRGp5VUJRbVV1Vjg4?oc=5",
+          "published": "2026-12-15T09:10:21.000Z"
+        },
+        {
+          "tag": "Leadership",
+          "headline": "Insurance supervision should evolve with changing landscape: IRDAI Chief Ajay Seth - BusinessLine",
+          "source": "BusinessLine",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdFdBY2FvMGF0U1pBdUFDYzI2WTdFYVptZ2ZqNzVwb3cycUFYU0d2blMxRl9JdFFqWmtLTEoxWWFGSWZZSVllb1BnMnJ3V3FCdFRqZFNJRzdTdGV1c0RsWHNiS0J3Nm5CUXNBQlRTbDJDMFZIYTlYUWpDUWh1cWVOcXpILVhPcnpHOC1zdmtHb2ZxLUNKd0NFbTRDejNKb3B0TFdyUFdOWUgzTFRTTzRESlVaM3p2T0xWNE5EYXpabFg1ajMzYkd1cE5rNnNxUXJIRHlXU016NG5zdXPSAeIBQVVfeXFMT3I4ZlY1Z1JTQS04cm1TMnpIQmthWWpybHZ0R3M0a1dJMld4cHN0M0dvUUNZUVAtS2pXZGlNNnR1cTFBVXRDRmhpbzZjd2c4MWhmb0VjVV9mZkZhYllVeDFXNWhPUTlLMUladXU2TExZWnRBRVNOQW5hQUZRMGNONDczaGxlWVUxNmFvUUZGQ2U0bWRwWHkzY3A2aG5jQ0JuWEFzcXBLSDBQWFlGT053SkhucEdwS1lROFRTOHNiVV8zMjlpdG00S0dxX3BjM1NtcU5GWEFZbEpZYUNqVG1GaUZIQQ?oc=5",
+          "published": "2026-12-15T12:34:38.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "IRDAI weighs insurer-wise targets for life and motor insurance coverage in Tier-II, III cities - Moneycontrol.com",
+          "source": "Moneycontrol",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSE5OMWt6UndOdlRXS21sMWQ4c1NrS2QyZTIwZXd6dDJSdnZnNENDWWtzNUh3T3NfZVdjX2dBVlVDeHg2dmduaktmamF2c2dySFNLREZsYUFHVzk2UU5HQ0xyVU03R2JaTEdZZ3RNVlpXbFJEekQza0oxLW9lTzF1R3pDSFFJZHFGQVR3SF9IRjZHQk9LQ2Rnek51X0s0NzJORXdfV1dlcHJNdF9CS253aW5NVFk0S3N4XzUxXzhSbXluT0gtSHg0c2VzSWdxWmFBcmd2TVFCMFBybVBNVG9ORlVwTEFZOGvSAewBQVVfeXFMT19iRzJRV2VxZ0FJTEFQaXNUMC00eWVsMkVKVGV0dXJxMzNValZGaC00V1k1SjI1cVJvTmxNeDFNek5PWXFnYTA1eGJvM2U4ZGFMazg5ei05dnJRTFl3cTlWdVlnMWtQVERfQUM0Z1QyZU5yQXRzSjg1WF9JQzI0Qkk4NTNTdmJzTy1aamtHWjg1NFhNbVFFMjdnSl9LWWFVczVqSHNsaUhQOWFreWNESjFpcVUxTTNoWkJNTUkyeGw2c2Nld2FxWkxPMGc0WXA5bEJ6bFlSUzVmN25nbEN6Zkp2WDRjMVFTWm0tWnY?oc=5",
+          "published": "2026-12-15T10:45:07.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "Bima Sugam goes live with motor insurance: How the platform works and what it means for vehicle owners - bfsi.economictimes.indiatimes.com",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdWZpUWNRM3hLNnBXaFVrdlp0ZHhfbHVybjFRclpweHdKZzI5amFrVXJrSGVnc0cwTGl0YXJVUkhtZFVyeEJFVnhnRDE4cFBXdnF1VmNJcnZhWEZWNnJXQ3puV0FCeWRwNkxIbTdNT3ZETWd2cnY4WE1GSWVzZW16RV8wSlJCcDc3T0ZacDhTdi1DWXpCc1dycTBjSzZaOUgzWng2NlRsQTZDakVkVUR2Zi1sLXYwLXVCaVdSZ2t4ZDdyd25RYXdsTVNZdVRSNVBYS0Jhb2NleGdNMGtlQ2VSNnFiNmlTNnhXOWZwR3NpUWppV0Vk0gH6AUFVX3lxTFBxcGk0aGM5cHl4V2hnVEZXRm5zbUtrZ0VnVlRXVVQtT1k5Y2ZxTDAxdXBtb202c3RFYzhQMUtsNm5Mblc0VXpkeVZrN3hqdG4taG4tTHNvWnV6eTZnLXNSTktJLW5mVDZNRFhwaUtTcDR1TEtQMVdxWV9od3pnWWRsRllxRG9qdlkxd0lfVkEwZ3ptTWtIWjN1SC1CTS1rREFrTFNTWmRJM1NUUGE2cGo4S1hoZl9XOUlSSjBMb3NLNFJ6M3dzaWZqN05POGZBTEFLeHliSkRKN2ttVTQzaVVBUW9sLURoQ3BPcXZjMlVoNGtkblVPZHNfVkE?oc=5",
+          "published": "2026-12-15T12:11:15.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "Bima Sugam Launches Motor Insurance Platform for New Vehicles - Rediff MoneyWiz",
+          "source": "Rediff MoneyWiz",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcGdyeTIwWFZUU3M1RjVTT3F0dG5wSE1VTWtnRHAxREdnWjcxdTJUSW1QY1dhcTJCYS1mdjFtbXJucm9uUnU2dmE1TXdUTWQxNXJQazVyMmlOSG5GVWI1UGZJb3M2UGpScXdvZjdaemduMURyY3BpM2pFY1pnRWsyMnY2U1NOYS1oVlA4XzBjTXU0MS1GVnFyNFIxT2hNTEJiNlNTb2RqRzhSMUtDV2tjVjJFY9IBuAFBVV95cUxNUFhJTkZPVUFEMzJhRkw1NTJYbjdqaEFFZVQzblZsQlNlY3ZlRHBQMHAzRFU3aExNNDVTZnN3ZnZVQ3ZWNC0zQ1lCZm5ESVNHajY4SkcxZUtmRTJ5ay0xcURNQ3NqY0hHYndKcDQtaUpOajd3YU4wS01BRmItNFVtamVfSGxpYldQSzhzXzZRUW9fMnlKdEluVllwd2FGWnpkSUFUdVZQc2ZfRGl4YWxIR3o0Rk1rTzJR?oc=5",
+          "published": "2026-12-15T13:39:33.000Z"
+        }
+      ],
+      "insight": {
+        "tag": "Research",
+        "headline": "Buying car or bike insurance? IRDAI’s 4 new rules come into effect today; what vehicle owners should know - Livemint",
+        "teaser": null,
+        "source": "Livemint",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTjV2S1ZqVmU2RE1NWGRMWFVkQ3luSEpYSDdyT1lIZDhfbDRpcmdfZl9BYXpiQXlOdTNjYXNWb1dPRlNsTng1X0U3aFZ0Z000aWZQS2Yzck1ENXdVdk9menNzbUVwc2VfU3dZSE9NQ3pBV1dNSnBCYUxvUXVtVURXUjdzRkNnczFJZGpZS0pJQkJJQzRVVHdWMW5VaEVma2FsTTRVSm9NZ3ZSR0M2Y0NaVjJvM3ZxLVp5aU9TSHlPUGItdDVGb0xUWlhjVklBNWlWOTdEZmFjMlUwZTBLejNFbmw5MmFuaU5XTlHSAe8BQVVfeXFMTUx3OVN5clp5VUFURnVrVzFaOHYzcnFLbU9TNFVGVkVFSEUwbklzczk0ajEzbTdIUDZFYXFoTkV0dngxTnM1SDU4YWVDMFJaQTRnZWhTR2pZZ00zNHpvSURPNy1YTDFqSjlvSm9zVlZwMzluNHpFT0d2YWhpTmJ6emVmZmJrendLbnVrelBGeTlUdDFkTHN0Qi03bE45anh6aUdEMHRmdm05VHp1dHVXVlNRVmZPQWhKQWNPS2Z3N19jaUlXVDdnaUhuc3FVZ1ZJLTdPRmgtVkFpVjNYRjJXMm5ubExRSnV5NUhTUFdfWWc?oc=5",
+        "published": "2026-12-15T15:02:46.000Z",
+        "paywalled": false
+      },
+      "companyUpdates": [
+        {
+          "company": "General Insurance Corp",
+          "ticker": "GICRE",
+          "tag": "Transcript",
+          "headline": "General Insurance Corporation of India Q1 FY27 Concall: Transcript, Recording & Investor Presentation - Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUkdDZlY2TDBDTTF2a2xxcmNWVlhJRjZtUkJRb3NoSVYtLXlqZGNUNWdpb2VVUUNBV2tqcElMNG9HSk1VMkFyVS1tdWZicS1KdS11YXhOVXRnN2h0MnZvTlUwQXJyOVhNWTNCU2pWUl9PN05NU0dEZG1iaDV5eGlVRmlvQlZpZWVXY2w0ZTJNZ3o3RTZoNWp6ZVhPZDdJNHE5SzNucURkWVVaZEU?oc=5",
+          "published": "2026-12-01T22:02:58.000Z"
+        }
+      ]
     },
     {
       "id": "retail-banking",
       "name": "Retail Banking",
-      "bullets": [],
-      "candidates": [],
-      "insight": null,
-      "companyUpdates": []
+      "bullets": [
+        {
+          "tag": "Regulatory",
+          "headline": "rbi bank customer protection rules - bfsi.economictimes.indiatimes.com",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTWVMNVpUNzlEUXpqQ1hGOWNzeUdlYWVlM1J1a1ZXd3NuMTc4eU8tdFBmTHBYNXRBQnNCY1BNZzV1alo0RFZBMGxOd0RFRm16QmFTU1dmcmJjMzlrSjNmcUsyVENfUTk4SUlwQWFtcTdjWTZ1NUwyOHhweG9wSlJXaEVYM0dIVDA?oc=5",
+          "published": "2026-12-15T18:53:03.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "RBI mandates two operating models for Business Correspondents, asks banks to realign networks - bfsi.economictimes.indiatimes.com",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVGUySFFTYU5BSkVJbVdHcjM5SERkSHd4QUJJUk94QVMyZkMyTlRtdFVWcnFmM0J1VWk3b3lLbWtXSDI2Q0U5WEVWVDJtbTBKNE1tSi0yam9jbHZiWXdjVEZfcTZiU04zWXpyUjQ1dDk3LV9NU292YjhsUGptT3dvR1c5WVZKYnZXd1NEemVZd2o1RF96bG5TRVJXdThMaDY0b2JzWFJ6OTBqYnFUNE1ONGh2T0ZPRlo0ejBMOVV2UVZrdjQ4UVhVNGpkWFFmLUFEdmNfZW9PNXFSbGoxSnlDaUVsaXBwd1ls0gHuAUFVX3lxTFBaZDZTRlVtRUo2em1DcGZyc2JOTHZBRUxUV2IyV0stRjRzc2lPZzBESHR2LTdQREpXM3ZDZWtYY0JnclpFbGM1WTA1S2tLcFVONmRrbm5qQW1heFpVS1pJN0QtclZPSlp6ZjlWUF9NRUc4XzZIaEhZNnc0Q2VHVU9aZjQtejJrZEVoQXBEZEZTTmlDWlplMXZHUGJZVTZ1QjhydVNoVkRpMC1HSkVUTFl5Z0ozdDUxRTliZG9HS2xsMXV3WWpFRDdSVVBjaGlPQzhHbWZwYlFZVmNfZUtpYlRodjZaSVNEOHM0QVBiTEE?oc=5",
+          "published": "2026-12-15T17:50:30.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "Early settlement of FCNR(B) claims on depositor's death allowed by RBI - Business Standard",
+          "source": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU1ZxaVN2Qnp2QjdTb2N1X0J2MHpJMl9nUC1EcUpCeE9zOFp0eVA2d3hETHJKVnBUeUw4ekttaVpPclhoZTdMc3NlZjQ4d2hMZ2JpV2xBM0tLZXlkSmJMNTlCVzgyUjZLZW1TYi1ydmRaX2Z0WUVldjFiamhzaHdxZkFYX3o0WGp5M3VWZk9zS0pzeE9PNHU5X2ltZFAxQ3M2U0tTYW5VVTNkWVMxYVprMXhxZ3lsY1BodGZ4UTJuZUZUbWFiN1g0b2NrREdSWF81UHfSAdcBQVVfeXFMTmpsaUdsNzkyazZERlVCdlk4UlRsYk94MmJHeV9VREgtUjVfYy1NU3FOV3VhdGhPam1mWTJwMG1taVBFeUVGWUJyNzZfcXUwN0ZTZjNQSmI1dGsya1NfRkZFUDR3cnRqbmFiLTVObXkzVVdFcDFwdThKajNPN2N1RW5MejhFVjhPXzhoU3BZSTYyMUl0U1lwZ2JDV1hBMUowRzZVeXVhR29JdWliZ3ZUNGZYLThUMDE1RVRLc1RVenI4YlJsX0x5clhtSWZHNFVaLVk4R0VJR0k?oc=5",
+          "published": "2026-12-15T16:54:43.000Z"
+        }
+      ],
+      "candidates": [
+        {
+          "tag": "Regulatory",
+          "headline": "rbi bank customer protection rules - bfsi.economictimes.indiatimes.com",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTWVMNVpUNzlEUXpqQ1hGOWNzeUdlYWVlM1J1a1ZXd3NuMTc4eU8tdFBmTHBYNXRBQnNCY1BNZzV1alo0RFZBMGxOd0RFRm16QmFTU1dmcmJjMzlrSjNmcUsyVENfUTk4SUlwQWFtcTdjWTZ1NUwyOHhweG9wSlJXaEVYM0dIVDA?oc=5",
+          "published": "2026-12-15T18:53:03.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "RBI mandates two operating models for Business Correspondents, asks banks to realign networks - bfsi.economictimes.indiatimes.com",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVGUySFFTYU5BSkVJbVdHcjM5SERkSHd4QUJJUk94QVMyZkMyTlRtdFVWcnFmM0J1VWk3b3lLbWtXSDI2Q0U5WEVWVDJtbTBKNE1tSi0yam9jbHZiWXdjVEZfcTZiU04zWXpyUjQ1dDk3LV9NU292YjhsUGptT3dvR1c5WVZKYnZXd1NEemVZd2o1RF96bG5TRVJXdThMaDY0b2JzWFJ6OTBqYnFUNE1ONGh2T0ZPRlo0ejBMOVV2UVZrdjQ4UVhVNGpkWFFmLUFEdmNfZW9PNXFSbGoxSnlDaUVsaXBwd1ls0gHuAUFVX3lxTFBaZDZTRlVtRUo2em1DcGZyc2JOTHZBRUxUV2IyV0stRjRzc2lPZzBESHR2LTdQREpXM3ZDZWtYY0JnclpFbGM1WTA1S2tLcFVONmRrbm5qQW1heFpVS1pJN0QtclZPSlp6ZjlWUF9NRUc4XzZIaEhZNnc0Q2VHVU9aZjQtejJrZEVoQXBEZEZTTmlDWlplMXZHUGJZVTZ1QjhydVNoVkRpMC1HSkVUTFl5Z0ozdDUxRTliZG9HS2xsMXV3WWpFRDdSVVBjaGlPQzhHbWZwYlFZVmNfZUtpYlRodjZaSVNEOHM0QVBiTEE?oc=5",
+          "published": "2026-12-15T17:50:30.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "Early settlement of FCNR(B) claims on depositor's death allowed by RBI - Business Standard",
+          "source": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU1ZxaVN2Qnp2QjdTb2N1X0J2MHpJMl9nUC1EcUpCeE9zOFp0eVA2d3hETHJKVnBUeUw4ekttaVpPclhoZTdMc3NlZjQ4d2hMZ2JpV2xBM0tLZXlkSmJMNTlCVzgyUjZLZW1TYi1ydmRaX2Z0WUVldjFiamhzaHdxZkFYX3o0WGp5M3VWZk9zS0pzeE9PNHU5X2ltZFAxQ3M2U0tTYW5VVTNkWVMxYVprMXhxZ3lsY1BodGZ4UTJuZUZUbWFiN1g0b2NrREdSWF81UHfSAdcBQVVfeXFMTmpsaUdsNzkyazZERlVCdlk4UlRsYk94MmJHeV9VREgtUjVfYy1NU3FOV3VhdGhPam1mWTJwMG1taVBFeUVGWUJyNzZfcXUwN0ZTZjNQSmI1dGsya1NfRkZFUDR3cnRqbmFiLTVObXkzVVdFcDFwdThKajNPN2N1RW5MejhFVjhPXzhoU3BZSTYyMUl0U1lwZ2JDV1hBMUowRzZVeXVhR29JdWliZ3ZUNGZYLThUMDE1RVRLc1RVenI4YlJsX0x5clhtSWZHNFVaLVk4R0VJR0k?oc=5",
+          "published": "2026-12-15T16:54:43.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "RBI gives banks more freedom to decide what services banking agents can offer - CNBC TV18",
+          "source": "CNBC-TV18",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzNYbk9hckZsaHRjTFQ5aElranZLS2h3eXVUdWY1el9SemdGdmZ0WWU4TnJoVnJpamozVXhwWkZmYmExQWZyMUI1QmE5N2ptT3hCcS1kdDM1N2hQUGFUWjlEWWJ3c2k0cHlYdnRWUGNFRXR2OFdGZmZycU5ZSnVqUnJSVkM4bC1rMXVPZFhVRE95Zzh3eVVQWUNCaGhNWXpWVmhmcC1UOXluam5nYUlfZzNvdW5JeEU5SXdmaTJ2cS1rZ2plU2R30gHMAUFVX3lxTFBzZ2FmRElkbkVMaXctbFhDUzZvUEhxVXNVbGJHZVJUZmlHQjNDbFJyamhWZWJWU3JXU3R0S3ZLUDN1dzB4Ujk0SVFGVEVRdDFxLU1rOTZzamhLNjRaQ0wtQndKMmdmdEx0QUxYNExiNVFmb0tuZjN2cWZDZDVXSUZsUHJBbDhoMmpERkx4S0lDbHhnaGdUNlUzV0FZeVNVRmNudUk5Mk50WXR4NFVQQm1fNG90TFZkRlMzWmplcGljNWNnQW5OdUJCVm5hUA?oc=5",
+          "published": "2026-12-15T15:37:37.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "RBI overhauls business correspondent norms, prohibits credit risk-sharing - Business Standard",
+          "source": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPenZ6RnQzUWZVelNTblNGano1dE54RmVBeWRENXlLS192dHNDQnpQVFVOV21udm1lNV8xVWh6V0RfWHFhdXN3T0Z4V3h6UVZOMjBlM19QVGRjTHNhakdqTkVsbkhjcVJoa3lCWWdLNjlFUVJSRkkwSjB5cVliV0thNVJ2ejNrbjlNNlV4cmJQMlRJZi1BRWlWR0p0cVl0RkdiZDV0elYwZUVVY3MwSjNPakM4REsxdS1oNTNGMTBoZ2JkMF8wME5QcDg0eWYyb3NBYjhWRmtR0gHbAUFVX3lxTE5oQXl1U3VuN1VYY2NjNEFjbjhvN25Bc2Y3aGxQOHRWWFdGZHVOMWFPWXNHWFJVZUtQbmU0WWtOT2laYV9FVldNcmdiVlByLTJ6cHFqOTd0Wlo4TEpGOVFQT1k2RUtZSlB1dUlvb25iTm93YVZfVERSNVNySm9SYjFCUXVtYV8yMHdUbFZiU28tbGhPMHVVblFUWHBrNnZVMjRucl8ydlJtQm5NbG5zdmloM1lRUnpfWGRnT21nZG95WVpDZ2FXeHBKVmNIZXNOeU1FQjdaTVVBb01JMA?oc=5",
+          "published": "2026-12-15T15:28:41.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "RBI faces twin pressure as inflation tops 6%, trade gap hits record - Business Standard",
+          "source": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYnVVT3hGa01wYTMyLWtpNTNZZUJlc1NydC1pcjZmdDJhaTB3S1B3VVRmVzVhVjZHcFloNHpzeEs4M0tmVlZZeGtoT0dta1E2SGZfSy1nWlphbFJhdWZCY1dfZlpTV01LMi1EUWV5X0dGa2NrakRfeTdvRVA0UW9lSjFPelVVaUNoV1ZhUjVyNlo5aGpOYjFrWVhJdnV2RDNhRUsyckVUZXZ5S1JPbXB2aDM2b2Z0RlZjZ1FzV0hjR010bmV0QmdLNWpjSFTSAdIBQVVfeXFMTmppMFZsemtoQXVhb3R4WVNuMF94d3VEQ2czM21LSnRsM296a3I5VllLcy1mQ3ZCZHBSOFo1X0VEMHUyOEhYYy1BU1FhT2ZPZlkwZFAyT09ZZ09oMFk0X0k5ejJmVlRDMkF4Z2hURjRYYjYtSDVmSG9yTkl6YmI2ZUFXMmJDOTZwYnhQd3hudTJEMDNsZFFDcUZMNlk3VXVaQzhSMmx2WDJWSXBzakFTeEZvOTVJVzNEMHFhc1lHbUVFZTZaNWxublI3c3JYWThaSFB3?oc=5",
+          "published": "2026-12-15T04:17:45.000Z"
+        },
+        {
+          "tag": "Leadership",
+          "headline": "hdfc bank senior executive appointments - bfsi.economictimes.indiatimes.com",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTHJXTFZPM0RsOVB5aXBlbDc3Rm9qd29CS1RXYS1Ld1V1aGwtdmNPUk1EeXhwbWx2NHA0Q3VKai1UVnFQNWk4R2pkYmMydzJJTEFNT0U5c3VhX3pwM3NWMGRsdHlEX2FqWVlnenRsbTlRVEZqb1lwNVNWZ3hvb1N6U0NmTmF3Q0U4SVJiM0lB?oc=5",
+          "published": "2026-12-15T17:19:22.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "RBI proposes 30-day limit for grievance redressal, centralised complaint management system - MediaNama",
+          "source": "MediaNama",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVnZma0V1Vm1FMWdad0ZOcTdVbU9IWlMwYlJoU2VpZ0ZfU1ZiMTRIdEFzd3Eyd3NpX0ZyU2lYRkc0ODUwdXp0TEpNWGZaOXFLWWJ6RUZLc2FqWFpyWGtRMnZzbG1vb2FzektWYjRDSjBCaE8zNzVaMXNoNDNFNFZsYTRiQ2xMZVd3bGFpWnU5dXY0am1X?oc=5",
+          "published": "2026-12-15T09:15:38.000Z"
+        }
+      ],
+      "insight": {
+        "tag": "Research",
+        "headline": "RBI allows banks more flexibility in what business correspondents can do - Livemint",
+        "teaser": null,
+        "source": "Livemint",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTGFJUFREYWdGN3ZyaFlWbFQ4QVlBeng0M3FzTnFrRWV0eHdjTGRrd0ZkSWtOQTdaX1NBbC13THdEX1FqR2NiVHg1MVdhM21tNGI3UjRiMmhIOG1CMlQwNHN1UHlMNWNoZkZNc0FEZ2pIMVpYQ0t6MlctWm8yd29JcW9GUnc4Rk9rQnNyRV9nWnZXNlVrVk9KbkNtY2Y3Um9xd1hqOGpyZUdhQkdjdV95alpJY25oZ1hXcEktUHE3SdIBxAFBVV95cUxNclNieVpBMHlFMnMtV196S2dMTll1S0R2bGpNVm9UT21LWmhQZkNaOHFoZkJmVEtFaEtYZy1FVDY1akRQbHo2MVl1NUVjOVhvRnU0MEIzRV9XZ1h3dTJ3NFgyNlRhaDUyejdpeEtJUlJxWEp5aHFjSmNoTmVPbEluQ0o4QWR5UnRZVjJPVEhPWnNHajlRYmt1ZWRCNlJCNHplRDgyUjd1dVZqaU9CVW43MGM1RTlGVXp1RTJVeG1DQTlvX1E0?oc=5",
+        "published": "2026-12-15T15:47:03.000Z",
+        "paywalled": false
+      },
+      "companyUpdates": [
+        {
+          "company": "Kotak Mahindra Bank",
+          "ticker": "KOTAKBANK",
+          "tag": "Transcript",
+          "headline": "Kotak Mahindra Bank Ltd Q1 FY27 Concall: Transcript, Recording & Investor Presentation - Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdGxWOXlORXRHUFJ6NW1XUlU2cy1rQ3UzeWhINnZOd0JtNzEyU0JJemRpQjJRMlQ1NjJBOGZMZDh3SUNrMHM3b2ZiWGVjaDlVX1Y1S3pESU1ITzdKZXRHdnVRR0VQTTI1WkRmWk1kT0RrNzF4a3dwd0JZUzlpc21SYkgtZEdKZzB4RFNfZXNYakxLY3B3TnhF?oc=5",
+          "published": "2026-12-15T00:07:14.000Z"
+        },
+        {
+          "company": "IndusInd Bank",
+          "ticker": "INDUSINDBK",
+          "tag": "Presentation",
+          "headline": "IndusInd Bank INDUSINDBK Investor Presentation December 2026 - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMndvZUtQaUY0Zl84Ym5QQlZnM2x5SWNqV05PNk5mM1JRc0M5a1lKd01kcGdqVjFHYlZxbWJXRFFkZnlCUmNEQnNJejFBZ3BfOHJJaElZdUg0bmU3Z0hWclE4VTJlbWVEVjNGTXdlOTV4Zk5SQlh0WHNMUkllYi1OTHlTVmE0TUdaNzBIRzBRZVY5YzhmX2FISW55MlFwSFVWc0dvX0o4MnQ4VHlwZVpKVU0zU2szaHlEUnpEbU50bkpQV1hHTXc?oc=5",
+          "published": "2026-12-15T03:34:00.000Z"
+        },
+        {
+          "company": "Axis Bank",
+          "ticker": "AXISBANK",
+          "tag": "Presentation",
+          "headline": "Axis Bank (NSE:AXISBANK) Releases Investor Presentation from November 2026 Analyst and Institutional Investor Meet - Ka…",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdHNKMUEzbnRZUTRQRzN1cUZIckxMcVd2TTZvaW1HVk5sOExSWEJRcXJHZnVUSzdFLXVwcGkyWWhMTG5sZWxFSVhDeW40VGZCbkN3d0pHUzdiLXhzYm1ORWU2SS1PcnY3dUtfVER1LUhKTGVIQXFjbHdTTm5qR2dXQ2Y2LXZucXVwcW5mdTNmWVp0Snh1YzNZU3lHM2xWNGFUSGJuWlQ1Zi12R1dhOTdDLVlQNE04NkdrRGlaWTN4S25BbmNFYWZXVjJQQi0weWRXYTUyMWUzdC1Eb2N1YkF2eXRMZTI0ckFKOGhjU19TMA?oc=5",
+          "published": "2026-11-30T08:00:00.000Z"
+        }
+      ]
     }
   ]
 }

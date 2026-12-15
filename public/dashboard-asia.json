@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T16:23:52.342Z",
+  "generatedAt": "2026-12-15T20:47:35.835Z",
   "region": "Asia",
   "title": "Asia FIG Bytes",
   "regionId": "asia",
@@ -30,10 +30,79 @@
     {
       "id": "asset-management",
       "name": "Asset Management",
-      "bullets": [],
-      "candidates": [],
-      "insight": null,
-      "companyUpdates": []
+      "bullets": [
+        {
+          "tag": "Product",
+          "headline": "VanEck Vietnam ETF, 0LLQ:LSE:USD performance - Financial Times",
+          "source": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BTm80X0xNbktJUEJEUlMtekdlMzJLcEV6YXlwVjc0bzdhR2QtbmtkdnYxamt4WVpZemktZWg1cWVqV0g2NTJqcDFURkQzMlUyTnVWd1d2NmxhZkRnU2tINjVsRUVxUUp3WjhTbHlSTUZmQm5lTGp3Nw?oc=5",
+          "published": "2026-12-14T23:23:33.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "CSOP Brings Hong Kong-Listed Emerging AI Leaders to Malaysia with Secondary Listing of CSOP Hang Seng Pioneer Technology Index ETF - Newswav",
+          "source": "Newswav",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVkNvREE5c0hPUzAxXzlzWjFNMTZ0NV9pRko4ZkZZeDRyUExIcUdnQXU4YzBjT3pTazJQY2dUa2ZfOU1DdjZ2RDBGU0k5QVNwaVlLV2JvLVY2V2FsTkhpSU1xbHdvR2pPX1MyNTNySE9CUXNqeVAwZDUyUFBzeHNTQThxWkRCWC03djlEZXVFLVgwYzMzZkFNVDFRRDNVdHloRHozb0czdVlCV1B5TjI5RlFUUkxPR2s?oc=5",
+          "published": "2026-12-15T06:13:31.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "Bursa’s 1st Hong Kong ETF cross-listings allow ringgit trading - The Malaysian Reserve",
+          "source": "The Malaysian Reserve",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMlJlcXJubjhqUll0eFBBY0t5MUlWU1h5TEVRcnhqcUY1MTZZUlV4VmExSnpqdjR3d2V4TjhIaHV2RDJLNzNhVFdqbHBwa0F6VEZfMm9hY3R1bDNISWlaSWxCdmdGU2x0NnREc2ZWVGo3YWFTaXpZVFJuVjkwQ3JsXzVSdjNUdl93WWlOMnFkT3NrYjh2djBFOV9hUDZ0NEZPX25kaENaTVA?oc=5",
+          "published": "2026-12-15T01:11:28.000Z"
+        }
+      ],
+      "candidates": [
+        {
+          "tag": "Product",
+          "headline": "VanEck Vietnam ETF, 0LLQ:LSE:USD performance - Financial Times",
+          "source": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BTm80X0xNbktJUEJEUlMtekdlMzJLcEV6YXlwVjc0bzdhR2QtbmtkdnYxamt4WVpZemktZWg1cWVqV0g2NTJqcDFURkQzMlUyTnVWd1d2NmxhZkRnU2tINjVsRUVxUUp3WjhTbHlSTUZmQm5lTGp3Nw?oc=5",
+          "published": "2026-12-14T23:23:33.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "CSOP Brings Hong Kong-Listed Emerging AI Leaders to Malaysia with Secondary Listing of CSOP Hang Seng Pioneer Technology Index ETF - Newswav",
+          "source": "Newswav",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVkNvREE5c0hPUzAxXzlzWjFNMTZ0NV9pRko4ZkZZeDRyUExIcUdnQXU4YzBjT3pTazJQY2dUa2ZfOU1DdjZ2RDBGU0k5QVNwaVlLV2JvLVY2V2FsTkhpSU1xbHdvR2pPX1MyNTNySE9CUXNqeVAwZDUyUFBzeHNTQThxWkRCWC03djlEZXVFLVgwYzMzZkFNVDFRRDNVdHloRHozb0czdVlCV1B5TjI5RlFUUkxPR2s?oc=5",
+          "published": "2026-12-15T06:13:31.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "Bursa’s 1st Hong Kong ETF cross-listings allow ringgit trading - The Malaysian Reserve",
+          "source": "The Malaysian Reserve",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMlJlcXJubjhqUll0eFBBY0t5MUlWU1h5TEVRcnhqcUY1MTZZUlV4VmExSnpqdjR3d2V4TjhIaHV2RDJLNzNhVFdqbHBwa0F6VEZfMm9hY3R1bDNISWlaSWxCdmdGU2x0NnREc2ZWVGo3YWFTaXpZVFJuVjkwQ3JsXzVSdjNUdl93WWlOMnFkT3NrYjh2djBFOV9hUDZ0NEZPX25kaENaTVA?oc=5",
+          "published": "2026-12-15T01:11:28.000Z"
+        }
+      ],
+      "insight": {
+        "tag": "Research",
+        "headline": "83118 – Historical Data – Harvest Funds (Hong Kong) ETF - Harvest MSCI China A Index ETF (RMB Counter) - Morningstar",
+        "teaser": null,
+        "source": "Morningstar",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vVDFseFBtYnVJaWs1WGEtdExVTE1YZlYxVF9hQkRLZy1MVTFuLTZhVFpuU1RMYUJ0U0dLYkJudWdWYjdWWWVHdEJ0X09PT2RHc0RYM1BQTGVXdk9ucnlvbXUzY2JWTHV3YTNj?oc=5",
+        "published": "2026-12-15T03:43:23.000Z",
+        "paywalled": false
+      },
+      "companyUpdates": [
+        {
+          "company": "Schroders",
+          "ticker": "SDR",
+          "tag": "Transcript",
+          "headline": "h Baidu HK SDR 10to1 (HBUD.SI) Q3 FY2026 earnings call transcript - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX1R2eTVteTBZSWRGTGJkT1FJYmltT3FKcWgtNFRNS2ZUcXd0Q2pmQkM2UlBXbXVnc2w5bXRpN1k0Rmd5MzAycG4xSEQ4cEtETXZZcEd0cGtieFRBbGRsTElQMHlzb3NvT2JIcWI4bm1kM2x2U1d5ZGdoSXl3MzVfTDhLTTNzOFl5ZU1yN01lTjFDZjFK?oc=5",
+          "published": "2026-11-16T08:00:00.000Z"
+        },
+        {
+          "company": "Fidelity International",
+          "ticker": "FIL",
+          "tag": "Analyst Report",
+          "headline": "Fidelity International launches equity research Ucits ETF - Funds Europe",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdmVlS1JCRGE3ME51a3BsYVdfdGhuTlFHaFVnMENTdnYyanZoaGVVaG9YMzFuM1dKc2Q3eUQtYmhNVDBUQXB2QzlqMVRWSlJjOXIwcWtDN2lzWGducDZhc01nUlVNc1loMFhaTHlSak03WEdaOUQ1U0h4bi1XajRhWUpickZ1TkxyV0lr?oc=5",
+          "published": "2026-11-23T08:00:00.000Z"
+        }
+      ]
     },
     {
       "id": "wealth-management",
@@ -41,21 +110,63 @@
       "bullets": [],
       "candidates": [],
       "insight": null,
-      "companyUpdates": []
+      "companyUpdates": [
+        {
+          "company": "UBS Group",
+          "ticker": "UBS",
+          "tag": "Transcript",
+          "headline": "Altria Group (MO) Q1 2026 Earnings Call Transcript - Fortune",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44dnctWFpHTmotZGFTQ0hFUDNPQXJacTZ4dkVocElaMWgyMTZSUGtUSExLZUhUY1hSSjJxdWc4cG9IUkk4aWd1bkptWlB5cEdHSnFyXzFac2lmTnlwWVEyYmFrc3BmSDEtblE?oc=5",
+          "published": "2026-11-27T20:43:01.000Z"
+        }
+      ]
     },
     {
       "id": "insurance",
       "name": "Insurance",
       "bullets": [],
       "candidates": [],
-      "insight": null,
-      "companyUpdates": []
+      "insight": {
+        "tag": "Research",
+        "headline": "Hong Kong insurers may face mass payouts if costs lead to policy exits: report - South China Morning Post",
+        "teaser": null,
+        "source": "South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYnhzVi1ST25HUnlsdmllc2g2SklFQ3ZWUU05S25saGowaWhPaENBWnNQbDZJYlRCQkF0aHZ4RmVXWXJ2LVFXVnBwRDZWeTNySVlFNkgyN1JfV0RyT3ZCOXJaRkNacHM0UmJQUTBGdWszYmZPQXhPbjVLRGJ2WmYzT25VckptY2lYc3FlckVDZmN6bG40M3Q4X0tLbWUtU21tbTZhSkRQZGlHaFJEMnNYVWdjSF9HSDhrYVBmbmdFcTVBdFpibGtmMVp2c0Z3NDB2bkI4V25NaWtRaEhkdEHSAd4BQVVfeXFMTVJQbzNyMHRBNHhHVFpjZElVM1dJdnNNQ2JQMUlNOGFUQ1V2dm1iTjV5d0haVE53ZEo1eXRsa0tuTmNHNEk5aEpUWTZUVGROSXNmTWVyVUZzUzl2WmI5NXo0RzRrT3pJaThxdHJHd0JfejFvMzlzYkpUUHJqS2RaMjhCNEtzbUR0bjVweE40TjV5dHFORjNuR1YtbXU5N04zY05PMG5uOEFZcDV6Vl8yTnJlZEFfVXV4Wm5TNjU5NFZHSFlyMkZtVXRiV1RCNGU4RkVYcE51N2VjbjI5ZDlR?oc=5",
+        "published": "2026-12-09T03:00:17.000Z",
+        "paywalled": false
+      },
+      "companyUpdates": [
+        {
+          "company": "QBE Insurance",
+          "ticker": "QBE.AX",
+          "tag": "Transcript",
+          "headline": "One-page transcript, 25-page truth: QBE fraud conviction tossed - Insurance Business",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUjBQSVk5M0ZObDBfbk1PN2pNZU9aTjdrMlgtS2lQaURibWVvOERuNkFBOUF0eVBkeTIwTVk0Z2lOS0N4WWozVVRZMVNPZlE4eFBqX0dxNFp2MTFCWDJHQWhkVnp5UFV3bE9pdFVpX21iajY0NWhTTXJnYl9jRDdTLXZULTh1ZHBKXzVMQTNSUVM1SDBzeXpLRTM5R3NtRUZTX19BalIyQkIwV21HSGx1Q1IySll4Y0ZPWFVaUTBwU3d3bEZTS2UxQ1h4dw?oc=5",
+          "published": "2026-12-07T20:47:05.000Z"
+        }
+      ]
     },
     {
       "id": "retail-banking",
       "name": "Retail Banking",
-      "bullets": [],
-      "candidates": [],
+      "bullets": [
+        {
+          "tag": "Product",
+          "headline": "GXS Savings Account review: Earn up to 2.60% p.a. with latest Boost Pocket promotion - Beansprout - Singapore’s Leading Financial Insight…",
+          "source": "Beansprout - Singapore’s Leading Financial Insights Platform - Growbeansprout.com",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kRGJXZEN2SmtnV2oyVTRubHpEbUNJWTN0QXRQdWhKS2EyaWVORDBnSURWT0lhY2xxZWRkV2NYOVQxUEd2LXA3cFEzcElvTFpvRXlGQUlfbXF0MXRVSWV4QVZDcVpzWHZzUHc?oc=5",
+          "published": "2026-12-13T08:00:00.000Z"
+        }
+      ],
+      "candidates": [
+        {
+          "tag": "Product",
+          "headline": "GXS Savings Account review: Earn up to 2.60% p.a. with latest Boost Pocket promotion - Beansprout - Singapore’s Leading Financial Insight…",
+          "source": "Beansprout - Singapore’s Leading Financial Insights Platform - Growbeansprout.com",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kRGJXZEN2SmtnV2oyVTRubHpEbUNJWTN0QXRQdWhKS2EyaWVORDBnSURWT0lhY2xxZWRkV2NYOVQxUEd2LXA3cFEzcElvTFpvRXlGQUlfbXF0MXRVSWV4QVZDcVpzWHZzUHc?oc=5",
+          "published": "2026-12-13T08:00:00.000Z"
+        }
+      ],
       "insight": null,
       "companyUpdates": [
         {
