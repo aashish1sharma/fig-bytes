@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T20:47:35.835Z",
+  "generatedAt": "2026-12-16T12:47:32.700Z",
   "region": "Asia",
   "title": "Asia FIG Bytes",
   "regionId": "asia",
@@ -33,13 +33,6 @@
       "bullets": [
         {
           "tag": "Product",
-          "headline": "VanEck Vietnam ETF, 0LLQ:LSE:USD performance - Financial Times",
-          "source": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BTm80X0xNbktJUEJEUlMtekdlMzJLcEV6YXlwVjc0bzdhR2QtbmtkdnYxamt4WVpZemktZWg1cWVqV0g2NTJqcDFURkQzMlUyTnVWd1d2NmxhZkRnU2tINjVsRUVxUUp3WjhTbHlSTUZmQm5lTGp3Nw?oc=5",
-          "published": "2026-12-14T23:23:33.000Z"
-        },
-        {
-          "tag": "Product",
           "headline": "CSOP Brings Hong Kong-Listed Emerging AI Leaders to Malaysia with Secondary Listing of CSOP Hang Seng Pioneer Technology Index ETF - Newswav",
           "source": "Newswav",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVkNvREE5c0hPUzAxXzlzWjFNMTZ0NV9pRko4ZkZZeDRyUExIcUdnQXU4YzBjT3pTazJQY2dUa2ZfOU1DdjZ2RDBGU0k5QVNwaVlLV2JvLVY2V2FsTkhpSU1xbHdvR2pPX1MyNTNySE9CUXNqeVAwZDUyUFBzeHNTQThxWkRCWC03djlEZXVFLVgwYzMzZkFNVDFRRDNVdHloRHozb0czdVlCV1B5TjI5RlFUUkxPR2s?oc=5",
@@ -54,13 +47,6 @@
         }
       ],
       "candidates": [
-        {
-          "tag": "Product",
-          "headline": "VanEck Vietnam ETF, 0LLQ:LSE:USD performance - Financial Times",
-          "source": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BTm80X0xNbktJUEJEUlMtekdlMzJLcEV6YXlwVjc0bzdhR2QtbmtkdnYxamt4WVpZemktZWg1cWVqV0g2NTJqcDFURkQzMlUyTnVWd1d2NmxhZkRnU2tINjVsRUVxUUp3WjhTbHlSTUZmQm5lTGp3Nw?oc=5",
-          "published": "2026-12-14T23:23:33.000Z"
-        },
         {
           "tag": "Product",
           "headline": "CSOP Brings Hong Kong-Listed Emerging AI Leaders to Malaysia with Secondary Listing of CSOP Hang Seng Pioneer Technology Index ETF - Newswav",
@@ -90,9 +76,9 @@
           "company": "Schroders",
           "ticker": "SDR",
           "tag": "Transcript",
-          "headline": "h Baidu HK SDR 10to1 (HBUD.SI) Q3 FY2026 earnings call transcript - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX1R2eTVteTBZSWRGTGJkT1FJYmltT3FKcWgtNFRNS2ZUcXd0Q2pmQkM2UlBXbXVnc2w5bXRpN1k0Rmd5MzAycG4xSEQ4cEtETXZZcEd0cGtieFRBbGRsTElQMHlzb3NvT2JIcWI4bm1kM2x2U1d5ZGdoSXl3MzVfTDhLTTNzOFl5ZU1yN01lTjFDZjFK?oc=5",
-          "published": "2026-11-16T08:00:00.000Z"
+          "headline": "t AIS TH SDR 10to1 (TADD.SI) Q4 FY2025 earnings call transcript - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbjBySWk0enExclVudmR5UkZzSE9DNHk1Yy1BblZHNmdfNVNYWG5MLUNqd2pmRS16ZEJQVFcyTHhlbzBHNXRnR3pvM1c2OFpBTkJtb1dXd282RHlBa1JRU0ZHM2NOd09YV281MWZfb3JQakNqVVV3dGVHelNPQUFkWWpQUlgzTnMxVUZiYnJtZkF1cTJQMFE?oc=5",
+          "published": "2026-12-15T23:37:30.000Z"
         },
         {
           "company": "Fidelity International",
@@ -112,12 +98,20 @@
       "insight": null,
       "companyUpdates": [
         {
+          "company": "HSBC",
+          "ticker": "HSBC",
+          "tag": "Transcript",
+          "headline": "Video Transcript Zooming In: Investing in Infrastructure - HSBC Private Bank",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQRktSV1Bad0dBRnRoekhHQ1NwSUpMRURyT0QtUVRENE9sbTFEWXN1X2tBOUVwS0MtUlp0c0pVcFpZTTNpNVN4Y1RScHB2enlmdkllVjZfQzV2RGtITkhWbGt4VHdlOW13ZVJsMlU2ZXBwYmNxTGdKdnpxOTJhVVhsVVc5T0UwX0lnNW9SOHJDSHI5a2NreXVOVWZyRE4xR0M1allCVVFzYmlLZWIzMndzMFNFR2JfNmlINjQwVnlGUGt4MkpWLTBFWmJkVlROMXYyQ1hlWG5KLVBuQjVGVmVkSlU0am1EcnlMTlpKNFhIRXp2ZWZrdmVlSDFqUk94NlN2?oc=5",
+          "published": "2026-12-15T23:23:26.000Z"
+        },
+        {
           "company": "UBS Group",
           "ticker": "UBS",
           "tag": "Transcript",
-          "headline": "Altria Group (MO) Q1 2026 Earnings Call Transcript - Fortune",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44dnctWFpHTmotZGFTQ0hFUDNPQXJacTZ4dkVocElaMWgyMTZSUGtUSExLZUhUY1hSSjJxdWc4cG9IUkk4aWd1bkptWlB5cEdHSnFyXzFac2lmTnlwWVEyYmFrc3BmSDEtblE?oc=5",
-          "published": "2026-11-27T20:43:01.000Z"
+          "headline": "Lam Research Corp UBS Global Technology and AI Conference Transcript - GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoQzVIOHBjOEpXT1VZRW1CV2t2SktIWGZLUFVoczJhRnd1cFZNZVA5TFhsQWRGbkQ4QkRNTjU0UFp0V2pkbmdvLU5ueGplYVhldjgwY3VlaE5uSmVURzZkWGxCd2VBekZndXBsdnpWMA?oc=5",
+          "published": "2026-12-01T08:00:00.000Z"
         }
       ]
     },
@@ -126,15 +120,7 @@
       "name": "Insurance",
       "bullets": [],
       "candidates": [],
-      "insight": {
-        "tag": "Research",
-        "headline": "Hong Kong insurers may face mass payouts if costs lead to policy exits: report - South China Morning Post",
-        "teaser": null,
-        "source": "South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYnhzVi1ST25HUnlsdmllc2g2SklFQ3ZWUU05S25saGowaWhPaENBWnNQbDZJYlRCQkF0aHZ4RmVXWXJ2LVFXVnBwRDZWeTNySVlFNkgyN1JfV0RyT3ZCOXJaRkNacHM0UmJQUTBGdWszYmZPQXhPbjVLRGJ2WmYzT25VckptY2lYc3FlckVDZmN6bG40M3Q4X0tLbWUtU21tbTZhSkRQZGlHaFJEMnNYVWdjSF9HSDhrYVBmbmdFcTVBdFpibGtmMVp2c0Z3NDB2bkI4V25NaWtRaEhkdEHSAd4BQVVfeXFMTVJQbzNyMHRBNHhHVFpjZElVM1dJdnNNQ2JQMUlNOGFUQ1V2dm1iTjV5d0haVE53ZEo1eXRsa0tuTmNHNEk5aEpUWTZUVGROSXNmTWVyVUZzUzl2WmI5NXo0RzRrT3pJaThxdHJHd0JfejFvMzlzYkpUUHJqS2RaMjhCNEtzbUR0bjVweE40TjV5dHFORjNuR1YtbXU5N04zY05PMG5uOEFZcDV6Vl8yTnJlZEFfVXV4Wm5TNjU5NFZHSFlyMkZtVXRiV1RCNGU4RkVYcE51N2VjbjI5ZDlR?oc=5",
-        "published": "2026-12-09T03:00:17.000Z",
-        "paywalled": false
-      },
+      "insight": null,
       "companyUpdates": [
         {
           "company": "QBE Insurance",
@@ -151,31 +137,53 @@
       "name": "Retail Banking",
       "bullets": [
         {
-          "tag": "Product",
-          "headline": "GXS Savings Account review: Earn up to 2.60% p.a. with latest Boost Pocket promotion - Beansprout - Singapore’s Leading Financial Insight…",
-          "source": "Beansprout - Singapore’s Leading Financial Insights Platform - Growbeansprout.com",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kRGJXZEN2SmtnV2oyVTRubHpEbUNJWTN0QXRQdWhKS2EyaWVORDBnSURWT0lhY2xxZWRkV2NYOVQxUEd2LXA3cFEzcElvTFpvRXlGQUlfbXF0MXRVSWV4QVZDcVpzWHZzUHc?oc=5",
-          "published": "2026-12-13T08:00:00.000Z"
+          "tag": "Press",
+          "headline": "APAC Banks Race to Intercept Scam Payments - Fintech Singapore",
+          "source": "Fintech Singapore",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUTBuYWFNSGZ2dDRlbnVTMG5WNDg1MHZvaklZd1pmb003OWRTQVFvT3IxamFqaUpPczN2VVFpaDRqQ0xFcEE3UjFrR2NMbmUwRVRzb1dfSksxNUFaTVVEazE1VW5oNzgycTJ6TU14ekRveTU1dWYtTzhaRXRwNlhfdk1B?oc=5",
+          "published": "2026-12-16T08:09:49.000Z"
+        },
+        {
+          "tag": "Press",
+          "headline": "Tech Bytes: Australia accelerates digital payments overhaul as banking infrastructure enters new era - Proactive financial news",
+          "source": "Proactive financial news",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQd01UNlBMWUNQNHgyRU9YRlItemU5UFM3cDZubEpLd3lzX2dERG9Ha2tOV0QySkJFYlp1ODI0aXVBMGxabnB4ZW0xUGZjMmc5SWJ3cTFQaFMtOVMycDd4S1Y3T3RWMGxDWnpmMjZZMUdPOE1MZkRSNVlrN21BYnlyMzlGaWpJV2RSWHhZWHI1RkNFWFdBaXJaNFZTZ3B4a3ZuRTBnRTlESlphM3lVa01fMWVUeTZrb2x1d3NqVmw2YXdUQTM4OWhBS01PN0F5UDBNTkZERTd6SHRXYkp4TXVBVm5XYS1vaER4Wmc1clB2SUpFOUU0ekZ1Njk0cXVMems?oc=5",
+          "published": "2026-12-16T04:26:00.000Z"
         }
       ],
       "candidates": [
         {
-          "tag": "Product",
-          "headline": "GXS Savings Account review: Earn up to 2.60% p.a. with latest Boost Pocket promotion - Beansprout - Singapore’s Leading Financial Insight…",
-          "source": "Beansprout - Singapore’s Leading Financial Insights Platform - Growbeansprout.com",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kRGJXZEN2SmtnV2oyVTRubHpEbUNJWTN0QXRQdWhKS2EyaWVORDBnSURWT0lhY2xxZWRkV2NYOVQxUEd2LXA3cFEzcElvTFpvRXlGQUlfbXF0MXRVSWV4QVZDcVpzWHZzUHc?oc=5",
-          "published": "2026-12-13T08:00:00.000Z"
+          "tag": "Press",
+          "headline": "APAC Banks Race to Intercept Scam Payments - Fintech Singapore",
+          "source": "Fintech Singapore",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUTBuYWFNSGZ2dDRlbnVTMG5WNDg1MHZvaklZd1pmb003OWRTQVFvT3IxamFqaUpPczN2VVFpaDRqQ0xFcEE3UjFrR2NMbmUwRVRzb1dfSksxNUFaTVVEazE1VW5oNzgycTJ6TU14ekRveTU1dWYtTzhaRXRwNlhfdk1B?oc=5",
+          "published": "2026-12-16T08:09:49.000Z"
+        },
+        {
+          "tag": "Press",
+          "headline": "Tech Bytes: Australia accelerates digital payments overhaul as banking infrastructure enters new era - Proactive financial news",
+          "source": "Proactive financial news",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQd01UNlBMWUNQNHgyRU9YRlItemU5UFM3cDZubEpLd3lzX2dERG9Ha2tOV0QySkJFYlp1ODI0aXVBMGxabnB4ZW0xUGZjMmc5SWJ3cTFQaFMtOVMycDd4S1Y3T3RWMGxDWnpmMjZZMUdPOE1MZkRSNVlrN21BYnlyMzlGaWpJV2RSWHhZWHI1RkNFWFdBaXJaNFZTZ3B4a3ZuRTBnRTlESlphM3lVa01fMWVUeTZrb2x1d3NqVmw2YXdUQTM4OWhBS01PN0F5UDBNTkZERTd6SHRXYkp4TXVBVm5XYS1vaER4Wmc1clB2SUpFOUU0ekZ1Njk0cXVMems?oc=5",
+          "published": "2026-12-16T04:26:00.000Z"
         }
       ],
       "insight": null,
       "companyUpdates": [
+        {
+          "company": "HSBC",
+          "ticker": "HSBC",
+          "tag": "Transcript",
+          "headline": "Video Transcript Zooming In: Investing in Infrastructure - HSBC Private Bank",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQRktSV1Bad0dBRnRoekhHQ1NwSUpMRURyT0QtUVRENE9sbTFEWXN1X2tBOUVwS0MtUlp0c0pVcFpZTTNpNVN4Y1RScHB2enlmdkllVjZfQzV2RGtITkhWbGt4VHdlOW13ZVJsMlU2ZXBwYmNxTGdKdnpxOTJhVVhsVVc5T0UwX0lnNW9SOHJDSHI5a2NreXVOVWZyRE4xR0M1allCVVFzYmlLZWIzMndzMFNFR2JfNmlINjQwVnlGUGt4MkpWLTBFWmJkVlROMXYyQ1hlWG5KLVBuQjVGVmVkSlU0am1EcnlMTlpKNFhIRXp2ZWZrdmVlSDFqUk94NlN2?oc=5",
+          "published": "2026-12-15T23:23:26.000Z"
+        },
         {
           "company": "Standard Chartered",
           "ticker": "STAN",
           "tag": "Transcript",
           "headline": "Transcript: Stan Druckenmiller Interview with Iliana Bouzali at TomorrowX Summit - The Singju Post",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdHkzWDZIVlZRMjJxOHZNWWM4UnlxMTIxSTVYTUVWb1pyMHFBenllTGRmUW94aDF1TzZZczMxd2JtMkpiNUgwTjRKdWtoTGxsWWd3UldaZHB3eC1ZZl94enBUZzVUZnFBT1F1aW1tUVd3Wlg3WHczbGtEdlNCZ181MUlneU5JYnBlR2hFbE96S0JBbHhSTlVpTWZveVh3QjRnS3Q4a0x3?oc=5",
-          "published": "2026-11-30T06:42:42.000Z"
+          "published": "2026-11-30T08:00:00.000Z"
         }
       ]
     }
