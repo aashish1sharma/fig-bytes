@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:47:32.700Z",
+  "generatedAt": "2026-12-17T07:39:58.375Z",
   "region": "Asia",
   "title": "Asia FIG Bytes",
   "regionId": "asia",
@@ -37,13 +37,6 @@
           "source": "Newswav",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVkNvREE5c0hPUzAxXzlzWjFNMTZ0NV9pRko4ZkZZeDRyUExIcUdnQXU4YzBjT3pTazJQY2dUa2ZfOU1DdjZ2RDBGU0k5QVNwaVlLV2JvLVY2V2FsTkhpSU1xbHdvR2pPX1MyNTNySE9CUXNqeVAwZDUyUFBzeHNTQThxWkRCWC03djlEZXVFLVgwYzMzZkFNVDFRRDNVdHloRHozb0czdVlCV1B5TjI5RlFUUkxPR2s?oc=5",
           "published": "2026-12-15T06:13:31.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "Bursa’s 1st Hong Kong ETF cross-listings allow ringgit trading - The Malaysian Reserve",
-          "source": "The Malaysian Reserve",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMlJlcXJubjhqUll0eFBBY0t5MUlWU1h5TEVRcnhqcUY1MTZZUlV4VmExSnpqdjR3d2V4TjhIaHV2RDJLNzNhVFdqbHBwa0F6VEZfMm9hY3R1bDNISWlaSWxCdmdGU2x0NnREc2ZWVGo3YWFTaXpZVFJuVjkwQ3JsXzVSdjNUdl93WWlOMnFkT3NrYjh2djBFOV9hUDZ0NEZPX25kaENaTVA?oc=5",
-          "published": "2026-12-15T01:11:28.000Z"
         }
       ],
       "candidates": [
@@ -53,13 +46,6 @@
           "source": "Newswav",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVkNvREE5c0hPUzAxXzlzWjFNMTZ0NV9pRko4ZkZZeDRyUExIcUdnQXU4YzBjT3pTazJQY2dUa2ZfOU1DdjZ2RDBGU0k5QVNwaVlLV2JvLVY2V2FsTkhpSU1xbHdvR2pPX1MyNTNySE9CUXNqeVAwZDUyUFBzeHNTQThxWkRCWC03djlEZXVFLVgwYzMzZkFNVDFRRDNVdHloRHozb0czdVlCV1B5TjI5RlFUUkxPR2s?oc=5",
           "published": "2026-12-15T06:13:31.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "Bursa’s 1st Hong Kong ETF cross-listings allow ringgit trading - The Malaysian Reserve",
-          "source": "The Malaysian Reserve",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMlJlcXJubjhqUll0eFBBY0t5MUlWU1h5TEVRcnhqcUY1MTZZUlV4VmExSnpqdjR3d2V4TjhIaHV2RDJLNzNhVFdqbHBwa0F6VEZfMm9hY3R1bDNISWlaSWxCdmdGU2x0NnREc2ZWVGo3YWFTaXpZVFJuVjkwQ3JsXzVSdjNUdl93WWlOMnFkT3NrYjh2djBFOV9hUDZ0NEZPX25kaENaTVA?oc=5",
-          "published": "2026-12-15T01:11:28.000Z"
         }
       ],
       "insight": {
@@ -98,20 +84,12 @@
       "insight": null,
       "companyUpdates": [
         {
-          "company": "HSBC",
-          "ticker": "HSBC",
-          "tag": "Transcript",
-          "headline": "Video Transcript Zooming In: Investing in Infrastructure - HSBC Private Bank",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQRktSV1Bad0dBRnRoekhHQ1NwSUpMRURyT0QtUVRENE9sbTFEWXN1X2tBOUVwS0MtUlp0c0pVcFpZTTNpNVN4Y1RScHB2enlmdkllVjZfQzV2RGtITkhWbGt4VHdlOW13ZVJsMlU2ZXBwYmNxTGdKdnpxOTJhVVhsVVc5T0UwX0lnNW9SOHJDSHI5a2NreXVOVWZyRE4xR0M1allCVVFzYmlLZWIzMndzMFNFR2JfNmlINjQwVnlGUGt4MkpWLTBFWmJkVlROMXYyQ1hlWG5KLVBuQjVGVmVkSlU0am1EcnlMTlpKNFhIRXp2ZWZrdmVlSDFqUk94NlN2?oc=5",
-          "published": "2026-12-15T23:23:26.000Z"
-        },
-        {
           "company": "UBS Group",
           "ticker": "UBS",
           "tag": "Transcript",
-          "headline": "Lam Research Corp UBS Global Technology and AI Conference Transcript - GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoQzVIOHBjOEpXT1VZRW1CV2t2SktIWGZLUFVoczJhRnd1cFZNZVA5TFhsQWRGbkQ4QkRNTjU0UFp0V2pkbmdvLU5ueGplYVhldjgwY3VlaE5uSmVURzZkWGxCd2VBekZndXBsdnpWMA?oc=5",
-          "published": "2026-12-01T08:00:00.000Z"
+          "headline": "Transcript : Lam Research Corporation Presents at 30th Annual UBS Global Technology and AI Conference, Dec-01-2026 09:3…",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQjZzSDhUOFBJTUQ2dTdJSlNsaEE4VDJKRzFIeFJJZjhVbjhBcS1XcTRRd3YwdkdrWHJhcF96YVRQcGJULXBKWVYwZzIxYWtsNGdXYzUtb0FpU0VWbDd3S01sOF9OT050dzdOUDlFb243NWJodVZUS2hYb3lDUkVlTkNxM19XR2VvdlEtQ3l5XzhVNHpYRXhkV2pQd2kwa3VQano1d0RDU2FieWlCZkFDUlpydmN4VE1JR1dfS3pWZVlDME9acVlIRWZ3cmpQd2QxenNFNVBZRnBqVDR1YUYwNXpXLTdSZw?oc=5",
+          "published": "2026-12-01T17:35:26.000Z"
         }
       ]
     },
@@ -137,6 +115,13 @@
       "name": "Retail Banking",
       "bullets": [
         {
+          "tag": "Product",
+          "headline": "The Future of Digital Banking in Singapore: AI, Fraud Prevention and Financial Security in 2027 - businessnewsthisweek.com",
+          "source": "businessnewsthisweek.com",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSHJiMFRBMHNKOGJxZzVxNUVxdDVYb01TVUlUa2VVV2tvZUhyWTRXbHNXWjJJU1VvUWJUcWc2c1NKTkZGdVRBb2E0emNNMkJIdldkSThPbXFnTHRjSjhySGNQVHpyTEdEMDQzU3FYZEEtMkpvRzlhRHdMMmVCd0N0eUx0UXVwdXRWcjBiYjdvOE9ERWR3WEQ0VXpGRndsekw5aGpVakRQQjNVODMtdE10eHJqVUhjbWRoT1Z2a291Tm1WRTBBR3RUamkyOGt3TE50alE?oc=5",
+          "published": "2026-12-17T07:29:16.000Z"
+        },
+        {
           "tag": "Press",
           "headline": "APAC Banks Race to Intercept Scam Payments - Fintech Singapore",
           "source": "Fintech Singapore",
@@ -152,6 +137,13 @@
         }
       ],
       "candidates": [
+        {
+          "tag": "Product",
+          "headline": "The Future of Digital Banking in Singapore: AI, Fraud Prevention and Financial Security in 2027 - businessnewsthisweek.com",
+          "source": "businessnewsthisweek.com",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSHJiMFRBMHNKOGJxZzVxNUVxdDVYb01TVUlUa2VVV2tvZUhyWTRXbHNXWjJJU1VvUWJUcWc2c1NKTkZGdVRBb2E0emNNMkJIdldkSThPbXFnTHRjSjhySGNQVHpyTEdEMDQzU3FYZEEtMkpvRzlhRHdMMmVCd0N0eUx0UXVwdXRWcjBiYjdvOE9ERWR3WEQ0VXpGRndsekw5aGpVakRQQjNVODMtdE10eHJqVUhjbWRoT1Z2a291Tm1WRTBBR3RUamkyOGt3TE50alE?oc=5",
+          "published": "2026-12-17T07:29:16.000Z"
+        },
         {
           "tag": "Press",
           "headline": "APAC Banks Race to Intercept Scam Payments - Fintech Singapore",
@@ -169,6 +161,14 @@
       ],
       "insight": null,
       "companyUpdates": [
+        {
+          "company": "Commonwealth Bank",
+          "ticker": "CBA.AX",
+          "tag": "Transcript",
+          "headline": "COMMONWEALTH BANK OF AUSTRALIAR (CWW.MU) H2 FY2026 earnings call transcript - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMUZBV1hibTZkejIyZFJTVm1wQkdUV3ZtQ3Z6WllJXzlvWmcwYmZXOE81N3Q2N3p6QjhBVmtkSFdBN3pEdE1VbG9qN2FoUXlsSVJWV0hLaDNmN2R0OVQtSDNZTzFyQ0xIYWlDMEt6UmxIWUxXNW1jaWdlUGd4QWFJSUdSNGtfMUI0bkFsYW9sNU04dw?oc=5",
+          "published": "2026-12-16T12:11:31.000Z"
+        },
         {
           "company": "HSBC",
           "ticker": "HSBC",
