@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T06:56:46.271Z",
+  "generatedAt": "2026-12-21T07:43:59.654Z",
   "region": "Asia",
   "title": "Asia FIG Bytes",
   "regionId": "asia",
@@ -32,11 +32,18 @@
       "name": "Asset Management",
       "bullets": [
         {
-          "tag": "Press",
-          "headline": "VI Asset Management to Buy Australia’s Tanarra Credit Partners - Bloomberg.com",
-          "source": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRzBDYW82TkRMZ0MzLU8yNVVrZkh3ajl6UFR3LTBubU5nM18tR3VocVJiOFp1b0Y2VklFM3lPTUFMcmJLVXlicm1kUHZEeWNZamhtaFpJeUhadFRtMEI4d3I4QVdMZmlmVHBsY2pkODVELUdTZlZkR1V3Z0hpY293M0ZlOHBCeEZ6d19WM1J5b20wSU1NSnYtdUFjT29rd2g5MU4zTDVLNGJXZlpseWRFNkdkWQ?oc=5",
-          "published": "2026-12-17T22:46:24.000Z"
+          "tag": "Product",
+          "headline": "Fidelity Pacific ex Japan Equity Research Enhanced UCITS ETF - Net Asset Value(s) – Company Announcement - Financial Times",
+          "source": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNFpNYzVDaXptdGhNTmx6SVRtYTl5YVcxQkhPM0phV2VrUEZHRDAtNnpSODNtbk03Wnpha2djVUhkR1p6MWU1UmFtS1djVzVoeURELXM3RTcwX3BlTmlpajhXdU9RWXk5b09tZDNOaVAtOVBOZUpxTmxjMWVvS3FaMEpoWXlnNkhuNTExOXQ0VWtXNHdQ?oc=5",
+          "published": "2026-12-21T07:03:00.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "ChinaAMC FTSE Hong Kong Growth ETF (9459.HK) company profile and facts - Yahoo Finance UK",
+          "source": "Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uT1dOeDI3SXVRY3NtYkVBenRGTmNZQkI0TnlHcThZMnc4SXpSNFFwXzJiVS1JZVY3OEJFaTNhY25iRk1rUDA0TjVBcXZwS0ZGRzlJVVRkc01QaUZ4NnhseQ?oc=5",
+          "published": "2026-12-18T15:00:00.000Z"
         },
         {
           "tag": "Product",
@@ -44,22 +51,22 @@
           "source": "OneBullEx",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRmYyMlItckRYTVFoR0hsOHZnNE91TnBzZXJ4WnlIcHNBX0N1TWpyZGJCNVlrOGV1MXVxUlF6dERMMzFGVl9UNnV1WXlIQ0RjQ1dITWhGLXAzSTJIemxzZmc3OFg0eVVjcE1MMTFJaldRaDI4M3loQ2dUM3RXQXR1dkdpaWxVcklMOWpIRXZCSkFKSlVlbXpvRm1JWkg4bHBrUFVFaQ?oc=5",
           "published": "2026-12-18T09:05:01.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "Chinaamc Choice Fund - Chinaamc Ftse Hong Kong Growth Etf (9459.HK) performance history - Yahoo Finance UK",
-          "source": "Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fa2RhTUlybGFJWnc4Uk9sMDdsOElLMDI4bkdTelk3Sy1QR0tkR1E2ZHZ5bGstRzRrZWVKWEY0UVp1M3czQzBid0p0MHoyREJHUUdVNDBReEFZOENPZnVfQ1hrM25SQQ?oc=5",
-          "published": "2026-12-18T03:56:50.000Z"
         }
       ],
       "candidates": [
         {
-          "tag": "Press",
-          "headline": "VI Asset Management to Buy Australia’s Tanarra Credit Partners - Bloomberg.com",
-          "source": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRzBDYW82TkRMZ0MzLU8yNVVrZkh3ajl6UFR3LTBubU5nM18tR3VocVJiOFp1b0Y2VklFM3lPTUFMcmJLVXlicm1kUHZEeWNZamhtaFpJeUhadFRtMEI4d3I4QVdMZmlmVHBsY2pkODVELUdTZlZkR1V3Z0hpY293M0ZlOHBCeEZ6d19WM1J5b20wSU1NSnYtdUFjT29rd2g5MU4zTDVLNGJXZlpseWRFNkdkWQ?oc=5",
-          "published": "2026-12-17T22:46:24.000Z"
+          "tag": "Product",
+          "headline": "Fidelity Pacific ex Japan Equity Research Enhanced UCITS ETF - Net Asset Value(s) – Company Announcement - Financial Times",
+          "source": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNFpNYzVDaXptdGhNTmx6SVRtYTl5YVcxQkhPM0phV2VrUEZHRDAtNnpSODNtbk03Wnpha2djVUhkR1p6MWU1UmFtS1djVzVoeURELXM3RTcwX3BlTmlpajhXdU9RWXk5b09tZDNOaVAtOVBOZUpxTmxjMWVvS3FaMEpoWXlnNkhuNTExOXQ0VWtXNHdQ?oc=5",
+          "published": "2026-12-21T07:03:00.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "ChinaAMC FTSE Hong Kong Growth ETF (9459.HK) company profile and facts - Yahoo Finance UK",
+          "source": "Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uT1dOeDI3SXVRY3NtYkVBenRGTmNZQkI0TnlHcThZMnc4SXpSNFFwXzJiVS1JZVY3OEJFaTNhY25iRk1rUDA0TjVBcXZwS0ZGRzlJVVRkc01QaUZ4NnhseQ?oc=5",
+          "published": "2026-12-18T15:00:00.000Z"
         },
         {
           "tag": "Product",
@@ -67,13 +74,6 @@
           "source": "OneBullEx",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRmYyMlItckRYTVFoR0hsOHZnNE91TnBzZXJ4WnlIcHNBX0N1TWpyZGJCNVlrOGV1MXVxUlF6dERMMzFGVl9UNnV1WXlIQ0RjQ1dITWhGLXAzSTJIemxzZmc3OFg0eVVjcE1MMTFJaldRaDI4M3loQ2dUM3RXQXR1dkdpaWxVcklMOWpIRXZCSkFKSlVlbXpvRm1JWkg4bHBrUFVFaQ?oc=5",
           "published": "2026-12-18T09:05:01.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "Chinaamc Choice Fund - Chinaamc Ftse Hong Kong Growth Etf (9459.HK) performance history - Yahoo Finance UK",
-          "source": "Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fa2RhTUlybGFJWnc4Uk9sMDdsOElLMDI4bkdTelk3Sy1QR0tkR1E2ZHZ5bGstRzRrZWVKWEY0UVp1M3czQzBid0p0MHoyREJHUUdVNDBReEFZOENPZnVfQ1hrM25SQQ?oc=5",
-          "published": "2026-12-18T03:56:50.000Z"
         }
       ],
       "insight": {
@@ -137,8 +137,15 @@
           "tag": "Leadership",
           "headline": "Luigi Mangione sentenced to over 35 years for killing US health insurance CEO - South China Morning Post",
           "source": "SCMP",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN3JtdkR0ZFltR0JaRVh3NEVIblNYWm5Oa1VNMjBITElaeWJ4N0dNb0RyVV9ZcE1zN3ROZjROd3BhTkpsZEdWM3ZyN245SXpzZFdFSzlkb2poeWpYeERQampNSHk1UjdDT3lGX3R0WGNqam5QVnRjQUlvdnU3OW8wME1KZ1F4eTlONy1BVTBCR2s2djlWUjhfb3g0amZRNzdlcFFOeVJ1M2NXV1lWYlhJdG5zUWJJVmhLeXNOZnhlSVlmS093bkdCVnZXZFFBT2YwOW05bEVn0gHWAUFVX3lxTE83cm12RHRkWW1HQlpFWHc0RUhuU1habk5rVU0yMEhMSVp5Yng3R01vRHJVX1lwTXM3dE5mNE53cGFOSmxkR1YzdnI3bjlJenNkV0VLOWRvamh5alh4RFBqak1IeTVSN0NPeUZfdHRYY2pqblBWdGNBSW92dTc5bzAwTUpnUXh5OU43LUFVMEJHazZ2OVZSOF9veDRqZlE3N2VwUU55UnUzY1dXWVZiWEl0bnNRYklWaEt5c05meGVJWWZLT3duR0JWdldkUUFPZjA5bTlsRWc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONk5oQ2c2b3BheUxPUFZGdGhHaVI0RHl4QWhlVjNFVVkzWF9BZGZhSnBPT0VOa3BUblVIZEJmbHhyZlVkWXo1Z2JPLWxzd3R4RVBoZnRFSkZjZ3g3TzhxNjlfeDRVX2wxSjlNS0hRdXVoSlhnaklqbW5meEU0RHpJYzJoOXpEc3BIRmJIRDZVY3dJSzR2V19DZm9sUG83cFFONW1JUHE4OWF6akhwc2hRSFhpX21xTE42VFdkWEZuMU92ZUJZem1xalM4cE4xWlRKUXFabjZ30gHWAUFVX3lxTE83cm12RHRkWW1HQlpFWHc0RUhuU1habk5rVU0yMEhMSVp5Yng3R01vRHJVX1lwTXM3dE5mNE53cGFOSmxkR1YzdnI3bjlJenNkV0VLOWRvamh5alh4RFBqak1IeTVSN0NPeUZfdHRYY2pqblBWdGNBSW92dTc5bzAwTUpnUXh5OU43LUFVMEJHazZ2OVZSOF9veDRqZlE3N2VwUU55UnUzY1dXWVZiWEl0bnNRYklWaEt5c05meGVJWWZLT3duR0JWdldkUUFPZjA5bTlsRWc?oc=5",
           "published": "2026-12-18T21:45:52.000Z"
+        },
+        {
+          "tag": "Press",
+          "headline": "Australia's AMP charged life insurance premiums to dead clients - Yeni Safak English",
+          "source": "Yeni Safak English",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWU3aG5McjF2SXl2blVQVDUzYVU3Xy1OY25QemFxSExDd05XbkJsNVhnYnNWR0IzZHZ5WUdodERCSG1JMlFrNGtIR1NJTTV2NmxwOFlFY2dPRjFJemZXbFNSbVFkX0FUajlKNThRYmJjRVAtdzB2TEZDNHl2WElfdU1TcUN5cXBnemlFM29Yd1VrbHlxVmpIcEphelpXZjN2Y0ZjWjRn?oc=5",
+          "published": "2026-12-19T15:30:36.000Z"
         }
       ],
       "candidates": [
@@ -146,8 +153,15 @@
           "tag": "Leadership",
           "headline": "Luigi Mangione sentenced to over 35 years for killing US health insurance CEO - South China Morning Post",
           "source": "SCMP",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN3JtdkR0ZFltR0JaRVh3NEVIblNYWm5Oa1VNMjBITElaeWJ4N0dNb0RyVV9ZcE1zN3ROZjROd3BhTkpsZEdWM3ZyN245SXpzZFdFSzlkb2poeWpYeERQampNSHk1UjdDT3lGX3R0WGNqam5QVnRjQUlvdnU3OW8wME1KZ1F4eTlONy1BVTBCR2s2djlWUjhfb3g0amZRNzdlcFFOeVJ1M2NXV1lWYlhJdG5zUWJJVmhLeXNOZnhlSVlmS093bkdCVnZXZFFBT2YwOW05bEVn0gHWAUFVX3lxTE83cm12RHRkWW1HQlpFWHc0RUhuU1habk5rVU0yMEhMSVp5Yng3R01vRHJVX1lwTXM3dE5mNE53cGFOSmxkR1YzdnI3bjlJenNkV0VLOWRvamh5alh4RFBqak1IeTVSN0NPeUZfdHRYY2pqblBWdGNBSW92dTc5bzAwTUpnUXh5OU43LUFVMEJHazZ2OVZSOF9veDRqZlE3N2VwUU55UnUzY1dXWVZiWEl0bnNRYklWaEt5c05meGVJWWZLT3duR0JWdldkUUFPZjA5bTlsRWc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONk5oQ2c2b3BheUxPUFZGdGhHaVI0RHl4QWhlVjNFVVkzWF9BZGZhSnBPT0VOa3BUblVIZEJmbHhyZlVkWXo1Z2JPLWxzd3R4RVBoZnRFSkZjZ3g3TzhxNjlfeDRVX2wxSjlNS0hRdXVoSlhnaklqbW5meEU0RHpJYzJoOXpEc3BIRmJIRDZVY3dJSzR2V19DZm9sUG83cFFONW1JUHE4OWF6akhwc2hRSFhpX21xTE42VFdkWEZuMU92ZUJZem1xalM4cE4xWlRKUXFabjZ30gHWAUFVX3lxTE83cm12RHRkWW1HQlpFWHc0RUhuU1habk5rVU0yMEhMSVp5Yng3R01vRHJVX1lwTXM3dE5mNE53cGFOSmxkR1YzdnI3bjlJenNkV0VLOWRvamh5alh4RFBqak1IeTVSN0NPeUZfdHRYY2pqblBWdGNBSW92dTc5bzAwTUpnUXh5OU43LUFVMEJHazZ2OVZSOF9veDRqZlE3N2VwUU55UnUzY1dXWVZiWEl0bnNRYklWaEt5c05meGVJWWZLT3duR0JWdldkUUFPZjA5bTlsRWc?oc=5",
           "published": "2026-12-18T21:45:52.000Z"
+        },
+        {
+          "tag": "Press",
+          "headline": "Australia's AMP charged life insurance premiums to dead clients - Yeni Safak English",
+          "source": "Yeni Safak English",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWU3aG5McjF2SXl2blVQVDUzYVU3Xy1OY25QemFxSExDd05XbkJsNVhnYnNWR0IzZHZ5WUdodERCSG1JMlFrNGtIR1NJTTV2NmxwOFlFY2dPRjFJemZXbFNSbVFkX0FUajlKNThRYmJjRVAtdzB2TEZDNHl2WElfdU1TcUN5cXBnemlFM29Yd1VrbHlxVmpIcEphelpXZjN2Y0ZjWjRn?oc=5",
+          "published": "2026-12-19T15:30:36.000Z"
         }
       ],
       "insight": {
@@ -155,7 +169,7 @@
         "headline": "Luigi Mangione sentenced to over 35 years for killing US health insurance CEO - South China Morning Post",
         "teaser": null,
         "source": "South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcnJ5Ukx3SUMzVlJkQW5HU3VxbWJwNFdaU01BWGhGckI4RHJaR2pkLUctRGdtazFpcVVwWjJCckdWcjQtdUNuQV9qQVQ3YzNub2dxSWJuVmI0bXNCMzdXNGlIaHUyY2hmRk54Zjc2WnJkN2xSbzV4NWExSG1PUnhYMWlUMThpWUhvZTRjazVlaEFXQXBRWllrNGt6QlhLY2w5bDliaHhPVHgwNk9ZN29GQm0wOTFJY0pPTmlEazIxQXVWY08taVc4YUxMdFloVFZQOU9INkh6VnNxdjBYX1I1ZFh2NU5hRUwybk94R2VRSXJILTNSdFhBN3hhb1plQQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONk5oQ2c2b3BheUxPUFZGdGhHaVI0RHl4QWhlVjNFVVkzWF9BZGZhSnBPT0VOa3BUblVIZEJmbHhyZlVkWXo1Z2JPLWxzd3R4RVBoZnRFSkZjZ3g3TzhxNjlfeDRVX2wxSjlNS0hRdXVoSlhnaklqbW5meEU0RHpJYzJoOXpEc3BIRmJIRDZVY3dJSzR2V19DZm9sUG83cFFONW1JUHE4OWF6akhwc2hRSFhpX21xTE42VFdkWEZuMU92ZUJZem1xalM4cE4xWlRKUXFabjZ30gHWAUFVX3lxTE83cm12RHRkWW1HQlpFWHc0RUhuU1habk5rVU0yMEhMSVp5Yng3R01vRHJVX1lwTXM3dE5mNE53cGFOSmxkR1YzdnI3bjlJenNkV0VLOWRvamh5alh4RFBqak1IeTVSN0NPeUZfdHRYY2pqblBWdGNBSW92dTc5bzAwTUpnUXh5OU43LUFVMEJHazZ2OVZSOF9veDRqZlE3N2VwUU55UnUzY1dXWVZiWEl0bnNRYklWaEt5c05meGVJWWZLT3duR0JWdldkUUFPZjA5bTlsRWc?oc=5",
         "published": "2026-12-18T21:45:52.000Z",
         "paywalled": false
       },
@@ -166,7 +180,7 @@
           "tag": "Transcript",
           "headline": "One-page transcript, 25-page truth: QBE fraud conviction tossed - Insurance Business",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUjBQSVk5M0ZObDBfbk1PN2pNZU9aTjdrMlgtS2lQaURibWVvOERuNkFBOUF0eVBkeTIwTVk0Z2lOS0N4WWozVVRZMVNPZlE4eFBqX0dxNFp2MTFCWDJHQWhkVnp5UFV3bE9pdFVpX21iajY0NWhTTXJnYl9jRDdTLXZULTh1ZHBKXzVMQTNSUVM1SDBzeXpLRTM5R3NtRUZTX19BalIyQkIwV21HSGx1Q1IySll4Y0ZPWFVaUTBwU3d3bEZTS2UxQ1h4dw?oc=5",
-          "published": "2026-12-07T20:47:05.000Z"
+          "published": "2026-12-08T08:00:00.000Z"
         }
       ]
     },
@@ -182,18 +196,18 @@
           "published": "2026-12-19T08:27:00.000Z"
         },
         {
-          "tag": "Earnings",
-          "headline": "Citi downgrades DBS to ‘neutral’ with lower TP; trims sector EPS on lower deposit growth and wealth income - The Edge Singapore",
-          "source": "The Edge Singapore",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYUdRbUJOcThuS1J0b21SNm4zNE1MZ01kX2hQcTNKUm5IR0lTNGpkczEtT05TS29mdW1NS2QxVTJDRXF3RmJmVVpaUVNuUlRfSFg2Sy1xQlpCbFNQYl9seHBPcFQzcF91alZ3aE9BdWZTMTc5MU5CdFh6MDhhV2hzNnhkeWNXallwaVZzYmpjSFI1eUxZZnBSWE4tcW1WZHdkQUQ0aFBXWVBxZEYxN05sclJrYVFfRTRod2ljRG9yd1BSM2lXaG8xdA?oc=5",
-          "published": "2026-12-17T07:04:41.000Z"
-        },
-        {
           "tag": "Press",
           "headline": "Malaysian banks limit digital payments amid cybercrime - South China Morning Post",
           "source": "SCMP",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV0NjbzYxQ25KMWtpS1QydlFqbUtEanEtZHFZWGxpalZxbUZfbmI5MlJDcDhoQUhXT25QYzI3Q3pzNnJsQVBWd3pyb0QxcVVBZFd6T0NMdDBPQUotdm5JdDUxOEVxS0pOelVKeG5OcG9PalM1NjRVUU9md0JmaVBBQjAzM05OcmUxY2tTMlBielhrX2hZSlBqbkFKWmlDeTN4dUVEWEd1djNKemV4RXlSbzNwcG9QYkXSAbcBQVVfeXFMTlJKUldKOF9rRnpqLTBkYVhMaG1WM2FTMHAzX0JxU0FrZFBicmFjZEtnR2txVkxvVEZFbWJtTzJvRVBMeUZoeWJwQThHa1kteERiblNIZ0ptWmpzdFV5SE5FMHFtclV3elpBcHlFcmhEVjZLRUo2V2dGUEF1Rkh1V0szeDdhNTdrU21obk8zeV9JZVpBZm5iM3JIaGlQcjJwS2o0RmxaUnB5OWFIWjNpaW83b3hmUGhz?oc=5",
           "published": "2026-12-19T10:54:30.000Z"
+        },
+        {
+          "tag": "Press",
+          "headline": "Banks, financial firms to limit certain digital payments to RM10,000 per transaction - The Edge Malaysia",
+          "source": "The Edge Malaysia",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uN1JUSS1tcGg0eHo5blliWV9DV3ZqekdiV2RLRXZjWlJzWDdDazdyVjBsdDJfNi0tTFE0dW5FMnBUMDk1bV95aXJWcDM4dkFE?oc=5",
+          "published": "2026-12-19T06:26:11.000Z"
         }
       ],
       "candidates": [
@@ -205,22 +219,30 @@
           "published": "2026-12-19T08:27:00.000Z"
         },
         {
-          "tag": "Earnings",
-          "headline": "Citi downgrades DBS to ‘neutral’ with lower TP; trims sector EPS on lower deposit growth and wealth income - The Edge Singapore",
-          "source": "The Edge Singapore",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYUdRbUJOcThuS1J0b21SNm4zNE1MZ01kX2hQcTNKUm5IR0lTNGpkczEtT05TS29mdW1NS2QxVTJDRXF3RmJmVVpaUVNuUlRfSFg2Sy1xQlpCbFNQYl9seHBPcFQzcF91alZ3aE9BdWZTMTc5MU5CdFh6MDhhV2hzNnhkeWNXallwaVZzYmpjSFI1eUxZZnBSWE4tcW1WZHdkQUQ0aFBXWVBxZEYxN05sclJrYVFfRTRod2ljRG9yd1BSM2lXaG8xdA?oc=5",
-          "published": "2026-12-17T07:04:41.000Z"
-        },
-        {
           "tag": "Press",
           "headline": "Malaysian banks limit digital payments amid cybercrime - South China Morning Post",
           "source": "SCMP",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV0NjbzYxQ25KMWtpS1QydlFqbUtEanEtZHFZWGxpalZxbUZfbmI5MlJDcDhoQUhXT25QYzI3Q3pzNnJsQVBWd3pyb0QxcVVBZFd6T0NMdDBPQUotdm5JdDUxOEVxS0pOelVKeG5OcG9PalM1NjRVUU9md0JmaVBBQjAzM05OcmUxY2tTMlBielhrX2hZSlBqbkFKWmlDeTN4dUVEWEd1djNKemV4RXlSbzNwcG9QYkXSAbcBQVVfeXFMTlJKUldKOF9rRnpqLTBkYVhMaG1WM2FTMHAzX0JxU0FrZFBicmFjZEtnR2txVkxvVEZFbWJtTzJvRVBMeUZoeWJwQThHa1kteERiblNIZ0ptWmpzdFV5SE5FMHFtclV3elpBcHlFcmhEVjZLRUo2V2dGUEF1Rkh1V0szeDdhNTdrU21obk8zeV9JZVpBZm5iM3JIaGlQcjJwS2o0RmxaUnB5OWFIWjNpaW83b3hmUGhz?oc=5",
           "published": "2026-12-19T10:54:30.000Z"
+        },
+        {
+          "tag": "Press",
+          "headline": "Banks, financial firms to limit certain digital payments to RM10,000 per transaction - The Edge Malaysia",
+          "source": "The Edge Malaysia",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uN1JUSS1tcGg0eHo5blliWV9DV3ZqekdiV2RLRXZjWlJzWDdDazdyVjBsdDJfNi0tTFE0dW5FMnBUMDk1bV95aXJWcDM4dkFE?oc=5",
+          "published": "2026-12-19T06:26:11.000Z"
         }
       ],
       "insight": null,
       "companyUpdates": [
+        {
+          "company": "Commonwealth Bank",
+          "ticker": "CBA.AX",
+          "tag": "Transcript",
+          "headline": "COMMONWEALTH BANK OF AUSTRALIAR (CWW.MU) H2 FY2026 earnings call transcript - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMUZBV1hibTZkejIyZFJTVm1wQkdUV3ZtQ3Z6WllJXzlvWmcwYmZXOE81N3Q2N3p6QjhBVmtkSFdBN3pEdE1VbG9qN2FoUXlsSVJWV0hLaDNmN2R0OVQtSDNZTzFyQ0xIYWlDMEt6UmxIWUxXNW1jaWdlUGd4QWFJSUdSNGtfMUI0bkFsYW9sNU04dw?oc=5",
+          "published": "2026-12-19T23:13:06.000Z"
+        },
         {
           "company": "HSBC",
           "ticker": "HSBC",
@@ -228,14 +250,6 @@
           "headline": "Canara HSBC Life Insurance Company Ltd Q1 FY27 Concall: Transcript, Recording & Investor Presentation - Multibagg AI",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaFVTa3pyVkVhWGMzOWFyQW12V3p4U3BIaW1mTHc1X2ZFX0xyd1k3NmhTYTVVcXFtMzdGS1JVRlNXU2ZQaUI0STFvTGpxUTdnSS1taUd0YzlDS2xwb2J4MGNzZ0RqTkpBMEtQQ0xlOEtING14d0lBZGJjXy1DTkVtMEkwSHFpcDRHY0pBdnMzbGpZblZmaWV3THBTejJEMVZIcS15OVBvZHdjLTg?oc=5",
           "published": "2026-12-17T23:01:37.000Z"
-        },
-        {
-          "company": "Commonwealth Bank",
-          "ticker": "CBA.AX",
-          "tag": "Transcript",
-          "headline": "COMMONWEALTH BANK OF AUSTRALIAR (CWW.MU) H2 FY2026 earnings call transcript - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMUZBV1hibTZkejIyZFJTVm1wQkdUV3ZtQ3Z6WllJXzlvWmcwYmZXOE81N3Q2N3p6QjhBVmtkSFdBN3pEdE1VbG9qN2FoUXlsSVJWV0hLaDNmN2R0OVQtSDNZTzFyQ0xIYWlDMEt6UmxIWUxXNW1jaWdlUGd4QWFJSUdSNGtfMUI0bkFsYW9sNU04dw?oc=5",
-          "published": "2026-12-16T12:11:31.000Z"
         },
         {
           "company": "Standard Chartered",
