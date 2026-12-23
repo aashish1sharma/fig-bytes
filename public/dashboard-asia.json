@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T07:51:23.297Z",
+  "generatedAt": "2026-12-23T07:43:22.364Z",
   "region": "Asia",
   "title": "Asia FIG Bytes",
   "regionId": "asia",
@@ -32,34 +32,48 @@
       "name": "Asset Management",
       "bullets": [
         {
-          "tag": "Product",
-          "headline": "Fidelity Pacific ex Japan Equity Research Enhanced UCITS ETF - Net Asset Value(s) – Company Announcement - Financial Times",
-          "source": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYXpNUVpkQVFwcGJYd00zUzc1ZU9tb3plV002YUlyeWlPbkFHSzFkUkdWSEtaV2NudmVXeUtXNWxuZlBXdi1jTF9XNnhMUVBtdDMxdXdPcmZyT1RvcWxsUW9XTnVJc0UySFJnZ3Zoa2JXZ0dQOExYUTJXdHFfV1BheWlUSTc2aDdOek5OUXNyRklUcHpD?oc=5",
-          "published": "2026-12-22T07:03:00.000Z"
+          "tag": "Strategy",
+          "headline": "Europe outpaces US and China in long-term fund inflows - Funds Global Asia",
+          "source": "Funds Global Asia",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbVAyUW5NYll4N0dYWG1DZjQ5NkFSYlJGYmJFdGw5SnZMY0RpVGNZQ3ZSVDFOdERMYVhULTFpdVcwRFdydWVtYm5GbVh3ZGt1aVhmZ3pkVjJrQ1QzVGNTY3dLRDdEbGgzZHJiM01NQmpsUFdaUTY1MERzYzktWlllVVdscmdEWlJZY3h30gGLAUFVX3lxTE1tUDJRbk1iWXg3R1hYbUNmNDk2QVJiUkZiYkV0bDlKdkxjRGlUY1lDdlJUMU50RExhWFQtMWl1VzBEV3J1ZW1ibkZtWHdka3VpWGZnemRWMmtDVDNUY1Njd0tEN0RsaDNkcmIzTU1CamxQV1pRNjUwRHNjOS1aWWVVV2xyZ0RaUlljeHc?oc=5",
+          "published": "2026-12-22T02:52:40.000Z"
         },
         {
           "tag": "Product",
-          "headline": "L&G partners with Daiwa to launch first systematic active Japan equity ETF - https://megaproject.com/",
-          "source": "https://megaproject.com/",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOU9INWxTdk80NzdGLU82aHVlVVpwVnNycXJlRHBSWURQd1JrTW14anZ5bWJzOVdfdWQ1a0tONlFtaXRJQk5DZlFmN2FQOWR1Y3BKX180dmRvbjNEd2ptMGRYOUQ1cWx3YVBXelhwX0JtUUkyakt0X0NpUlF1bS1GT3lGY0xUdDJpRlhCNWxRd0sxcTM5OUFHdzhuVW5EMG84cjFBUkFrOHdyMlprazYwb29R?oc=5",
-          "published": "2026-12-22T02:24:56.000Z"
+          "headline": "Hong Kong Stock Exchange Launches Advanced Manufacturing Index Tracking 40 A+H Shares, Authorizes Fullgoal Fund Management to Issue ETF -…",
+          "source": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wWnVwM0pTY252cHV6aXNPRVEyZVFFU1dlT28xS3lwOG5lTUYydkpsMlZOdVcxX0ZOc19PdFN0VF9zOF93bG9tSFVBejBQN0RJbXdzTEFHX2cxbjd3ZGZMY2otc0x2OHFwM2F5WDU3cDFvUldmb3c?oc=5",
+          "published": "2026-12-22T10:25:00.000Z"
         },
         {
           "tag": "Product",
-          "headline": "Chinaamc Choice Fund - Chinaamc Ftse Hong Kong Growth Etf (9459.HK) Performance History - Yahoo! Finance Canada",
-          "source": "Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sUkRZaHpXTkNrb0V5aEVnQ1ltLVRfS0dXMmxMQ1A3RjEyWnRkT0JWcEtWb0RIZDNlR2I5SmFCMVlLUVU4NHJRbm5jVUdMTXhQTGQtSnNXR3pTcDRaUXVaVEVGdENlUQ?oc=5",
-          "published": "2026-12-21T18:02:23.000Z"
+          "headline": "HKEX Launches Advanced Manufacturing Index, Licenses ETF to China Asset Manager - China Labour Bulletin",
+          "source": "China Labour Bulletin",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd2pOZVhDaGdMcjNhUXpSTzlsNjF2T0tWREV3MThvZmlweWZnMXBjZ3NZcXF5bkI0ZTVIdzY4NGpVSkRJa25QUmFEaExKRzRKRVVkOGh5VjNQNG10Qm52NFh6VVZKTjBOaWpBbGZUM1I5ZnV0MFpTbk5WS2hEenFBaXpSVEZRQU1jSVRJRFdzZndaeU9IYWxEc2JWS0hzRnc?oc=5",
+          "published": "2026-12-22T09:55:28.000Z"
         }
       ],
       "candidates": [
         {
+          "tag": "Strategy",
+          "headline": "Europe outpaces US and China in long-term fund inflows - Funds Global Asia",
+          "source": "Funds Global Asia",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbVAyUW5NYll4N0dYWG1DZjQ5NkFSYlJGYmJFdGw5SnZMY0RpVGNZQ3ZSVDFOdERMYVhULTFpdVcwRFdydWVtYm5GbVh3ZGt1aVhmZ3pkVjJrQ1QzVGNTY3dLRDdEbGgzZHJiM01NQmpsUFdaUTY1MERzYzktWlllVVdscmdEWlJZY3h30gGLAUFVX3lxTE1tUDJRbk1iWXg3R1hYbUNmNDk2QVJiUkZiYkV0bDlKdkxjRGlUY1lDdlJUMU50RExhWFQtMWl1VzBEV3J1ZW1ibkZtWHdka3VpWGZnemRWMmtDVDNUY1Njd0tEN0RsaDNkcmIzTU1CamxQV1pRNjUwRHNjOS1aWWVVV2xyZ0RaUlljeHc?oc=5",
+          "published": "2026-12-22T02:52:40.000Z"
+        },
+        {
           "tag": "Product",
-          "headline": "Fidelity Pacific ex Japan Equity Research Enhanced UCITS ETF - Net Asset Value(s) – Company Announcement - Financial Times",
-          "source": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYXpNUVpkQVFwcGJYd00zUzc1ZU9tb3plV002YUlyeWlPbkFHSzFkUkdWSEtaV2NudmVXeUtXNWxuZlBXdi1jTF9XNnhMUVBtdDMxdXdPcmZyT1RvcWxsUW9XTnVJc0UySFJnZ3Zoa2JXZ0dQOExYUTJXdHFfV1BheWlUSTc2aDdOek5OUXNyRklUcHpD?oc=5",
-          "published": "2026-12-22T07:03:00.000Z"
+          "headline": "Hong Kong Stock Exchange Launches Advanced Manufacturing Index Tracking 40 A+H Shares, Authorizes Fullgoal Fund Management to Issue ETF -…",
+          "source": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wWnVwM0pTY252cHV6aXNPRVEyZVFFU1dlT28xS3lwOG5lTUYydkpsMlZOdVcxX0ZOc19PdFN0VF9zOF93bG9tSFVBejBQN0RJbXdzTEFHX2cxbjd3ZGZMY2otc0x2OHFwM2F5WDU3cDFvUldmb3c?oc=5",
+          "published": "2026-12-22T10:25:00.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "HKEX Launches Advanced Manufacturing Index, Licenses ETF to China Asset Manager - China Labour Bulletin",
+          "source": "China Labour Bulletin",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd2pOZVhDaGdMcjNhUXpSTzlsNjF2T0tWREV3MThvZmlweWZnMXBjZ3NZcXF5bkI0ZTVIdzY4NGpVSkRJa25QUmFEaExKRzRKRVVkOGh5VjNQNG10Qm52NFh6VVZKTjBOaWpBbGZUM1I5ZnV0MFpTbk5WS2hEenFBaXpSVEZRQU1jSVRJRFdzZndaeU9IYWxEc2JWS0hzRnc?oc=5",
+          "published": "2026-12-22T09:55:28.000Z"
         },
         {
           "tag": "Product",
@@ -95,13 +109,6 @@
           "source": "https://internationalfinance.com/",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQenBwelprU3ZHOHhpZ2RLTjlDMjZYaDhfVVZVNy00TnN5RzkwWDdyaE82UlVHaUxVa2FkZ191cWpIYkNuMDMwZXVzZHdxekVQVGdReXFGeGtrMVZWWmhaamdBMFJ5UG94UDY0bVhEZHV2ajhOQUVLdWJOOEd0XzkwSTVoWVR3Sm1xV0JUeE9DelFwUk9udlNURWRmY0J0R2RZcnNzbkk3NDdzRnF3eXM1Vks5NzRsRTdYUTAxak9paWE0OGFC?oc=5",
           "published": "2026-12-21T14:36:00.000Z"
-        },
-        {
-          "tag": "Press",
-          "headline": "Hong Kong Legislators Urge Asset Management Tax Breaks to Boost Real Economy - China Labour Bulletin",
-          "source": "China Labour Bulletin",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVjQ1dElZUzRHNTFPZWswLW9nY2VFbkVfVUxTb3VOTFpBMXZMdnN6ay11cG1iWEZ4UmNQa0tFOGZQSEx5Nm90YXkwOXN5TXdTN1A2bFpmUlFOYzBUZ045TkdnbU5nekVteVFicUlCMGo5SFJQY1ctTUlkVklCbEdMUzNxNTJtMHVXSVVQejN1WEdHLWpQMFJVTVAyZ1BxdEJneEE?oc=5",
-          "published": "2026-12-21T11:28:18.000Z"
         }
       ],
       "insight": {
@@ -118,17 +125,9 @@
           "company": "BlackRock",
           "ticker": "BLK",
           "tag": "Transcript",
-          "headline": "BLACKROCK CDR (CAD HEDGED) (BLK.NE) Q1 FY2026 earnings call transcript - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVEM0TEtyYklrbENZWkgxMzM2NFdnd2ZwNnlDNmw3Z3RPcmp0V1FyeTVBRDdPdlRseXQ5eDBtMkh4ejhKSTlCSkFVUVhEX3Q3U2ktdF9PSFJhRmpCeXVpTm1VN29XSDRPc3NsX2ZPQlM4VUVDZ1lkTHQyTEpFanVrRmozd1pWYm5DVnZhdVcxMWxJZw?oc=5",
-          "published": "2026-12-21T04:15:06.000Z"
-        },
-        {
-          "company": "Schroders",
-          "ticker": "SDR",
-          "tag": "Transcript",
-          "headline": "t AIS TH SDR 10to1 (TADD.SI) Q4 FY2025 earnings call transcript - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbjBySWk0enExclVudmR5UkZzSE9DNHk1Yy1BblZHNmdfNVNYWG5MLUNqd2pmRS16ZEJQVFcyTHhlbzBHNXRnR3pvM1c2OFpBTkJtb1dXd282RHlBa1JRU0ZHM2NOd09YV281MWZfb3JQakNqVVV3dGVHelNPQUFkWWpQUlgzTnMxVUZiYnJtZkF1cTJQMFE?oc=5",
-          "published": "2026-12-18T14:41:58.000Z"
+          "headline": "BLACKROCK CDR (CAD HEDGED) (BLK.NE) Q2 FY2026 earnings call transcript - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa2twRk11bnFRcW9qbkZFWW1ubzRSR1JaTnlkeFhaQm9ldl85M0FKS2VhOFdkUDB4YVBrSTB1Y2JoVjBKbGtLcGEtYUE1S2E1YlEydGF1NVktYUFiX3Bob1FDY09OWXJPSmJqalV5MzNLRXN4b2JjOGlNaUtJQnFQcHBmVTRzLWdGNllBS2hLOWkxZDA?oc=5",
+          "published": "2026-12-21T23:26:15.000Z"
         },
         {
           "company": "Fidelity International",
@@ -164,6 +163,14 @@
       "insight": null,
       "companyUpdates": [
         {
+          "company": "UBS Group",
+          "ticker": "UBS",
+          "tag": "Transcript",
+          "headline": "Transcript : Dave Inc. Presents at 30th Annual UBS Global Technology and AI Conference, Dec-02-2026 - www.marketscreene…",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWTczZzdVUlVKSFlFWktOZDdPVDJqd1VsS3BNbk1TWHZKcUNFcy1RZzBMeGRDY3F1X1AwMXJFNnRlWnFaVUNNWFUyUnpUeGZFdXFxTHVoTGZBSjN6X24xODgtb00wQ0FSQ1NCWjF5anBQeG8yS3oxWVZ3cDhqenczUVdVNG5BR25ISGcyMWFPVVRNaUh6b2luNl9PVy1lWlFzM21jNUdhRDFIQzZzMmQwc2d5S0hnWEIyOGNoaXdTVG9RQUVSZDZHcTYtSHBiZWZpNTJ2bDBia1FMRl9rYnRDdUVB?oc=5",
+          "published": "2026-12-21T19:50:28.000Z"
+        },
+        {
           "company": "DBS Group",
           "ticker": "D05.SI",
           "tag": "Transcript",
@@ -178,14 +185,6 @@
           "headline": "Canara HSBC Life Insurance Company Ltd Q1 FY27 Concall: Transcript, Recording & Investor Presentation - Multibagg AI",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaFVTa3pyVkVhWGMzOWFyQW12V3p4U3BIaW1mTHc1X2ZFX0xyd1k3NmhTYTVVcXFtMzdGS1JVRlNXU2ZQaUI0STFvTGpxUTdnSS1taUd0YzlDS2xwb2J4MGNzZ0RqTkpBMEtQQ0xlOEtING14d0lBZGJjXy1DTkVtMEkwSHFpcDRHY0pBdnMzbGpZblZmaWV3THBTejJEMVZIcS15OVBvZHdjLTg?oc=5",
           "published": "2026-12-17T23:01:37.000Z"
-        },
-        {
-          "company": "UBS Group",
-          "ticker": "UBS",
-          "tag": "Transcript",
-          "headline": "Micron @UBS 2026 Global Technology Conference. Key Takeaways & Full Transcript - Smartkarma",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObFk1RWtDUWZrN0VwQjdKdndyVUhVVWxETklzWHBlck81ZXhkZVN1U19mTkN4XzVOUGpOV2w1YlZyTy1xV0s1eUxIWkYyLTRHb0k3U2lOaXJZeG1iRnkxeWhNWVlINlBQUDR2UFFuVC0wYl9OVE8tNHJKUkJsM0hNZUY5dVROSldVYV9DSEt0T0hGVWVFN3VxT1JJZ3poQ0dVWHZhRTFkNFNyVVJWeC13?oc=5",
-          "published": "2026-12-08T08:00:00.000Z"
         }
       ]
     },
@@ -195,19 +194,19 @@
       "bullets": [
         {
           "tag": "Press",
-          "headline": "Australia's AMP charged life insurance premiums to dead clients - Yeni Safak English",
-          "source": "Yeni Safak English",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWU3aG5McjF2SXl2blVQVDUzYVU3Xy1OY25QemFxSExDd05XbkJsNVhnYnNWR0IzZHZ5WUdodERCSG1JMlFrNGtIR1NJTTV2NmxwOFlFY2dPRjFJemZXbFNSbVFkX0FUajlKNThRYmJjRVAtdzB2TEZDNHl2WElfdU1TcUN5cXBnemlFM29Yd1VrbHlxVmpIcEphelpXZjN2Y0ZjWjRn?oc=5",
-          "published": "2026-12-19T15:30:36.000Z"
+          "headline": "China Merchants Bank (03968.HK) saw an increase of 4.644 million H-shares held by Ping An Life Insurance Company of China, Ltd. and its r…",
+          "source": "富途牛牛",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2JtbXlLRWdVYThnOUFLOXpuMnpkZk5GdHdiMS1pa0wzLTlSaF8tMFhGazZjeHZJQjNyeGhkd3Axb21pRzVva3RIczFhdnEzZzdLcjRWWWthQ3BjOVdIWXpmdXJ4SV9nTEZJTXdWVFExRGs1LS1ud2FkellWUHJBcUI3eElFQ2ZCYWdlZVpmbmZXSWxjd09qZA?oc=5",
+          "published": "2026-12-22T09:10:01.000Z"
         }
       ],
       "candidates": [
         {
           "tag": "Press",
-          "headline": "Australia's AMP charged life insurance premiums to dead clients - Yeni Safak English",
-          "source": "Yeni Safak English",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWU3aG5McjF2SXl2blVQVDUzYVU3Xy1OY25QemFxSExDd05XbkJsNVhnYnNWR0IzZHZ5WUdodERCSG1JMlFrNGtIR1NJTTV2NmxwOFlFY2dPRjFJemZXbFNSbVFkX0FUajlKNThRYmJjRVAtdzB2TEZDNHl2WElfdU1TcUN5cXBnemlFM29Yd1VrbHlxVmpIcEphelpXZjN2Y0ZjWjRn?oc=5",
-          "published": "2026-12-19T15:30:36.000Z"
+          "headline": "China Merchants Bank (03968.HK) saw an increase of 4.644 million H-shares held by Ping An Life Insurance Company of China, Ltd. and its r…",
+          "source": "富途牛牛",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2JtbXlLRWdVYThnOUFLOXpuMnpkZk5GdHdiMS1pa0wzLTlSaF8tMFhGazZjeHZJQjNyeGhkd3Axb21pRzVva3RIczFhdnEzZzdLcjRWWWthQ3BjOVdIWXpmdXJ4SV9nTEZJTXdWVFExRGs1LS1ud2FkellWUHJBcUI3eElFQ2ZCYWdlZVpmbmZXSWxjd09qZA?oc=5",
+          "published": "2026-12-22T09:10:01.000Z"
         }
       ],
       "insight": {
@@ -235,48 +234,20 @@
       "name": "Retail Banking",
       "bullets": [
         {
-          "tag": "Product",
-          "headline": "Digital banking services may face temporary disruptions, says BNM - Free Malaysia Today",
-          "source": "Free Malaysia Today",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNHFIc3ljZFpqQUEwT3lybEJxblV3YUJHcjBwcGV0a1lYNW9ZQTRFQUp2bzBqOXotTDBOenpIc1FDeFpJcVRrblEzTzZib1JEV3lyeXlNMkVvdW9wRGdWZU9DVFoxc3dEWE1HRkNXT2o1eFd5N1dVU2hDb090aWNnTmtrdVZJWVpNcmtnNzVjUzk5ZFg3U2MxZVhENmI5aHBGNmU2QzdjVUtya25VSE8wUnNoYXYtcE5XU0M2ckVIanpXa2M?oc=5",
-          "published": "2026-12-19T08:27:00.000Z"
-        },
-        {
           "tag": "Strategy",
           "headline": "JPMorgan Eyes Japan Megabanks for Blockchain Payments Expansion - The Coin Republic",
           "source": "The Coin Republic",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc2tkTlRtd3dFeFBjZmxNUkQ5Ynp4dW5GRVk0clM2SlAtbjZYbFd1blI2WUw5UWZyM1laZnhIX2dVR3djUUduSmQ1VmhHMnZnREpUZkY2UDl4Tk5pd1dKaXhnUHlOTkpOdE1tREdTQXNGeWJIRFhYcTFsd3pwMXFmWjZMcmQtYTFTcElTeVZ4bVBTc1pWWDlaU09qS1pYSkRIakYtOURWV2ZSS2MyUmZr0gG0AUFVX3lxTE1KN2xOd3ZUTHlMZ2dNYkFUOVFRTy16ZXRZZENublJUalA5dXp6M3M1dUJZNGx3Y1VQMURlc3pIM1JXdXk1S3M5RU1zcmVBN1pRQW1VcFlsMzNjMXZXcTN0cDgtZzZNdFhGUi11WGYtYzhXemloeV9wRGp2ZmdBN3k5ODZhb2FxU0RuTG1mR2dXcDlsV1EzVGdDRExOQU95UHE5MmxlamZpUHdzTUozSWlaeThDTg?oc=5",
           "published": "2026-12-21T20:00:36.000Z"
-        },
-        {
-          "tag": "Press",
-          "headline": "Malaysian banks limit digital payments amid cybercrime - South China Morning Post",
-          "source": "SCMP",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV0NjbzYxQ25KMWtpS1QydlFqbUtEanEtZHFZWGxpalZxbUZfbmI5MlJDcDhoQUhXT25QYzI3Q3pzNnJsQVBWd3pyb0QxcVVBZFd6T0NMdDBPQUotdm5JdDUxOEVxS0pOelVKeG5OcG9PalM1NjRVUU9md0JmaVBBQjAzM05OcmUxY2tTMlBielhrX2hZSlBqbkFKWmlDeTN4dUVEWEd1djNKemV4RXlSbzNwcG9QYkXSAbcBQVVfeXFMTlJKUldKOF9rRnpqLTBkYVhMaG1WM2FTMHAzX0JxU0FrZFBicmFjZEtnR2txVkxvVEZFbWJtTzJvRVBMeUZoeWJwQThHa1kteERiblNIZ0ptWmpzdFV5SE5FMHFtclV3elpBcHlFcmhEVjZLRUo2V2dGUEF1Rkh1V0szeDdhNTdrU21obk8zeV9JZVpBZm5iM3JIaGlQcjJwS2o0RmxaUnB5OWFIWjNpaW83b3hmUGhz?oc=5",
-          "published": "2026-12-19T10:54:30.000Z"
         }
       ],
       "candidates": [
         {
-          "tag": "Product",
-          "headline": "Digital banking services may face temporary disruptions, says BNM - Free Malaysia Today",
-          "source": "Free Malaysia Today",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNHFIc3ljZFpqQUEwT3lybEJxblV3YUJHcjBwcGV0a1lYNW9ZQTRFQUp2bzBqOXotTDBOenpIc1FDeFpJcVRrblEzTzZib1JEV3lyeXlNMkVvdW9wRGdWZU9DVFoxc3dEWE1HRkNXT2o1eFd5N1dVU2hDb090aWNnTmtrdVZJWVpNcmtnNzVjUzk5ZFg3U2MxZVhENmI5aHBGNmU2QzdjVUtya25VSE8wUnNoYXYtcE5XU0M2ckVIanpXa2M?oc=5",
-          "published": "2026-12-19T08:27:00.000Z"
-        },
-        {
           "tag": "Strategy",
           "headline": "JPMorgan Eyes Japan Megabanks for Blockchain Payments Expansion - The Coin Republic",
           "source": "The Coin Republic",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc2tkTlRtd3dFeFBjZmxNUkQ5Ynp4dW5GRVk0clM2SlAtbjZYbFd1blI2WUw5UWZyM1laZnhIX2dVR3djUUduSmQ1VmhHMnZnREpUZkY2UDl4Tk5pd1dKaXhnUHlOTkpOdE1tREdTQXNGeWJIRFhYcTFsd3pwMXFmWjZMcmQtYTFTcElTeVZ4bVBTc1pWWDlaU09qS1pYSkRIakYtOURWV2ZSS2MyUmZr0gG0AUFVX3lxTE1KN2xOd3ZUTHlMZ2dNYkFUOVFRTy16ZXRZZENublJUalA5dXp6M3M1dUJZNGx3Y1VQMURlc3pIM1JXdXk1S3M5RU1zcmVBN1pRQW1VcFlsMzNjMXZXcTN0cDgtZzZNdFhGUi11WGYtYzhXemloeV9wRGp2ZmdBN3k5ODZhb2FxU0RuTG1mR2dXcDlsV1EzVGdDRExOQU95UHE5MmxlamZpUHdzTUozSWlaeThDTg?oc=5",
           "published": "2026-12-21T20:00:36.000Z"
-        },
-        {
-          "tag": "Press",
-          "headline": "Malaysian banks limit digital payments amid cybercrime - South China Morning Post",
-          "source": "SCMP",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV0NjbzYxQ25KMWtpS1QydlFqbUtEanEtZHFZWGxpalZxbUZfbmI5MlJDcDhoQUhXT25QYzI3Q3pzNnJsQVBWd3pyb0QxcVVBZFd6T0NMdDBPQUotdm5JdDUxOEVxS0pOelVKeG5OcG9PalM1NjRVUU9md0JmaVBBQjAzM05OcmUxY2tTMlBielhrX2hZSlBqbkFKWmlDeTN4dUVEWEd1djNKemV4RXlSbzNwcG9QYkXSAbcBQVVfeXFMTlJKUldKOF9rRnpqLTBkYVhMaG1WM2FTMHAzX0JxU0FrZFBicmFjZEtnR2txVkxvVEZFbWJtTzJvRVBMeUZoeWJwQThHa1kteERiblNIZ0ptWmpzdFV5SE5FMHFtclV3elpBcHlFcmhEVjZLRUo2V2dGUEF1Rkh1V0szeDdhNTdrU21obk8zeV9JZVpBZm5iM3JIaGlQcjJwS2o0RmxaUnB5OWFIWjNpaW83b3hmUGhz?oc=5",
-          "published": "2026-12-19T10:54:30.000Z"
         }
       ],
       "insight": null,
