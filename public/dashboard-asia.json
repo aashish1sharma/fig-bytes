@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:43:22.364Z",
+  "generatedAt": "2026-12-24T07:46:26.918Z",
   "region": "Asia",
   "title": "Asia FIG Bytes",
   "regionId": "asia",
@@ -77,13 +77,6 @@
         },
         {
           "tag": "Product",
-          "headline": "L&G partners with Daiwa to launch first systematic active Japan equity ETF - https://megaproject.com/",
-          "source": "https://megaproject.com/",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOU9INWxTdk80NzdGLU82aHVlVVpwVnNycXJlRHBSWURQd1JrTW14anZ5bWJzOVdfdWQ1a0tONlFtaXRJQk5DZlFmN2FQOWR1Y3BKX180dmRvbjNEd2ptMGRYOUQ1cWx3YVBXelhwX0JtUUkyakt0X0NpUlF1bS1GT3lGY0xUdDJpRlhCNWxRd0sxcTM5OUFHdzhuVW5EMG84cjFBUkFrOHdyMlprazYwb29R?oc=5",
-          "published": "2026-12-22T02:24:56.000Z"
-        },
-        {
-          "tag": "Product",
           "headline": "Chinaamc Choice Fund - Chinaamc Ftse Hong Kong Growth Etf (9459.HK) Performance History - Yahoo! Finance Canada",
           "source": "Yahoo! Finance Canada",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sUkRZaHpXTkNrb0V5aEVnQ1ltLVRfS0dXMmxMQ1A3RjEyWnRkT0JWcEtWb0RIZDNlR2I5SmFCMVlLUVU4NHJRbm5jVUdMTXhQTGQtSnNXR3pTcDRaUXVaVEVGdENlUQ?oc=5",
@@ -109,17 +102,16 @@
           "source": "https://internationalfinance.com/",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQenBwelprU3ZHOHhpZ2RLTjlDMjZYaDhfVVZVNy00TnN5RzkwWDdyaE82UlVHaUxVa2FkZ191cWpIYkNuMDMwZXVzZHdxekVQVGdReXFGeGtrMVZWWmhaamdBMFJ5UG94UDY0bVhEZHV2ajhOQUVLdWJOOEd0XzkwSTVoWVR3Sm1xV0JUeE9DelFwUk9udlNURWRmY0J0R2RZcnNzbkk3NDdzRnF3eXM1Vks5NzRsRTdYUTAxak9paWE0OGFC?oc=5",
           "published": "2026-12-21T14:36:00.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "Hong Kong's Oasis Management Launches Tender Offer of Up to ¥70 Billion for Japan's Fukuoka REIT, Citing Undervaluation - BigGo Finance",
+          "source": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3QmtlM0VsNXFzbElVM05kNzhnMVhSVFVudU9tR1liYUZ4Ylo1OE9WRWtvOThreTlBQjZGZTlfalZjd2U3YUFiY0FNZzFrZWFwbVZ6M1p0TUYwazFTMW5sWFg3SDNrd2wyMUVLelRhaUxSLTVpa3c?oc=5",
+          "published": "2026-12-23T01:55:00.000Z"
         }
       ],
-      "insight": {
-        "tag": "Research",
-        "headline": "EWH – Historical Data – iShares MSCI Hong Kong ETF - Morningstar",
-        "teaser": null,
-        "source": "Morningstar",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sYS0tU1NEQlMxa050QU02Uk0wS2hGT3R1Rm9CU2hwM0xiOHBXSUtkakIwZGo4b0plM2hacW1vWWxKc3hGVWZTVm4xemhQN0RiV2FtWmFuZEx3cnRVRzlIVDIwbXdsSHps?oc=5",
-        "published": "2026-12-17T09:46:36.000Z",
-        "paywalled": false
-      },
+      "insight": null,
       "companyUpdates": [
         {
           "company": "BlackRock",
@@ -128,14 +120,6 @@
           "headline": "BLACKROCK CDR (CAD HEDGED) (BLK.NE) Q2 FY2026 earnings call transcript - Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa2twRk11bnFRcW9qbkZFWW1ubzRSR1JaTnlkeFhaQm9ldl85M0FKS2VhOFdkUDB4YVBrSTB1Y2JoVjBKbGtLcGEtYUE1S2E1YlEydGF1NVktYUFiX3Bob1FDY09OWXJPSmJqalV5MzNLRXN4b2JjOGlNaUtJQnFQcHBmVTRzLWdGNllBS2hLOWkxZDA?oc=5",
           "published": "2026-12-21T23:26:15.000Z"
-        },
-        {
-          "company": "Fidelity International",
-          "ticker": "FIL",
-          "tag": "Analyst Report",
-          "headline": "Fidelity International launches equity research Ucits ETF - Funds Europe",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdmVlS1JCRGE3ME51a3BsYVdfdGhuTlFHaFVnMENTdnYyanZoaGVVaG9YMzFuM1dKc2Q3eUQtYmhNVDBUQXB2QzlqMVRWSlJjOXIwcWtDN2lzWGducDZhc01nUlVNc1loMFhaTHlSak03WEdaOUQ1U0h4bi1XajRhWUpickZ1TkxyV0lr?oc=5",
-          "published": "2026-11-23T08:00:00.000Z"
         }
       ]
     },
@@ -149,6 +133,13 @@
           "source": "The Malaysian Reserve",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ0xmVFVKZHRmTXc5RDgwSWFKR1NmSFBGRXl6TExKUmd6QVJMRVA2OUVyei1DSXVXSTktSUFQZzJhMHhwNHJLTi1xd2phbHctR3dLQWpibXNteTJDYXVrMHBUQ3Q4NWZwaEtxcXlWVlVnY2dWdm9vOHVLWDlpQkVJa1doYnNrdWNhVE9lZ1dUWHc5WEtBaVJBZVhONVZsYml2TkJBeEJQZWRlenZ3dHhXOENLYmJUNEl5SUNPZlBMbmVQbmJh?oc=5",
           "published": "2026-12-22T00:37:52.000Z"
+        },
+        {
+          "tag": "Press",
+          "headline": "OCBC Hong Kong's wealth management income jumps over 40pc - The Standard (HK)",
+          "source": "The Standard (HK)",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1U3NWNRWWJKOHN5WDF1V0RHdU13ekFXU2R2aWtxTFRsZ1BIRXE4ZGtxME00YVdrYjB2dXdncFY0ZGJ3cUcxcTNLaFpmSzVYUkxWUWlHTnJJSnJWU1FFSzN6ZV8yNlo4SktIS1VGeEVRTGpBOUxDamZzTUw2V016YzA1Mm92aWhyQ0Ezd3JyX1lyTnBRemdCeEVvSjVDOUdYdG91aFo4S1VoVk80a1VZ?oc=5",
+          "published": "2026-12-24T05:51:50.000Z"
         }
       ],
       "candidates": [
@@ -158,6 +149,13 @@
           "source": "The Malaysian Reserve",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ0xmVFVKZHRmTXc5RDgwSWFKR1NmSFBGRXl6TExKUmd6QVJMRVA2OUVyei1DSXVXSTktSUFQZzJhMHhwNHJLTi1xd2phbHctR3dLQWpibXNteTJDYXVrMHBUQ3Q4NWZwaEtxcXlWVlVnY2dWdm9vOHVLWDlpQkVJa1doYnNrdWNhVE9lZ1dUWHc5WEtBaVJBZVhONVZsYml2TkJBeEJQZWRlenZ3dHhXOENLYmJUNEl5SUNPZlBMbmVQbmJh?oc=5",
           "published": "2026-12-22T00:37:52.000Z"
+        },
+        {
+          "tag": "Press",
+          "headline": "OCBC Hong Kong's wealth management income jumps over 40pc - The Standard (HK)",
+          "source": "The Standard (HK)",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1U3NWNRWWJKOHN5WDF1V0RHdU13ekFXU2R2aWtxTFRsZ1BIRXE4ZGtxME00YVdrYjB2dXdncFY0ZGJ3cUcxcTNLaFpmSzVYUkxWUWlHTnJJSnJWU1FFSzN6ZV8yNlo4SktIS1VGeEVRTGpBOUxDamZzTUw2V016YzA1Mm92aWhyQ0Ezd3JyX1lyTnBRemdCeEVvSjVDOUdYdG91aFo4S1VoVk80a1VZ?oc=5",
+          "published": "2026-12-24T05:51:50.000Z"
         }
       ],
       "insight": null,
@@ -177,14 +175,6 @@
           "headline": "DBS GROUP HOLDINGS LTD. R (DEVL.HM) H1 FY2026 earnings call transcript - Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVzZyQ2NtRmJrVHNab1JLQy1PVDc5dmkwb0tmYjNQS29aYklocUxGeWd0bEw0cXZzM0xndFNYdWNrSmNRbjZBeDN4WFp3YkNWdDRsWUJWWGtkc0c0SFUyNlZSekdaS0dwbXZYeHpRSkJMMG43dEdsbUhVZmZmd01BZDBKRGp4R3NpLThKR0tCSTBOcUF3?oc=5",
           "published": "2026-12-19T13:45:53.000Z"
-        },
-        {
-          "company": "HSBC",
-          "ticker": "HSBC",
-          "tag": "Transcript",
-          "headline": "Canara HSBC Life Insurance Company Ltd Q1 FY27 Concall: Transcript, Recording & Investor Presentation - Multibagg AI",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaFVTa3pyVkVhWGMzOWFyQW12V3p4U3BIaW1mTHc1X2ZFX0xyd1k3NmhTYTVVcXFtMzdGS1JVRlNXU2ZQaUI0STFvTGpxUTdnSS1taUd0YzlDS2xwb2J4MGNzZ0RqTkpBMEtQQ0xlOEtING14d0lBZGJjXy1DTkVtMEkwSHFpcDRHY0pBdnMzbGpZblZmaWV3THBTejJEMVZIcS15OVBvZHdjLTg?oc=5",
-          "published": "2026-12-17T23:01:37.000Z"
         }
       ]
     },
@@ -194,28 +184,28 @@
       "bullets": [
         {
           "tag": "Press",
-          "headline": "China Merchants Bank (03968.HK) saw an increase of 4.644 million H-shares held by Ping An Life Insurance Company of China, Ltd. and its r…",
-          "source": "富途牛牛",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2JtbXlLRWdVYThnOUFLOXpuMnpkZk5GdHdiMS1pa0wzLTlSaF8tMFhGazZjeHZJQjNyeGhkd3Axb21pRzVva3RIczFhdnEzZzdLcjRWWWthQ3BjOVdIWXpmdXJ4SV9nTEZJTXdWVFExRGs1LS1ud2FkellWUHJBcUI3eElFQ2ZCYWdlZVpmbmZXSWxjd09qZA?oc=5",
-          "published": "2026-12-22T09:10:01.000Z"
+          "headline": "Mental health insurance must enable Hongkongers to seek timely care - South China Morning Post",
+          "source": "SCMP",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVktsM3Z6T1dKQl92REpCejNMWW52bkVUVDhJa0NPdGNfak9BS1ZZQkd6aTBWUTVWY0UzQVYtcGl0ZE9SOWVmXzJuc1pLeWFwZHB5ZlBSWWtVZkFveWV6a2Y5eFJEQlFMWUJqMUtsRi1HTXJ1ckY4TGxaRXhIX1lucUpYNXhkNDd1M0U3cTNlNmxza29CanFYN3lJcnpka2poRndCOWF6cEtBVkR0dTN5NGYzdzBtMWo40gG4AUFVX3lxTFA2SjRXZllYd3dKWmtLQ0h1SlE1amsyZWlCV0RtOTd0MXB1UDlPbWJHak9GakdocFItXzdmOXNoT0ZGZG9zalE5UVBVZ01qMnNpanJIOTBTYXJMMHE4VXV1VmQtQU50dXh6T1lvcG5nc1NRMk9tbDE3Z1YwdnFQWmdKSVgzemhwa25PV0ZxTHNpWVM4aFhFSXVvUmdDQ1VRejItREQ0dmFScmE5RXY4X0RadE5kZksydGo?oc=5",
+          "published": "2026-12-24T03:30:04.000Z"
         }
       ],
       "candidates": [
         {
           "tag": "Press",
-          "headline": "China Merchants Bank (03968.HK) saw an increase of 4.644 million H-shares held by Ping An Life Insurance Company of China, Ltd. and its r…",
-          "source": "富途牛牛",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2JtbXlLRWdVYThnOUFLOXpuMnpkZk5GdHdiMS1pa0wzLTlSaF8tMFhGazZjeHZJQjNyeGhkd3Axb21pRzVva3RIczFhdnEzZzdLcjRWWWthQ3BjOVdIWXpmdXJ4SV9nTEZJTXdWVFExRGs1LS1ud2FkellWUHJBcUI3eElFQ2ZCYWdlZVpmbmZXSWxjd09qZA?oc=5",
-          "published": "2026-12-22T09:10:01.000Z"
+          "headline": "Mental health insurance must enable Hongkongers to seek timely care - South China Morning Post",
+          "source": "SCMP",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVktsM3Z6T1dKQl92REpCejNMWW52bkVUVDhJa0NPdGNfak9BS1ZZQkd6aTBWUTVWY0UzQVYtcGl0ZE9SOWVmXzJuc1pLeWFwZHB5ZlBSWWtVZkFveWV6a2Y5eFJEQlFMWUJqMUtsRi1HTXJ1ckY4TGxaRXhIX1lucUpYNXhkNDd1M0U3cTNlNmxza29CanFYN3lJcnpka2poRndCOWF6cEtBVkR0dTN5NGYzdzBtMWo40gG4AUFVX3lxTFA2SjRXZllYd3dKWmtLQ0h1SlE1amsyZWlCV0RtOTd0MXB1UDlPbWJHak9GakdocFItXzdmOXNoT0ZGZG9zalE5UVBVZ01qMnNpanJIOTBTYXJMMHE4VXV1VmQtQU50dXh6T1lvcG5nc1NRMk9tbDE3Z1YwdnFQWmdKSVgzemhwa25PV0ZxTHNpWVM4aFhFSXVvUmdDQ1VRejItREQ0dmFScmE5RXY4X0RadE5kZksydGo?oc=5",
+          "published": "2026-12-24T03:30:04.000Z"
         }
       ],
       "insight": {
         "tag": "Research",
-        "headline": "Luigi Mangione sentenced to over 35 years for killing US health insurance CEO - South China Morning Post",
+        "headline": "Mental health insurance must enable Hongkongers to seek timely care - South China Morning Post",
         "teaser": null,
         "source": "South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONk5oQ2c2b3BheUxPUFZGdGhHaVI0RHl4QWhlVjNFVVkzWF9BZGZhSnBPT0VOa3BUblVIZEJmbHhyZlVkWXo1Z2JPLWxzd3R4RVBoZnRFSkZjZ3g3TzhxNjlfeDRVX2wxSjlNS0hRdXVoSlhnaklqbW5meEU0RHpJYzJoOXpEc3BIRmJIRDZVY3dJSzR2V19DZm9sUG83cFFONW1JUHE4OWF6akhwc2hRSFhpX21xTE42VFdkWEZuMU92ZUJZem1xalM4cE4xWlRKUXFabjZ30gHWAUFVX3lxTE83cm12RHRkWW1HQlpFWHc0RUhuU1habk5rVU0yMEhMSVp5Yng3R01vRHJVX1lwTXM3dE5mNE53cGFOSmxkR1YzdnI3bjlJenNkV0VLOWRvamh5alh4RFBqak1IeTVSN0NPeUZfdHRYY2pqblBWdGNBSW92dTc5bzAwTUpnUXh5OU43LUFVMEJHazZ2OVZSOF9veDRqZlE3N2VwUU55UnUzY1dXWVZiWEl0bnNRYklWaEt5c05meGVJWWZLT3duR0JWdldkUUFPZjA5bTlsRWc?oc=5",
-        "published": "2026-12-18T21:45:52.000Z",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVktsM3Z6T1dKQl92REpCejNMWW52bkVUVDhJa0NPdGNfak9BS1ZZQkd6aTBWUTVWY0UzQVYtcGl0ZE9SOWVmXzJuc1pLeWFwZHB5ZlBSWWtVZkFveWV6a2Y5eFJEQlFMWUJqMUtsRi1HTXJ1ckY4TGxaRXhIX1lucUpYNXhkNDd1M0U3cTNlNmxza29CanFYN3lJcnpka2poRndCOWF6cEtBVkR0dTN5NGYzdzBtMWo40gG4AUFVX3lxTFA2SjRXZllYd3dKWmtLQ0h1SlE1amsyZWlCV0RtOTd0MXB1UDlPbWJHak9GakdocFItXzdmOXNoT0ZGZG9zalE5UVBVZ01qMnNpanJIOTBTYXJMMHE4VXV1VmQtQU50dXh6T1lvcG5nc1NRMk9tbDE3Z1YwdnFQWmdKSVgzemhwa25PV0ZxTHNpWVM4aFhFSXVvUmdDQ1VRejItREQ0dmFScmE5RXY4X0RadE5kZksydGo?oc=5",
+        "published": "2026-12-24T03:30:04.000Z",
         "paywalled": false
       },
       "companyUpdates": [
@@ -234,6 +224,20 @@
       "name": "Retail Banking",
       "bullets": [
         {
+          "tag": "Press",
+          "headline": "OCBC Personal Loan Singapore Review 2026 | MoneySmart - MoneySmart",
+          "source": "MoneySmart",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05VzhIQkExQklzRkhvQjFHM2R5NWF0YmdIRXNIXzZNYVhVcEhPSHowTjFrNzZBaHdQSnlWMW5wMjczUFlYMklnM2xaSEVDVDU1Sl9LUmw2U2tCWEI1eEFGeTJfbm9IY1lmUHBKT0h3aEQxbGQ5VExN?oc=5",
+          "published": "2026-12-23T16:28:47.000Z"
+        },
+        {
+          "tag": "Press",
+          "headline": "Best Fixed Deposit Rates in Singapore [December 2026]: Up to 2.38% p.a. - Beansprout",
+          "source": "Beansprout",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVTdfNERZOGtMeTdTTE5ta2F6TlN2cURNN0c3QnBXQk16LTNDZm1Yclh3WEdYdkVHc1ZYRld5Qm9wVWJydlVzdDVVWEl3MXRNS2JFbElVM0pMS0VKZWJiU0szc05RRFBDSm5GWFZGWWdydUVHNDlCd3VWLXpMdXpuaU1YOA?oc=5",
+          "published": "2026-12-22T08:00:00.000Z"
+        },
+        {
           "tag": "Strategy",
           "headline": "JPMorgan Eyes Japan Megabanks for Blockchain Payments Expansion - The Coin Republic",
           "source": "The Coin Republic",
@@ -243,6 +247,20 @@
       ],
       "candidates": [
         {
+          "tag": "Press",
+          "headline": "OCBC Personal Loan Singapore Review 2026 | MoneySmart - MoneySmart",
+          "source": "MoneySmart",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05VzhIQkExQklzRkhvQjFHM2R5NWF0YmdIRXNIXzZNYVhVcEhPSHowTjFrNzZBaHdQSnlWMW5wMjczUFlYMklnM2xaSEVDVDU1Sl9LUmw2U2tCWEI1eEFGeTJfbm9IY1lmUHBKT0h3aEQxbGQ5VExN?oc=5",
+          "published": "2026-12-23T16:28:47.000Z"
+        },
+        {
+          "tag": "Press",
+          "headline": "Best Fixed Deposit Rates in Singapore [December 2026]: Up to 2.38% p.a. - Beansprout",
+          "source": "Beansprout",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVTdfNERZOGtMeTdTTE5ta2F6TlN2cURNN0c3QnBXQk16LTNDZm1Yclh3WEdYdkVHc1ZYRld5Qm9wVWJydlVzdDVVWEl3MXRNS2JFbElVM0pMS0VKZWJiU0szc05RRFBDSm5GWFZGWWdydUVHNDlCd3VWLXpMdXpuaU1YOA?oc=5",
+          "published": "2026-12-22T08:00:00.000Z"
+        },
+        {
           "tag": "Strategy",
           "headline": "JPMorgan Eyes Japan Megabanks for Blockchain Payments Expansion - The Coin Republic",
           "source": "The Coin Republic",
@@ -250,7 +268,15 @@
           "published": "2026-12-21T20:00:36.000Z"
         }
       ],
-      "insight": null,
+      "insight": {
+        "tag": "Research",
+        "headline": "Malaysian banks limit digital payments amid cybercrime - South China Morning Post",
+        "teaser": null,
+        "source": "South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV0NjbzYxQ25KMWtpS1QydlFqbUtEanEtZHFZWGxpalZxbUZfbmI5MlJDcDhoQUhXT25QYzI3Q3pzNnJsQVBWd3pyb0QxcVVBZFd6T0NMdDBPQUotdm5JdDUxOEVxS0pOelVKeG5OcG9PalM1NjRVUU9md0JmaVBBQjAzM05OcmUxY2tTMlBielhrX2hZSlBqbkFKWmlDeTN4dUVEWEd1djNKemV4RXlSbzNwcG9QYkXSAbcBQVVfeXFMTlJKUldKOF9rRnpqLTBkYVhMaG1WM2FTMHAzX0JxU0FrZFBicmFjZEtnR2txVkxvVEZFbWJtTzJvRVBMeUZoeWJwQThHa1kteERiblNIZ0ptWmpzdFV5SE5FMHFtclV3elpBcHlFcmhEVjZLRUo2V2dGUEF1Rkh1V0szeDdhNTdrU21obk8zeV9JZVpBZm5iM3JIaGlQcjJwS2o0RmxaUnB5OWFIWjNpaW83b3hmUGhz?oc=5",
+        "published": "2026-12-19T10:54:30.000Z",
+        "paywalled": false
+      },
       "companyUpdates": [
         {
           "company": "Commonwealth Bank",
@@ -269,12 +295,12 @@
           "published": "2026-12-19T13:45:53.000Z"
         },
         {
-          "company": "HSBC",
-          "ticker": "HSBC",
+          "company": "Standard Chartered",
+          "ticker": "STAN",
           "tag": "Transcript",
-          "headline": "Canara HSBC Life Insurance Company Ltd Q1 FY27 Concall: Transcript, Recording & Investor Presentation - Multibagg AI",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaFVTa3pyVkVhWGMzOWFyQW12V3p4U3BIaW1mTHc1X2ZFX0xyd1k3NmhTYTVVcXFtMzdGS1JVRlNXU2ZQaUI0STFvTGpxUTdnSS1taUd0YzlDS2xwb2J4MGNzZ0RqTkpBMEtQQ0xlOEtING14d0lBZGJjXy1DTkVtMEkwSHFpcDRHY0pBdnMzbGpZblZmaWV3THBTejJEMVZIcS15OVBvZHdjLTg?oc=5",
-          "published": "2026-12-17T23:01:37.000Z"
+          "headline": "Transcript : Standard Chartered PLC - Special Call - marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbFdIYk9RMDF0R2JYVGFwdTlIUG9DY0xYcGVjczl1OG5TZy1vNXFkbWM1a1VzaUdLVWZrOE1xNFI5X2ZRR2tJRlJZZ01JalRaVmdwczNqTDRjUDBwNDRsaWZyS2ZJTktYVm0xTjljY053bFdGaEg3YTY5bHc5SS1mYTE0WExOalN3N0dib2ZicUJSTGNVZ2V6X01rNDJ6eWdo?oc=5",
+          "published": "2026-12-05T03:50:19.000Z"
         }
       ]
     }
