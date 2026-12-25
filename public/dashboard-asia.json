@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T07:46:26.918Z",
+  "generatedAt": "2026-12-25T07:58:06.736Z",
   "region": "Asia",
   "title": "Asia FIG Bytes",
   "regionId": "asia",
@@ -32,13 +32,6 @@
       "name": "Asset Management",
       "bullets": [
         {
-          "tag": "Strategy",
-          "headline": "Europe outpaces US and China in long-term fund inflows - Funds Global Asia",
-          "source": "Funds Global Asia",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbVAyUW5NYll4N0dYWG1DZjQ5NkFSYlJGYmJFdGw5SnZMY0RpVGNZQ3ZSVDFOdERMYVhULTFpdVcwRFdydWVtYm5GbVh3ZGt1aVhmZ3pkVjJrQ1QzVGNTY3dLRDdEbGgzZHJiM01NQmpsUFdaUTY1MERzYzktWlllVVdscmdEWlJZY3h30gGLAUFVX3lxTE1tUDJRbk1iWXg3R1hYbUNmNDk2QVJiUkZiYkV0bDlKdkxjRGlUY1lDdlJUMU50RExhWFQtMWl1VzBEV3J1ZW1ibkZtWHdka3VpWGZnemRWMmtDVDNUY1Njd0tEN0RsaDNkcmIzTU1CamxQV1pRNjUwRHNjOS1aWWVVV2xyZ0RaUlljeHc?oc=5",
-          "published": "2026-12-22T02:52:40.000Z"
-        },
-        {
           "tag": "Product",
           "headline": "Hong Kong Stock Exchange Launches Advanced Manufacturing Index Tracking 40 A+H Shares, Authorizes Fullgoal Fund Management to Issue ETF -…",
           "source": "BigGo Finance",
@@ -51,57 +44,6 @@
           "source": "China Labour Bulletin",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd2pOZVhDaGdMcjNhUXpSTzlsNjF2T0tWREV3MThvZmlweWZnMXBjZ3NZcXF5bkI0ZTVIdzY4NGpVSkRJa25QUmFEaExKRzRKRVVkOGh5VjNQNG10Qm52NFh6VVZKTjBOaWpBbGZUM1I5ZnV0MFpTbk5WS2hEenFBaXpSVEZRQU1jSVRJRFdzZndaeU9IYWxEc2JWS0hzRnc?oc=5",
           "published": "2026-12-22T09:55:28.000Z"
-        }
-      ],
-      "candidates": [
-        {
-          "tag": "Strategy",
-          "headline": "Europe outpaces US and China in long-term fund inflows - Funds Global Asia",
-          "source": "Funds Global Asia",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbVAyUW5NYll4N0dYWG1DZjQ5NkFSYlJGYmJFdGw5SnZMY0RpVGNZQ3ZSVDFOdERMYVhULTFpdVcwRFdydWVtYm5GbVh3ZGt1aVhmZ3pkVjJrQ1QzVGNTY3dLRDdEbGgzZHJiM01NQmpsUFdaUTY1MERzYzktWlllVVdscmdEWlJZY3h30gGLAUFVX3lxTE1tUDJRbk1iWXg3R1hYbUNmNDk2QVJiUkZiYkV0bDlKdkxjRGlUY1lDdlJUMU50RExhWFQtMWl1VzBEV3J1ZW1ibkZtWHdka3VpWGZnemRWMmtDVDNUY1Njd0tEN0RsaDNkcmIzTU1CamxQV1pRNjUwRHNjOS1aWWVVV2xyZ0RaUlljeHc?oc=5",
-          "published": "2026-12-22T02:52:40.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "Hong Kong Stock Exchange Launches Advanced Manufacturing Index Tracking 40 A+H Shares, Authorizes Fullgoal Fund Management to Issue ETF -…",
-          "source": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wWnVwM0pTY252cHV6aXNPRVEyZVFFU1dlT28xS3lwOG5lTUYydkpsMlZOdVcxX0ZOc19PdFN0VF9zOF93bG9tSFVBejBQN0RJbXdzTEFHX2cxbjd3ZGZMY2otc0x2OHFwM2F5WDU3cDFvUldmb3c?oc=5",
-          "published": "2026-12-22T10:25:00.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "HKEX Launches Advanced Manufacturing Index, Licenses ETF to China Asset Manager - China Labour Bulletin",
-          "source": "China Labour Bulletin",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd2pOZVhDaGdMcjNhUXpSTzlsNjF2T0tWREV3MThvZmlweWZnMXBjZ3NZcXF5bkI0ZTVIdzY4NGpVSkRJa25QUmFEaExKRzRKRVVkOGh5VjNQNG10Qm52NFh6VVZKTjBOaWpBbGZUM1I5ZnV0MFpTbk5WS2hEenFBaXpSVEZRQU1jSVRJRFdzZndaeU9IYWxEc2JWS0hzRnc?oc=5",
-          "published": "2026-12-22T09:55:28.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "Chinaamc Choice Fund - Chinaamc Ftse Hong Kong Growth Etf (9459.HK) Performance History - Yahoo! Finance Canada",
-          "source": "Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sUkRZaHpXTkNrb0V5aEVnQ1ltLVRfS0dXMmxMQ1A3RjEyWnRkT0JWcEtWb0RIZDNlR2I5SmFCMVlLUVU4NHJRbm5jVUdMTXhQTGQtSnNXR3pTcDRaUXVaVEVGdENlUQ?oc=5",
-          "published": "2026-12-21T18:02:23.000Z"
-        },
-        {
-          "tag": "Earnings",
-          "headline": "HSBC Consolidates Hong Kong Asset Management Footprint as Hang Seng Investment Merges into HSBC, Assets Under Management Reach $948 Billi…",
-          "source": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91MnhVckpQT21NRFZfU1pyM0hSMW5LQnduNFNIWTcweWVIUGc4WXFVTWljTnRPd3FpX0M0bk51VTExNkRuSG9GS2dxdW9UOXA1MU95QkI2d2J6S29OSFFsNmMtd3JrajI3SkdfWHNqN25wb2NGWGc?oc=5",
-          "published": "2026-12-21T10:25:00.000Z"
-        },
-        {
-          "tag": "Press",
-          "headline": "HSBC to Absorb Hang Seng Bank's Asset Management Arm, Creating $1 Trillion Hong Kong-Based Manager - BigGo Finance",
-          "source": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fNkxncC13cWg5UElNTVd0N2Fya3R5M09Za1FSaHJJaGxwMllKcV9WMS0xYnBkSl9XLXU1WENmOUtpdmVTMWVka2liLWlqTGtteVFWUnBKOGFRN3M3X2RWUlk5UWVEQlNsX3puRVZPek1xVl9WNEE?oc=5",
-          "published": "2026-12-22T04:25:00.000Z"
-        },
-        {
-          "tag": "Press",
-          "headline": "HSBC to merge Hang Seng asset management business into Hong Kong funds unit - https://internationalfinance.com/",
-          "source": "https://internationalfinance.com/",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQenBwelprU3ZHOHhpZ2RLTjlDMjZYaDhfVVZVNy00TnN5RzkwWDdyaE82UlVHaUxVa2FkZ191cWpIYkNuMDMwZXVzZHdxekVQVGdReXFGeGtrMVZWWmhaamdBMFJ5UG94UDY0bVhEZHV2ajhOQUVLdWJOOEd0XzkwSTVoWVR3Sm1xV0JUeE9DelFwUk9udlNURWRmY0J0R2RZcnNzbkk3NDdzRnF3eXM1Vks5NzRsRTdYUTAxak9paWE0OGFC?oc=5",
-          "published": "2026-12-21T14:36:00.000Z"
         },
         {
           "tag": "Product",
@@ -109,6 +51,36 @@
           "source": "BigGo Finance",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3QmtlM0VsNXFzbElVM05kNzhnMVhSVFVudU9tR1liYUZ4Ylo1OE9WRWtvOThreTlBQjZGZTlfalZjd2U3YUFiY0FNZzFrZWFwbVZ6M1p0TUYwazFTMW5sWFg3SDNrd2wyMUVLelRhaUxSLTVpa3c?oc=5",
           "published": "2026-12-23T01:55:00.000Z"
+        }
+      ],
+      "candidates": [
+        {
+          "tag": "Product",
+          "headline": "Hong Kong Stock Exchange Launches Advanced Manufacturing Index Tracking 40 A+H Shares, Authorizes Fullgoal Fund Management to Issue ETF -…",
+          "source": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wWnVwM0pTY252cHV6aXNPRVEyZVFFU1dlT28xS3lwOG5lTUYydkpsMlZOdVcxX0ZOc19PdFN0VF9zOF93bG9tSFVBejBQN0RJbXdzTEFHX2cxbjd3ZGZMY2otc0x2OHFwM2F5WDU3cDFvUldmb3c?oc=5",
+          "published": "2026-12-22T10:25:00.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "HKEX Launches Advanced Manufacturing Index, Licenses ETF to China Asset Manager - China Labour Bulletin",
+          "source": "China Labour Bulletin",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd2pOZVhDaGdMcjNhUXpSTzlsNjF2T0tWREV3MThvZmlweWZnMXBjZ3NZcXF5bkI0ZTVIdzY4NGpVSkRJa25QUmFEaExKRzRKRVVkOGh5VjNQNG10Qm52NFh6VVZKTjBOaWpBbGZUM1I5ZnV0MFpTbk5WS2hEenFBaXpSVEZRQU1jSVRJRFdzZndaeU9IYWxEc2JWS0hzRnc?oc=5",
+          "published": "2026-12-22T09:55:28.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "Hong Kong's Oasis Management Launches Tender Offer of Up to ¥70 Billion for Japan's Fukuoka REIT, Citing Undervaluation - BigGo Finance",
+          "source": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3QmtlM0VsNXFzbElVM05kNzhnMVhSVFVudU9tR1liYUZ4Ylo1OE9WRWtvOThreTlBQjZGZTlfalZjd2U3YUFiY0FNZzFrZWFwbVZ6M1p0TUYwazFTMW5sWFg3SDNrd2wyMUVLelRhaUxSLTVpa3c?oc=5",
+          "published": "2026-12-23T01:55:00.000Z"
+        },
+        {
+          "tag": "Press",
+          "headline": "Sunlight Reit receives boost with AA- credit rating from ‘big name’ in Japan - South China Morning Post",
+          "source": "SCMP",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTEJ0OXJ6WFV6dU9CMTZQdVJxTVhMVHBrWVpoTzZlT0hubzRtOURadWZueG13LU50WmdqaHlVM3BobjZEWDAxOTdzRG9FejE5M1hyX3NBa2QtYi1XVHVJRHY4a0dsV1d1OGlGM2hLOGR2MGxPVF9QcFBrc3J2SzFmczZsN3lPTUNHMFNUUXNmS0gxYWRKLW5ZTjczUFF2ZjJRbGx1RWE4Sm4wd9IBqgFBVV95cUxNTEJ0OXJ6WFV6dU9CMTZQdVJxTVhMVHBrWVpoTzZlT0hubzRtOURadWZueG13LU50WmdqaHlVM3BobjZEWDAxOTdzRG9FejE5M1hyX3NBa2QtYi1XVHVJRHY4a0dsV1d1OGlGM2hLOGR2MGxPVF9QcFBrc3J2SzFmczZsN3lPTUNHMFNUUXNmS0gxYWRKLW5ZTjczUFF2ZjJRbGx1RWE4Sm4wdw?oc=5",
+          "published": "2026-12-23T00:00:13.000Z"
         }
       ],
       "insight": null,
@@ -128,13 +100,6 @@
       "name": "Wealth Management",
       "bullets": [
         {
-          "tag": "Product",
-          "headline": "iFast Pay launches in Malaysia, connecting wealth management with everyday payments - The Malaysian Reserve",
-          "source": "The Malaysian Reserve",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ0xmVFVKZHRmTXc5RDgwSWFKR1NmSFBGRXl6TExKUmd6QVJMRVA2OUVyei1DSXVXSTktSUFQZzJhMHhwNHJLTi1xd2phbHctR3dLQWpibXNteTJDYXVrMHBUQ3Q4NWZwaEtxcXlWVlVnY2dWdm9vOHVLWDlpQkVJa1doYnNrdWNhVE9lZ1dUWHc5WEtBaVJBZVhONVZsYml2TkJBeEJQZWRlenZ3dHhXOENLYmJUNEl5SUNPZlBMbmVQbmJh?oc=5",
-          "published": "2026-12-22T00:37:52.000Z"
-        },
-        {
           "tag": "Press",
           "headline": "OCBC Hong Kong's wealth management income jumps over 40pc - The Standard (HK)",
           "source": "The Standard (HK)",
@@ -143,13 +108,6 @@
         }
       ],
       "candidates": [
-        {
-          "tag": "Product",
-          "headline": "iFast Pay launches in Malaysia, connecting wealth management with everyday payments - The Malaysian Reserve",
-          "source": "The Malaysian Reserve",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ0xmVFVKZHRmTXc5RDgwSWFKR1NmSFBGRXl6TExKUmd6QVJMRVA2OUVyei1DSXVXSTktSUFQZzJhMHhwNHJLTi1xd2phbHctR3dLQWpibXNteTJDYXVrMHBUQ3Q4NWZwaEtxcXlWVlVnY2dWdm9vOHVLWDlpQkVJa1doYnNrdWNhVE9lZ1dUWHc5WEtBaVJBZVhONVZsYml2TkJBeEJQZWRlenZ3dHhXOENLYmJUNEl5SUNPZlBMbmVQbmJh?oc=5",
-          "published": "2026-12-22T00:37:52.000Z"
-        },
         {
           "tag": "Press",
           "headline": "OCBC Hong Kong's wealth management income jumps over 40pc - The Standard (HK)",
@@ -224,11 +182,11 @@
       "name": "Retail Banking",
       "bullets": [
         {
-          "tag": "Press",
-          "headline": "OCBC Personal Loan Singapore Review 2026 | MoneySmart - MoneySmart",
-          "source": "MoneySmart",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05VzhIQkExQklzRkhvQjFHM2R5NWF0YmdIRXNIXzZNYVhVcEhPSHowTjFrNzZBaHdQSnlWMW5wMjczUFlYMklnM2xaSEVDVDU1Sl9LUmw2U2tCWEI1eEFGeTJfbm9IY1lmUHBKT0h3aEQxbGQ5VExN?oc=5",
-          "published": "2026-12-23T16:28:47.000Z"
+          "tag": "Product",
+          "headline": "RHB, Maybank report digital banking disruptions amid heightened cyber threat - Free Malaysia Today",
+          "source": "Free Malaysia Today",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSnByRFBwSWZqZDgwdWtrOG9VeE1wU0s4M1ZETGR3dGo4ZGZyV2NoSTB3cUEzWUp1YkNiQXpVWmM5ckdsdlNRZWZOTkE5SExLUy13My1VdDRFcnBwdGtPb1Y0ZzkwZTk0aUhwNXRPeXY3LUpJeVFmTlR5bUh1aWtiWmpvQWRKc1lBaWpab0JoNnNVYXd5eEpydEpQMUtKeU5rMTY1ZWFjSE1UTlVsOUVpcEI3Z041WkgzSUphY2phU1ZWVmpTN1VOS041aHRXQlhFLWc?oc=5",
+          "published": "2026-12-24T14:31:00.000Z"
         },
         {
           "tag": "Press",
@@ -236,22 +194,15 @@
           "source": "Beansprout",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVTdfNERZOGtMeTdTTE5ta2F6TlN2cURNN0c3QnBXQk16LTNDZm1Yclh3WEdYdkVHc1ZYRld5Qm9wVWJydlVzdDVVWEl3MXRNS2JFbElVM0pMS0VKZWJiU0szc05RRFBDSm5GWFZGWWdydUVHNDlCd3VWLXpMdXpuaU1YOA?oc=5",
           "published": "2026-12-22T08:00:00.000Z"
-        },
-        {
-          "tag": "Strategy",
-          "headline": "JPMorgan Eyes Japan Megabanks for Blockchain Payments Expansion - The Coin Republic",
-          "source": "The Coin Republic",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc2tkTlRtd3dFeFBjZmxNUkQ5Ynp4dW5GRVk0clM2SlAtbjZYbFd1blI2WUw5UWZyM1laZnhIX2dVR3djUUduSmQ1VmhHMnZnREpUZkY2UDl4Tk5pd1dKaXhnUHlOTkpOdE1tREdTQXNGeWJIRFhYcTFsd3pwMXFmWjZMcmQtYTFTcElTeVZ4bVBTc1pWWDlaU09qS1pYSkRIakYtOURWV2ZSS2MyUmZr0gG0AUFVX3lxTE1KN2xOd3ZUTHlMZ2dNYkFUOVFRTy16ZXRZZENublJUalA5dXp6M3M1dUJZNGx3Y1VQMURlc3pIM1JXdXk1S3M5RU1zcmVBN1pRQW1VcFlsMzNjMXZXcTN0cDgtZzZNdFhGUi11WGYtYzhXemloeV9wRGp2ZmdBN3k5ODZhb2FxU0RuTG1mR2dXcDlsV1EzVGdDRExOQU95UHE5MmxlamZpUHdzTUozSWlaeThDTg?oc=5",
-          "published": "2026-12-21T20:00:36.000Z"
         }
       ],
       "candidates": [
         {
-          "tag": "Press",
-          "headline": "OCBC Personal Loan Singapore Review 2026 | MoneySmart - MoneySmart",
-          "source": "MoneySmart",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05VzhIQkExQklzRkhvQjFHM2R5NWF0YmdIRXNIXzZNYVhVcEhPSHowTjFrNzZBaHdQSnlWMW5wMjczUFlYMklnM2xaSEVDVDU1Sl9LUmw2U2tCWEI1eEFGeTJfbm9IY1lmUHBKT0h3aEQxbGQ5VExN?oc=5",
-          "published": "2026-12-23T16:28:47.000Z"
+          "tag": "Product",
+          "headline": "RHB, Maybank report digital banking disruptions amid heightened cyber threat - Free Malaysia Today",
+          "source": "Free Malaysia Today",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSnByRFBwSWZqZDgwdWtrOG9VeE1wU0s4M1ZETGR3dGo4ZGZyV2NoSTB3cUEzWUp1YkNiQXpVWmM5ckdsdlNRZWZOTkE5SExLUy13My1VdDRFcnBwdGtPb1Y0ZzkwZTk0aUhwNXRPeXY3LUpJeVFmTlR5bUh1aWtiWmpvQWRKc1lBaWpab0JoNnNVYXd5eEpydEpQMUtKeU5rMTY1ZWFjSE1UTlVsOUVpcEI3Z041WkgzSUphY2phU1ZWVmpTN1VOS041aHRXQlhFLWc?oc=5",
+          "published": "2026-12-24T14:31:00.000Z"
         },
         {
           "tag": "Press",
@@ -259,24 +210,9 @@
           "source": "Beansprout",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVTdfNERZOGtMeTdTTE5ta2F6TlN2cURNN0c3QnBXQk16LTNDZm1Yclh3WEdYdkVHc1ZYRld5Qm9wVWJydlVzdDVVWEl3MXRNS2JFbElVM0pMS0VKZWJiU0szc05RRFBDSm5GWFZGWWdydUVHNDlCd3VWLXpMdXpuaU1YOA?oc=5",
           "published": "2026-12-22T08:00:00.000Z"
-        },
-        {
-          "tag": "Strategy",
-          "headline": "JPMorgan Eyes Japan Megabanks for Blockchain Payments Expansion - The Coin Republic",
-          "source": "The Coin Republic",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc2tkTlRtd3dFeFBjZmxNUkQ5Ynp4dW5GRVk0clM2SlAtbjZYbFd1blI2WUw5UWZyM1laZnhIX2dVR3djUUduSmQ1VmhHMnZnREpUZkY2UDl4Tk5pd1dKaXhnUHlOTkpOdE1tREdTQXNGeWJIRFhYcTFsd3pwMXFmWjZMcmQtYTFTcElTeVZ4bVBTc1pWWDlaU09qS1pYSkRIakYtOURWV2ZSS2MyUmZr0gG0AUFVX3lxTE1KN2xOd3ZUTHlMZ2dNYkFUOVFRTy16ZXRZZENublJUalA5dXp6M3M1dUJZNGx3Y1VQMURlc3pIM1JXdXk1S3M5RU1zcmVBN1pRQW1VcFlsMzNjMXZXcTN0cDgtZzZNdFhGUi11WGYtYzhXemloeV9wRGp2ZmdBN3k5ODZhb2FxU0RuTG1mR2dXcDlsV1EzVGdDRExOQU95UHE5MmxlamZpUHdzTUozSWlaeThDTg?oc=5",
-          "published": "2026-12-21T20:00:36.000Z"
         }
       ],
-      "insight": {
-        "tag": "Research",
-        "headline": "Malaysian banks limit digital payments amid cybercrime - South China Morning Post",
-        "teaser": null,
-        "source": "South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV0NjbzYxQ25KMWtpS1QydlFqbUtEanEtZHFZWGxpalZxbUZfbmI5MlJDcDhoQUhXT25QYzI3Q3pzNnJsQVBWd3pyb0QxcVVBZFd6T0NMdDBPQUotdm5JdDUxOEVxS0pOelVKeG5OcG9PalM1NjRVUU9md0JmaVBBQjAzM05OcmUxY2tTMlBielhrX2hZSlBqbkFKWmlDeTN4dUVEWEd1djNKemV4RXlSbzNwcG9QYkXSAbcBQVVfeXFMTlJKUldKOF9rRnpqLTBkYVhMaG1WM2FTMHAzX0JxU0FrZFBicmFjZEtnR2txVkxvVEZFbWJtTzJvRVBMeUZoeWJwQThHa1kteERiblNIZ0ptWmpzdFV5SE5FMHFtclV3elpBcHlFcmhEVjZLRUo2V2dGUEF1Rkh1V0szeDdhNTdrU21obk8zeV9JZVpBZm5iM3JIaGlQcjJwS2o0RmxaUnB5OWFIWjNpaW83b3hmUGhz?oc=5",
-        "published": "2026-12-19T10:54:30.000Z",
-        "paywalled": false
-      },
+      "insight": null,
       "companyUpdates": [
         {
           "company": "Commonwealth Bank",
@@ -295,12 +231,12 @@
           "published": "2026-12-19T13:45:53.000Z"
         },
         {
-          "company": "Standard Chartered",
-          "ticker": "STAN",
+          "company": "ANZ Bank",
+          "ticker": "ANZ.AX",
           "tag": "Transcript",
-          "headline": "Transcript : Standard Chartered PLC - Special Call - marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbFdIYk9RMDF0R2JYVGFwdTlIUG9DY0xYcGVjczl1OG5TZy1vNXFkbWM1a1VzaUdLVWZrOE1xNFI5X2ZRR2tJRlJZZ01JalRaVmdwczNqTDRjUDBwNDRsaWZyS2ZJTktYVm0xTjljY053bFdGaEg3YTY5bHc5SS1mYTE0WExOalN3N0dib2ZicUJSTGNVZ2V6X01rNDJ6eWdo?oc=5",
-          "published": "2026-12-05T03:50:19.000Z"
+          "headline": "Transcript - ANZ",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUWZOalg2bWsteDRmd2xtNEl6TjMzejhIejJKZnJoUkc2WkZrS3ItTUpMbFRzLVE0VTZ5WFlGWUxlSjV3NGVyLWJsbGRKdEVkQkhfelNaMnNpMXVtanhGYnFZcGVJT3o4czVGa0FPWUNRVnlTeHAzS2N4RGRpdTVJMDRNWQ?oc=5",
+          "published": "2026-12-17T05:47:01.000Z"
         }
       ]
     }
