@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T08:41:55.081Z",
+  "generatedAt": "2026-12-29T08:44:23.687Z",
   "region": "Asia",
   "title": "Asia FIG Bytes",
   "regionId": "asia",
@@ -33,36 +33,58 @@
       "bullets": [
         {
           "tag": "Product",
-          "headline": "iShares Core MSCI Asia ex Japan ETF (9010.HK) stock price, news, quote and history - Yahoo Finance Singapore",
-          "source": "Yahoo Finance Singapore",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MRU54VG01TDlkQkRhbG1rMnJ2cHlFWk9RbFA4ZDQ2Z0VjQThzOWxnbjAwNzFLUlZvZkVuRlZzbWMxWXVHeS02TGVKaC1qV016Ynl1eFJ3?oc=5",
-          "published": "2026-12-27T13:19:48.000Z"
+          "headline": "Janus Henderson Japan High Conviction Equity UCITS ETF - Net Asset Value(s) – Company Announcement - Financial Times",
+          "source": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcXAtYkE4V2lYenNSWXd1NmlIeDBYOElQTmxEN2c0MERxLVJmMDVxSXpsUkg0S0MzWEx6Ul9nSmFQSTlBNnZ4QV9fLTdDZUEzTE9ZTmEtWGZHUXQxN05KQWc5Q09UclN2eDlWQ3k0dnhQSy1BU1JvdTJEOGVKMlVEMnlXRU80TXQxWmluaVV4UW15SGFT?oc=5",
+          "published": "2026-12-29T08:39:00.000Z"
         },
         {
-          "tag": "Press",
-          "headline": "Shanghai Stock Exchange Issues New REIT Rules: Tightening Valuation Discipline, Encouraging Sponsor Stake Purchases, Studying REIT ETFs -…",
+          "tag": "Product",
+          "headline": "Hong Kong AI Startup Founder Dies in Fall; Company's HK$400 Million ETF Bet Reportedly Lost HK$100 Million - BigGo Finance",
           "source": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RLWowX3JuaGJ0a3VGTmU3aW1uRWhQZkpXdnhXT1dyWUhZSmVQaGNieWI2dGNRYVd5QjA3S0w2TlZ0ZGEtV0l6dkhaQk9kbHQ4Um5SeGw3LU9DMmVuUGVtTnRWaUs4MGRFenAzT0pmdDluQVVGT1E?oc=5",
-          "published": "2026-12-25T11:55:00.000Z"
-        }
-      ],
-      "candidates": [
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoTUNCeHF3RzdIN3BuSU01NEhPazN6NVc5MnlmOENRNDVDdk53UUJkdXBWcUd4SlRRYldmeHV4dkxrMHBSZGpBRGFKU0tnTDJ6OGdZQXVIT3dLMUpwZUNad2VvOGlWUU51SlE5blhzcU1TbklFNEE?oc=5",
+          "published": "2026-12-28T02:55:00.000Z"
+        },
         {
           "tag": "Product",
           "headline": "iShares Core MSCI Asia ex Japan ETF (9010.HK) stock price, news, quote and history - Yahoo Finance Singapore",
           "source": "Yahoo Finance Singapore",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MRU54VG01TDlkQkRhbG1rMnJ2cHlFWk9RbFA4ZDQ2Z0VjQThzOWxnbjAwNzFLUlZvZkVuRlZzbWMxWXVHeS02TGVKaC1qV016Ynl1eFJ3?oc=5",
           "published": "2026-12-27T13:19:48.000Z"
-        },
-        {
-          "tag": "Press",
-          "headline": "Shanghai Stock Exchange Issues New REIT Rules: Tightening Valuation Discipline, Encouraging Sponsor Stake Purchases, Studying REIT ETFs -…",
-          "source": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RLWowX3JuaGJ0a3VGTmU3aW1uRWhQZkpXdnhXT1dyWUhZSmVQaGNieWI2dGNRYVd5QjA3S0w2TlZ0ZGEtV0l6dkhaQk9kbHQ4Um5SeGw3LU9DMmVuUGVtTnRWaUs4MGRFenAzT0pmdDluQVVGT1E?oc=5",
-          "published": "2026-12-25T11:55:00.000Z"
         }
       ],
-      "insight": null,
+      "candidates": [
+        {
+          "tag": "Product",
+          "headline": "Janus Henderson Japan High Conviction Equity UCITS ETF - Net Asset Value(s) – Company Announcement - Financial Times",
+          "source": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcXAtYkE4V2lYenNSWXd1NmlIeDBYOElQTmxEN2c0MERxLVJmMDVxSXpsUkg0S0MzWEx6Ul9nSmFQSTlBNnZ4QV9fLTdDZUEzTE9ZTmEtWGZHUXQxN05KQWc5Q09UclN2eDlWQ3k0dnhQSy1BU1JvdTJEOGVKMlVEMnlXRU80TXQxWmluaVV4UW15SGFT?oc=5",
+          "published": "2026-12-29T08:39:00.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "Hong Kong AI Startup Founder Dies in Fall; Company's HK$400 Million ETF Bet Reportedly Lost HK$100 Million - BigGo Finance",
+          "source": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoTUNCeHF3RzdIN3BuSU01NEhPazN6NVc5MnlmOENRNDVDdk53UUJkdXBWcUd4SlRRYldmeHV4dkxrMHBSZGpBRGFKU0tnTDJ6OGdZQXVIT3dLMUpwZUNad2VvOGlWUU51SlE5blhzcU1TbklFNEE?oc=5",
+          "published": "2026-12-28T02:55:00.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "iShares Core MSCI Asia ex Japan ETF (9010.HK) stock price, news, quote and history - Yahoo Finance Singapore",
+          "source": "Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MRU54VG01TDlkQkRhbG1rMnJ2cHlFWk9RbFA4ZDQ2Z0VjQThzOWxnbjAwNzFLUlZvZkVuRlZzbWMxWXVHeS02TGVKaC1qV016Ynl1eFJ3?oc=5",
+          "published": "2026-12-27T13:19:48.000Z"
+        }
+      ],
+      "insight": {
+        "tag": "Research",
+        "headline": "Fidelity Pacific ex Japan Equity Research Enhanced UCITS ETF - Net Asset Value(s) – Company Announcement - Financial Times",
+        "teaser": null,
+        "source": "Financial Times",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObi1XRUozd3JtMG9HOXVnZ2RENGFIUmljYW1BLVZUSWdqWjd2RWNiS19WVFNOYmwtdUwyQXN6NlBIMmZReFdwZHZ6VHBEb214S1RlNEVXNTB6aUxiNjI1MktkYmpsbF8tZThHVEV1NENSbFU1QmdEVG9HUWVNQTFwQVpLWGYzTEJGWW43ckRhOWJndzVZ?oc=5",
+        "published": "2026-12-29T07:28:00.000Z",
+        "paywalled": false
+      },
       "companyUpdates": []
     },
     {
@@ -76,9 +98,9 @@
           "company": "UBS Group",
           "ticker": "UBS",
           "tag": "Transcript",
-          "headline": "Ibotta Inc UBS Global Technology and AI Conference Transcript - GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sd0xld2l6Rmx3UFpDTVdVMVdKNnlTLU1yQm05a0lDdDNsX2xoRDZYNHhLVGlJSmpMdko2WWNBSXdHc09jQlNIWGpPSWQtN2RaYmpNX0s4OFhmM3RJaEVCY2toUVhOUnpIck5n?oc=5",
-          "published": "2026-12-02T08:00:00.000Z"
+          "headline": "GitLab Inc. at UBS Global Technology and AI Conference Transcript - GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JSndEdVp2R3d6WHUwS0d0Q0lpZWdoWGtwb2JXWEgtWXgya2U5eVM5TUNlN05JTUU3dnlsU3ZzajR0RXpHcTEzREtITi11N250NGdlOGVxbmZtNVMyVklSeGk0TW9tNEk?oc=5",
+          "published": "2026-12-27T23:05:37.000Z"
         }
       ]
     },
@@ -112,34 +134,48 @@
       "name": "Retail Banking",
       "bullets": [
         {
-          "tag": "Press",
-          "headline": "What the Maybank Singapore Incident Means if You Are Paying a House Deposit in Malaysia - Vocal",
-          "source": "Vocal",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVHd2T1J4Sm90Qk9Qb0xnQnBXWnJsMFRBME9oSDNpSEpQUnVxUzJLMjIyalV6dUFhb2d5S2NEZUZXMExXTVZjQzYwSktCMDFtQUFfYWgtaVM0cGZIUzc5NnhOYS1RUjVBZ2x2ZTFkVHdnLTdOODFQU3RiTl9jMTBOaGt4S0Q4Zm1nRzdDMy1YcmVrcG55TWZGaEFza0pwbk56cU90UDE1RUdYS0FWUjFvSEpBWkI?oc=5",
-          "published": "2026-12-28T05:35:30.000Z"
+          "tag": "Strategy",
+          "headline": "Xinjiang gold deposit upgraded to ‘large scale’ after 7-fold resource expansion - South China Morning Post",
+          "source": "SCMP",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQ1lBQ2RVV3VfUE1tQ2FFaGVTeDR2dk9yRTUySDlJSFhFMlZXUVVIRzRYV2ZVWEdtc1JhdHotOXZXRFRQZlVsOFZ0ZGhqNktGcllacUhfR0M1UURsTlVQS0ZyNk8tcTJmU1A5UzN1V3BvNzJqby1NOTgtaS05T0lmbGVZb09xd2Y4VjJLV05JbzlXYzZhaFYxYlpnSlJQZDJvMnhWcDhLOEJvUTVoVDI0RV9nRlp3clJuQTdJc215bnFmazloUWNEbHoxS2VjNlUxSS03YVlJZjbSAdgBQVVfeXFMUG9CQXVCQjlrYVVUeWR2UDdKYzh0VGdaLWtPNkdaekpDcURLdkM2UlItYjdmVUdQQVdxcGtZb0lLaTFBUGlkcG91QmdDdXJOeHdQRVVoMHpycHNIZWVHOUhQNHdkZ2R4VFZtS0NMY0RIa09ZR1UxQTA2bFJIRXptN1VoYUdLSVdTV25fWks5WGtReVB6bVV4b2pMNE1ubDVFV3dLSzNrYkFMT0xnSVE5Snp5NDJZeEVTczNCazdKQmNCem9oTEowdUk1SWlLcGxhbnROUnZuUnlu?oc=5",
+          "published": "2026-12-28T07:00:13.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "Standard Chartered Restores Digital Banking Services After Multi-Country Disruption - BusinessToday Malaysia",
+          "source": "BusinessToday Malaysia",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNVRCNEExMFcwcGF4V1hORnMtS0hLa3JCdVFZTzVLM2JYRGwzQ3dmaWpFamlPWkpINWNocHZMQmJkZXFQV3Bfb3ZiT0lXS2MtQmUwU3I5YThvR2xPTTFJRV9TbWU1M3ZFZnhTdjFLOTlza1FlbGRCTGlsSERhR0xscTRQRG9oNXR5dVV3VElySkZjYXREc0RyT3lUQzVGbDJSWXJkNkdrZGVaNjF6bUpDR19MOElyc1FFVGNNd1VmMDNuazh5WlhB?oc=5",
+          "published": "2026-12-29T06:27:49.000Z"
         },
         {
           "tag": "Press",
-          "headline": "Singapore, Crypto, and the Limits of Deposit Insurance - orfonline.org",
-          "source": "orfonline.org",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbXMwTFFxZFVpNWNnTXZZblUwYkdKcVhBWDUtTjFzQk5tMVR3anc2SWlwMzFLdGMyWVphM1NHLS0yeW9YaGFsbFJHbzh0NEdmSkxsUFR1dXRiVEl3c1pOZk5IYnZVaFBaNEpaNmpvZmN5U1FLbFpWVi03SVNyS0NsLVV1enJyTENzdUhtQzcxMURRUWlUTGc?oc=5",
-          "published": "2026-12-25T10:33:10.000Z"
+          "headline": "Best Fixed Deposit Rates in Singapore [December 2026]: Up to 2.38% p.a. - Beansprout",
+          "source": "Beansprout",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVTdfNERZOGtMeTdTTE5ta2F6TlN2cURNN0c3QnBXQk16LTNDZm1Yclh3WEdYdkVHc1ZYRld5Qm9wVWJydlVzdDVVWEl3MXRNS2JFbElVM0pMS0VKZWJiU0szc05RRFBDSm5GWFZGWWdydUVHNDlCd3VWLXpMdXpuaU1YOA?oc=5",
+          "published": "2026-12-29T07:35:00.000Z"
         }
       ],
       "candidates": [
         {
-          "tag": "Press",
-          "headline": "What the Maybank Singapore Incident Means if You Are Paying a House Deposit in Malaysia - Vocal",
-          "source": "Vocal",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVHd2T1J4Sm90Qk9Qb0xnQnBXWnJsMFRBME9oSDNpSEpQUnVxUzJLMjIyalV6dUFhb2d5S2NEZUZXMExXTVZjQzYwSktCMDFtQUFfYWgtaVM0cGZIUzc5NnhOYS1RUjVBZ2x2ZTFkVHdnLTdOODFQU3RiTl9jMTBOaGt4S0Q4Zm1nRzdDMy1YcmVrcG55TWZGaEFza0pwbk56cU90UDE1RUdYS0FWUjFvSEpBWkI?oc=5",
-          "published": "2026-12-28T05:35:30.000Z"
+          "tag": "Strategy",
+          "headline": "Xinjiang gold deposit upgraded to ‘large scale’ after 7-fold resource expansion - South China Morning Post",
+          "source": "SCMP",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQ1lBQ2RVV3VfUE1tQ2FFaGVTeDR2dk9yRTUySDlJSFhFMlZXUVVIRzRYV2ZVWEdtc1JhdHotOXZXRFRQZlVsOFZ0ZGhqNktGcllacUhfR0M1UURsTlVQS0ZyNk8tcTJmU1A5UzN1V3BvNzJqby1NOTgtaS05T0lmbGVZb09xd2Y4VjJLV05JbzlXYzZhaFYxYlpnSlJQZDJvMnhWcDhLOEJvUTVoVDI0RV9nRlp3clJuQTdJc215bnFmazloUWNEbHoxS2VjNlUxSS03YVlJZjbSAdgBQVVfeXFMUG9CQXVCQjlrYVVUeWR2UDdKYzh0VGdaLWtPNkdaekpDcURLdkM2UlItYjdmVUdQQVdxcGtZb0lLaTFBUGlkcG91QmdDdXJOeHdQRVVoMHpycHNIZWVHOUhQNHdkZ2R4VFZtS0NMY0RIa09ZR1UxQTA2bFJIRXptN1VoYUdLSVdTV25fWks5WGtReVB6bVV4b2pMNE1ubDVFV3dLSzNrYkFMT0xnSVE5Snp5NDJZeEVTczNCazdKQmNCem9oTEowdUk1SWlLcGxhbnROUnZuUnlu?oc=5",
+          "published": "2026-12-28T07:00:13.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "Standard Chartered Restores Digital Banking Services After Multi-Country Disruption - BusinessToday Malaysia",
+          "source": "BusinessToday Malaysia",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNVRCNEExMFcwcGF4V1hORnMtS0hLa3JCdVFZTzVLM2JYRGwzQ3dmaWpFamlPWkpINWNocHZMQmJkZXFQV3Bfb3ZiT0lXS2MtQmUwU3I5YThvR2xPTTFJRV9TbWU1M3ZFZnhTdjFLOTlza1FlbGRCTGlsSERhR0xscTRQRG9oNXR5dVV3VElySkZjYXREc0RyT3lUQzVGbDJSWXJkNkdrZGVaNjF6bUpDR19MOElyc1FFVGNNd1VmMDNuazh5WlhB?oc=5",
+          "published": "2026-12-29T06:27:49.000Z"
         },
         {
           "tag": "Press",
-          "headline": "Singapore, Crypto, and the Limits of Deposit Insurance - orfonline.org",
-          "source": "orfonline.org",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbXMwTFFxZFVpNWNnTXZZblUwYkdKcVhBWDUtTjFzQk5tMVR3anc2SWlwMzFLdGMyWVphM1NHLS0yeW9YaGFsbFJHbzh0NEdmSkxsUFR1dXRiVEl3c1pOZk5IYnZVaFBaNEpaNmpvZmN5U1FLbFpWVi03SVNyS0NsLVV1enJyTENzdUhtQzcxMURRUWlUTGc?oc=5",
-          "published": "2026-12-25T10:33:10.000Z"
+          "headline": "Best Fixed Deposit Rates in Singapore [December 2026]: Up to 2.38% p.a. - Beansprout",
+          "source": "Beansprout",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVTdfNERZOGtMeTdTTE5ta2F6TlN2cURNN0c3QnBXQk16LTNDZm1Yclh3WEdYdkVHc1ZYRld5Qm9wVWJydlVzdDVVWEl3MXRNS2JFbElVM0pMS0VKZWJiU0szc05RRFBDSm5GWFZGWWdydUVHNDlCd3VWLXpMdXpuaU1YOA?oc=5",
+          "published": "2026-12-29T07:35:00.000Z"
         }
       ],
       "insight": null,
@@ -148,7 +184,7 @@
           "company": "Standard Chartered",
           "ticker": "STAN",
           "tag": "Transcript",
-          "headline": "Transcript : Standard Chartered PLC - Special Call - www.marketscreener.com",
+          "headline": "Transcript : Standard Chartered PLC - Special Call - marketscreener.com",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbFdIYk9RMDF0R2JYVGFwdTlIUG9DY0xYcGVjczl1OG5TZy1vNXFkbWM1a1VzaUdLVWZrOE1xNFI5X2ZRR2tJRlJZZ01JalRaVmdwczNqTDRjUDBwNDRsaWZyS2ZJTktYVm0xTjljY053bFdGaEg3YTY5bHc5SS1mYTE0WExOalN3N0dib2ZicUJSTGNVZ2V6X01rNDJ6eWdo?oc=5",
           "published": "2026-12-04T08:00:00.000Z"
         }
