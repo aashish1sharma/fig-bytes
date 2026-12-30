@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:44:23.687Z",
+  "generatedAt": "2026-12-30T08:24:10.003Z",
   "region": "Asia",
   "title": "Asia FIG Bytes",
   "regionId": "asia",
@@ -33,10 +33,17 @@
       "bullets": [
         {
           "tag": "Product",
-          "headline": "Janus Henderson Japan High Conviction Equity UCITS ETF - Net Asset Value(s) – Company Announcement - Financial Times",
+          "headline": "iShares MSCI Japan ETF, EWJ:PCQ:USD historical prices - Financial Times",
           "source": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcXAtYkE4V2lYenNSWXd1NmlIeDBYOElQTmxEN2c0MERxLVJmMDVxSXpsUkg0S0MzWEx6Ul9nSmFQSTlBNnZ4QV9fLTdDZUEzTE9ZTmEtWGZHUXQxN05KQWc5Q09UclN2eDlWQ3k0dnhQSy1BU1JvdTJEOGVKMlVEMnlXRU80TXQxWmluaVV4UW15SGFT?oc=5",
-          "published": "2026-12-29T08:39:00.000Z"
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CMFhQQjd1VG1yTXdxRzZQNHQwLTlveHBXNUtoZ3YtZ01UUWdwdzRhZFhZZGd2ZWRkMXRuVWFGamVmWWlYSy1xQVJ4bHNCajFlTHVpLTRfNXlpZWU1OHlBZ2dKY0g1SHBoMGtJSGxXczdFaTlUMER5X2U5QQ?oc=5",
+          "published": "2026-12-29T14:01:26.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "Should You Invest in the Invesco KBW High Dividend Yield Financial ETF (KBWD)? - Yahoo Finance Singapore",
+          "source": "Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNG1Pbkk4VHpsM1dDNWZPVWVzVkhsdTFwWklWY1RpZHpBNUhtTkdUSDdOaHRDQnptd0dBdHptREpBU2V0TW90VlF4Wk1xQ1dQVHNFdjBjTFZLVWdQeUEzOEpYT2xhQ3hyb2J1NDVJd0V5T1hhaHBLSmNCOGF0NC00eWJReTh6cDN4?oc=5",
+          "published": "2026-12-29T10:20:02.000Z"
         },
         {
           "tag": "Product",
@@ -44,22 +51,22 @@
           "source": "BigGo Finance",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoTUNCeHF3RzdIN3BuSU01NEhPazN6NVc5MnlmOENRNDVDdk53UUJkdXBWcUd4SlRRYldmeHV4dkxrMHBSZGpBRGFKU0tnTDJ6OGdZQXVIT3dLMUpwZUNad2VvOGlWUU51SlE5blhzcU1TbklFNEE?oc=5",
           "published": "2026-12-28T02:55:00.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "iShares Core MSCI Asia ex Japan ETF (9010.HK) stock price, news, quote and history - Yahoo Finance Singapore",
-          "source": "Yahoo Finance Singapore",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MRU54VG01TDlkQkRhbG1rMnJ2cHlFWk9RbFA4ZDQ2Z0VjQThzOWxnbjAwNzFLUlZvZkVuRlZzbWMxWXVHeS02TGVKaC1qV016Ynl1eFJ3?oc=5",
-          "published": "2026-12-27T13:19:48.000Z"
         }
       ],
       "candidates": [
         {
           "tag": "Product",
-          "headline": "Janus Henderson Japan High Conviction Equity UCITS ETF - Net Asset Value(s) – Company Announcement - Financial Times",
+          "headline": "iShares MSCI Japan ETF, EWJ:PCQ:USD historical prices - Financial Times",
           "source": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcXAtYkE4V2lYenNSWXd1NmlIeDBYOElQTmxEN2c0MERxLVJmMDVxSXpsUkg0S0MzWEx6Ul9nSmFQSTlBNnZ4QV9fLTdDZUEzTE9ZTmEtWGZHUXQxN05KQWc5Q09UclN2eDlWQ3k0dnhQSy1BU1JvdTJEOGVKMlVEMnlXRU80TXQxWmluaVV4UW15SGFT?oc=5",
-          "published": "2026-12-29T08:39:00.000Z"
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CMFhQQjd1VG1yTXdxRzZQNHQwLTlveHBXNUtoZ3YtZ01UUWdwdzRhZFhZZGd2ZWRkMXRuVWFGamVmWWlYSy1xQVJ4bHNCajFlTHVpLTRfNXlpZWU1OHlBZ2dKY0g1SHBoMGtJSGxXczdFaTlUMER5X2U5QQ?oc=5",
+          "published": "2026-12-29T14:01:26.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "Should You Invest in the Invesco KBW High Dividend Yield Financial ETF (KBWD)? - Yahoo Finance Singapore",
+          "source": "Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNG1Pbkk4VHpsM1dDNWZPVWVzVkhsdTFwWklWY1RpZHpBNUhtTkdUSDdOaHRDQnptd0dBdHptREpBU2V0TW90VlF4Wk1xQ1dQVHNFdjBjTFZLVWdQeUEzOEpYT2xhQ3hyb2J1NDVJd0V5T1hhaHBLSmNCOGF0NC00eWJReTh6cDN4?oc=5",
+          "published": "2026-12-29T10:20:02.000Z"
         },
         {
           "tag": "Product",
@@ -67,24 +74,9 @@
           "source": "BigGo Finance",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoTUNCeHF3RzdIN3BuSU01NEhPazN6NVc5MnlmOENRNDVDdk53UUJkdXBWcUd4SlRRYldmeHV4dkxrMHBSZGpBRGFKU0tnTDJ6OGdZQXVIT3dLMUpwZUNad2VvOGlWUU51SlE5blhzcU1TbklFNEE?oc=5",
           "published": "2026-12-28T02:55:00.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "iShares Core MSCI Asia ex Japan ETF (9010.HK) stock price, news, quote and history - Yahoo Finance Singapore",
-          "source": "Yahoo Finance Singapore",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MRU54VG01TDlkQkRhbG1rMnJ2cHlFWk9RbFA4ZDQ2Z0VjQThzOWxnbjAwNzFLUlZvZkVuRlZzbWMxWXVHeS02TGVKaC1qV016Ynl1eFJ3?oc=5",
-          "published": "2026-12-27T13:19:48.000Z"
         }
       ],
-      "insight": {
-        "tag": "Research",
-        "headline": "Fidelity Pacific ex Japan Equity Research Enhanced UCITS ETF - Net Asset Value(s) – Company Announcement - Financial Times",
-        "teaser": null,
-        "source": "Financial Times",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObi1XRUozd3JtMG9HOXVnZ2RENGFIUmljYW1BLVZUSWdqWjd2RWNiS19WVFNOYmwtdUwyQXN6NlBIMmZReFdwZHZ6VHBEb214S1RlNEVXNTB6aUxiNjI1MktkYmpsbF8tZThHVEV1NENSbFU1QmdEVG9HUWVNQTFwQVpLWGYzTEJGWW43ckRhOWJndzVZ?oc=5",
-        "published": "2026-12-29T07:28:00.000Z",
-        "paywalled": false
-      },
+      "insight": null,
       "companyUpdates": []
     },
     {
@@ -152,7 +144,7 @@
           "headline": "Best Fixed Deposit Rates in Singapore [December 2026]: Up to 2.38% p.a. - Beansprout",
           "source": "Beansprout",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVTdfNERZOGtMeTdTTE5ta2F6TlN2cURNN0c3QnBXQk16LTNDZm1Yclh3WEdYdkVHc1ZYRld5Qm9wVWJydlVzdDVVWEl3MXRNS2JFbElVM0pMS0VKZWJiU0szc05RRFBDSm5GWFZGWWdydUVHNDlCd3VWLXpMdXpuaU1YOA?oc=5",
-          "published": "2026-12-29T07:35:00.000Z"
+          "published": "2026-12-28T08:00:00.000Z"
         }
       ],
       "candidates": [
@@ -175,7 +167,7 @@
           "headline": "Best Fixed Deposit Rates in Singapore [December 2026]: Up to 2.38% p.a. - Beansprout",
           "source": "Beansprout",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVTdfNERZOGtMeTdTTE5ta2F6TlN2cURNN0c3QnBXQk16LTNDZm1Yclh3WEdYdkVHc1ZYRld5Qm9wVWJydlVzdDVVWEl3MXRNS2JFbElVM0pMS0VKZWJiU0szc05RRFBDSm5GWFZGWWdydUVHNDlCd3VWLXpMdXpuaU1YOA?oc=5",
-          "published": "2026-12-29T07:35:00.000Z"
+          "published": "2026-12-28T08:00:00.000Z"
         }
       ],
       "insight": null,
