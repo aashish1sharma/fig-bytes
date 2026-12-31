@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T08:24:10.003Z",
+  "generatedAt": "2026-12-31T08:27:04.458Z",
   "region": "Asia",
   "title": "Asia FIG Bytes",
   "regionId": "asia",
@@ -33,47 +33,19 @@
       "bullets": [
         {
           "tag": "Product",
-          "headline": "iShares MSCI Japan ETF, EWJ:PCQ:USD historical prices - Financial Times",
-          "source": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CMFhQQjd1VG1yTXdxRzZQNHQwLTlveHBXNUtoZ3YtZ01UUWdwdzRhZFhZZGd2ZWRkMXRuVWFGamVmWWlYSy1xQVJ4bHNCajFlTHVpLTRfNXlpZWU1OHlBZ2dKY0g1SHBoMGtJSGxXczdFaTlUMER5X2U5QQ?oc=5",
-          "published": "2026-12-29T14:01:26.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "Should You Invest in the Invesco KBW High Dividend Yield Financial ETF (KBWD)? - Yahoo Finance Singapore",
-          "source": "Yahoo Finance Singapore",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNG1Pbkk4VHpsM1dDNWZPVWVzVkhsdTFwWklWY1RpZHpBNUhtTkdUSDdOaHRDQnptd0dBdHptREpBU2V0TW90VlF4Wk1xQ1dQVHNFdjBjTFZLVWdQeUEzOEpYT2xhQ3hyb2J1NDVJd0V5T1hhaHBLSmNCOGF0NC00eWJReTh6cDN4?oc=5",
-          "published": "2026-12-29T10:20:02.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "Hong Kong AI Startup Founder Dies in Fall; Company's HK$400 Million ETF Bet Reportedly Lost HK$100 Million - BigGo Finance",
-          "source": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoTUNCeHF3RzdIN3BuSU01NEhPazN6NVc5MnlmOENRNDVDdk53UUJkdXBWcUd4SlRRYldmeHV4dkxrMHBSZGpBRGFKU0tnTDJ6OGdZQXVIT3dLMUpwZUNad2VvOGlWUU51SlE5blhzcU1TbklFNEE?oc=5",
-          "published": "2026-12-28T02:55:00.000Z"
+          "headline": "JD.com Selling China Sheds to REIT to Help Fund $400M Data Centre Project - Mingtiandi",
+          "source": "Mingtiandi",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNkN5OEo5SDZvSzhVQU1xcXQzZ3VtYTRVWlBJZUh0VFNoQjBxR1lIMmRRVkRuRW5RS1FxUXJxTjN6OWNMeGtlcUxEYlBEWUlBSUY3QnZ3X1Z4WUFjTTV5dmNScERxWEwzend1cUFONWcwTzMyVDRiLXZiU0tyV2hOSnZ2T0FKTjQ4aktWZWdRTHcxSXBvc2V5c20zSEVONUM4VmlBMGY0V1BXSjBJM0VxdWF4XzFLNVFjS2JwemlMRQ?oc=5",
+          "published": "2026-12-30T10:10:27.000Z"
         }
       ],
       "candidates": [
         {
           "tag": "Product",
-          "headline": "iShares MSCI Japan ETF, EWJ:PCQ:USD historical prices - Financial Times",
-          "source": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CMFhQQjd1VG1yTXdxRzZQNHQwLTlveHBXNUtoZ3YtZ01UUWdwdzRhZFhZZGd2ZWRkMXRuVWFGamVmWWlYSy1xQVJ4bHNCajFlTHVpLTRfNXlpZWU1OHlBZ2dKY0g1SHBoMGtJSGxXczdFaTlUMER5X2U5QQ?oc=5",
-          "published": "2026-12-29T14:01:26.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "Should You Invest in the Invesco KBW High Dividend Yield Financial ETF (KBWD)? - Yahoo Finance Singapore",
-          "source": "Yahoo Finance Singapore",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNG1Pbkk4VHpsM1dDNWZPVWVzVkhsdTFwWklWY1RpZHpBNUhtTkdUSDdOaHRDQnptd0dBdHptREpBU2V0TW90VlF4Wk1xQ1dQVHNFdjBjTFZLVWdQeUEzOEpYT2xhQ3hyb2J1NDVJd0V5T1hhaHBLSmNCOGF0NC00eWJReTh6cDN4?oc=5",
-          "published": "2026-12-29T10:20:02.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "Hong Kong AI Startup Founder Dies in Fall; Company's HK$400 Million ETF Bet Reportedly Lost HK$100 Million - BigGo Finance",
-          "source": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoTUNCeHF3RzdIN3BuSU01NEhPazN6NVc5MnlmOENRNDVDdk53UUJkdXBWcUd4SlRRYldmeHV4dkxrMHBSZGpBRGFKU0tnTDJ6OGdZQXVIT3dLMUpwZUNad2VvOGlWUU51SlE5blhzcU1TbklFNEE?oc=5",
-          "published": "2026-12-28T02:55:00.000Z"
+          "headline": "JD.com Selling China Sheds to REIT to Help Fund $400M Data Centre Project - Mingtiandi",
+          "source": "Mingtiandi",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNkN5OEo5SDZvSzhVQU1xcXQzZ3VtYTRVWlBJZUh0VFNoQjBxR1lIMmRRVkRuRW5RS1FxUXJxTjN6OWNMeGtlcUxEYlBEWUlBSUY3QnZ3X1Z4WUFjTTV5dmNScERxWEwzend1cUFONWcwTzMyVDRiLXZiU0tyV2hOSnZ2T0FKTjQ4aktWZWdRTHcxSXBvc2V5c20zSEVONUM4VmlBMGY0V1BXSjBJM0VxdWF4XzFLNVFjS2JwemlMRQ?oc=5",
+          "published": "2026-12-30T10:10:27.000Z"
         }
       ],
       "insight": null,
@@ -82,8 +54,24 @@
     {
       "id": "wealth-management",
       "name": "Wealth Management",
-      "bullets": [],
-      "candidates": [],
+      "bullets": [
+        {
+          "tag": "Press",
+          "headline": "MAS imposes S$5.5 million in penalties on CIMB, CGS International and Raffles Family Office over AML breaches - The Online Citizen",
+          "source": "The Online Citizen",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWVNmZFdsT2Z3aFNnS1FQejFqU2R3aGxQSWl6aWxTR1o2OFkxM0FTZVJSLWtkejV3ZXBDelJCdkpKYks1Z2kydFFsYmVyWC00ZlFWU0xPX3M3UnFWTHZuY0xjT0duOVN5OV8yRkxtUXVTYnpXX0FtLTZkNlV2TDNXM0xxc1dCVUNFZVF4TmNxT2p4eUNaNnJraEI1a3FITmtQODFQUHVWdHM4NzRES1lBX3RHQmtpMnZjV0lkVFNHYUYwR01PTzh6OE9XcDdNSWh2LVlIRWl1N09yajdDOEJycXVKaVlKQmtL?oc=5",
+          "published": "2026-12-31T03:42:58.000Z"
+        }
+      ],
+      "candidates": [
+        {
+          "tag": "Press",
+          "headline": "MAS imposes S$5.5 million in penalties on CIMB, CGS International and Raffles Family Office over AML breaches - The Online Citizen",
+          "source": "The Online Citizen",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWVNmZFdsT2Z3aFNnS1FQejFqU2R3aGxQSWl6aWxTR1o2OFkxM0FTZVJSLWtkejV3ZXBDelJCdkpKYks1Z2kydFFsYmVyWC00ZlFWU0xPX3M3UnFWTHZuY0xjT0duOVN5OV8yRkxtUXVTYnpXX0FtLTZkNlV2TDNXM0xxc1dCVUNFZVF4TmNxT2p4eUNaNnJraEI1a3FITmtQODFQUHVWdHM4NzRES1lBX3RHQmtpMnZjV0lkVFNHYUYwR01PTzh6OE9XcDdNSWh2LVlIRWl1N09yajdDOEJycXVKaVlKQmtL?oc=5",
+          "published": "2026-12-31T03:42:58.000Z"
+        }
+      ],
       "insight": null,
       "companyUpdates": [
         {
@@ -101,15 +89,7 @@
       "name": "Insurance",
       "bullets": [],
       "candidates": [],
-      "insight": {
-        "tag": "Research",
-        "headline": "Mental health insurance must enable Hongkongers to seek timely care - South China Morning Post",
-        "teaser": null,
-        "source": "South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVktsM3Z6T1dKQl92REpCejNMWW52bkVUVDhJa0NPdGNfak9BS1ZZQkd6aTBWUTVWY0UzQVYtcGl0ZE9SOWVmXzJuc1pLeWFwZHB5ZlBSWWtVZkFveWV6a2Y5eFJEQlFMWUJqMUtsRi1HTXJ1ckY4TGxaRXhIX1lucUpYNXhkNDd1M0U3cTNlNmxza29CanFYN3lJcnpka2poRndCOWF6cEtBVkR0dTN5NGYzdzBtMWo40gG4AUFVX3lxTFA2SjRXZllYd3dKWmtLQ0h1SlE1amsyZWlCV0RtOTd0MXB1UDlPbWJHak9GakdocFItXzdmOXNoT0ZGZG9zalE5UVBVZ01qMnNpanJIOTBTYXJMMHE4VXV1VmQtQU50dXh6T1lvcG5nc1NRMk9tbDE3Z1YwdnFQWmdKSVgzemhwa25PV0ZxTHNpWVM4aFhFSXVvUmdDQ1VRejItREQ0dmFScmE5RXY4X0RadE5kZksydGo?oc=5",
-        "published": "2026-12-24T03:30:04.000Z",
-        "paywalled": false
-      },
+      "insight": null,
       "companyUpdates": [
         {
           "company": "QBE Insurance",
@@ -126,52 +106,32 @@
       "name": "Retail Banking",
       "bullets": [
         {
-          "tag": "Strategy",
-          "headline": "Xinjiang gold deposit upgraded to ‘large scale’ after 7-fold resource expansion - South China Morning Post",
-          "source": "SCMP",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQ1lBQ2RVV3VfUE1tQ2FFaGVTeDR2dk9yRTUySDlJSFhFMlZXUVVIRzRYV2ZVWEdtc1JhdHotOXZXRFRQZlVsOFZ0ZGhqNktGcllacUhfR0M1UURsTlVQS0ZyNk8tcTJmU1A5UzN1V3BvNzJqby1NOTgtaS05T0lmbGVZb09xd2Y4VjJLV05JbzlXYzZhaFYxYlpnSlJQZDJvMnhWcDhLOEJvUTVoVDI0RV9nRlp3clJuQTdJc215bnFmazloUWNEbHoxS2VjNlUxSS03YVlJZjbSAdgBQVVfeXFMUG9CQXVCQjlrYVVUeWR2UDdKYzh0VGdaLWtPNkdaekpDcURLdkM2UlItYjdmVUdQQVdxcGtZb0lLaTFBUGlkcG91QmdDdXJOeHdQRVVoMHpycHNIZWVHOUhQNHdkZ2R4VFZtS0NMY0RIa09ZR1UxQTA2bFJIRXptN1VoYUdLSVdTV25fWks5WGtReVB6bVV4b2pMNE1ubDVFV3dLSzNrYkFMT0xnSVE5Snp5NDJZeEVTczNCazdKQmNCem9oTEowdUk1SWlLcGxhbnROUnZuUnlu?oc=5",
-          "published": "2026-12-28T07:00:13.000Z"
-        },
-        {
           "tag": "Product",
           "headline": "Standard Chartered Restores Digital Banking Services After Multi-Country Disruption - BusinessToday Malaysia",
           "source": "BusinessToday Malaysia",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNVRCNEExMFcwcGF4V1hORnMtS0hLa3JCdVFZTzVLM2JYRGwzQ3dmaWpFamlPWkpINWNocHZMQmJkZXFQV3Bfb3ZiT0lXS2MtQmUwU3I5YThvR2xPTTFJRV9TbWU1M3ZFZnhTdjFLOTlza1FlbGRCTGlsSERhR0xscTRQRG9oNXR5dVV3VElySkZjYXREc0RyT3lUQzVGbDJSWXJkNkdrZGVaNjF6bUpDR19MOElyc1FFVGNNd1VmMDNuazh5WlhB?oc=5",
           "published": "2026-12-29T06:27:49.000Z"
-        },
-        {
-          "tag": "Press",
-          "headline": "Best Fixed Deposit Rates in Singapore [December 2026]: Up to 2.38% p.a. - Beansprout",
-          "source": "Beansprout",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVTdfNERZOGtMeTdTTE5ta2F6TlN2cURNN0c3QnBXQk16LTNDZm1Yclh3WEdYdkVHc1ZYRld5Qm9wVWJydlVzdDVVWEl3MXRNS2JFbElVM0pMS0VKZWJiU0szc05RRFBDSm5GWFZGWWdydUVHNDlCd3VWLXpMdXpuaU1YOA?oc=5",
-          "published": "2026-12-28T08:00:00.000Z"
         }
       ],
       "candidates": [
         {
-          "tag": "Strategy",
-          "headline": "Xinjiang gold deposit upgraded to ‘large scale’ after 7-fold resource expansion - South China Morning Post",
-          "source": "SCMP",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQ1lBQ2RVV3VfUE1tQ2FFaGVTeDR2dk9yRTUySDlJSFhFMlZXUVVIRzRYV2ZVWEdtc1JhdHotOXZXRFRQZlVsOFZ0ZGhqNktGcllacUhfR0M1UURsTlVQS0ZyNk8tcTJmU1A5UzN1V3BvNzJqby1NOTgtaS05T0lmbGVZb09xd2Y4VjJLV05JbzlXYzZhaFYxYlpnSlJQZDJvMnhWcDhLOEJvUTVoVDI0RV9nRlp3clJuQTdJc215bnFmazloUWNEbHoxS2VjNlUxSS03YVlJZjbSAdgBQVVfeXFMUG9CQXVCQjlrYVVUeWR2UDdKYzh0VGdaLWtPNkdaekpDcURLdkM2UlItYjdmVUdQQVdxcGtZb0lLaTFBUGlkcG91QmdDdXJOeHdQRVVoMHpycHNIZWVHOUhQNHdkZ2R4VFZtS0NMY0RIa09ZR1UxQTA2bFJIRXptN1VoYUdLSVdTV25fWks5WGtReVB6bVV4b2pMNE1ubDVFV3dLSzNrYkFMT0xnSVE5Snp5NDJZeEVTczNCazdKQmNCem9oTEowdUk1SWlLcGxhbnROUnZuUnlu?oc=5",
-          "published": "2026-12-28T07:00:13.000Z"
-        },
-        {
           "tag": "Product",
           "headline": "Standard Chartered Restores Digital Banking Services After Multi-Country Disruption - BusinessToday Malaysia",
           "source": "BusinessToday Malaysia",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNVRCNEExMFcwcGF4V1hORnMtS0hLa3JCdVFZTzVLM2JYRGwzQ3dmaWpFamlPWkpINWNocHZMQmJkZXFQV3Bfb3ZiT0lXS2MtQmUwU3I5YThvR2xPTTFJRV9TbWU1M3ZFZnhTdjFLOTlza1FlbGRCTGlsSERhR0xscTRQRG9oNXR5dVV3VElySkZjYXREc0RyT3lUQzVGbDJSWXJkNkdrZGVaNjF6bUpDR19MOElyc1FFVGNNd1VmMDNuazh5WlhB?oc=5",
           "published": "2026-12-29T06:27:49.000Z"
-        },
-        {
-          "tag": "Press",
-          "headline": "Best Fixed Deposit Rates in Singapore [December 2026]: Up to 2.38% p.a. - Beansprout",
-          "source": "Beansprout",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVTdfNERZOGtMeTdTTE5ta2F6TlN2cURNN0c3QnBXQk16LTNDZm1Yclh3WEdYdkVHc1ZYRld5Qm9wVWJydlVzdDVVWEl3MXRNS2JFbElVM0pMS0VKZWJiU0szc05RRFBDSm5GWFZGWWdydUVHNDlCd3VWLXpMdXpuaU1YOA?oc=5",
-          "published": "2026-12-28T08:00:00.000Z"
         }
       ],
       "insight": null,
       "companyUpdates": [
+        {
+          "company": "ANZ Bank",
+          "ticker": "ANZ.AX",
+          "tag": "Transcript",
+          "headline": "Transcript - ANZ",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUWZOalg2bWsteDRmd2xtNEl6TjMzejhIejJKZnJoUkc2WkZrS3ItTUpMbFRzLVE0VTZ5WFlGWUxlSjV3NGVyLWJsbGRKdEVkQkhfelNaMnNpMXVtanhGYnFZcGVJT3o4czVGa0FPWUNRVnlTeHAzS2N4RGRpdTVJMDRNWQ?oc=5",
+          "published": "2026-12-17T05:47:01.000Z"
+        },
         {
           "company": "Standard Chartered",
           "ticker": "STAN",
