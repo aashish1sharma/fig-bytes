@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T08:27:04.458Z",
+  "generatedAt": "2027-01-01T08:49:22.127Z",
   "region": "Asia",
   "title": "Asia FIG Bytes",
   "regionId": "asia",
@@ -32,6 +32,13 @@
       "name": "Asset Management",
       "bullets": [
         {
+          "tag": "Press",
+          "headline": "HSBC Holdings (LSE:HSBA) Combines Its Hong Kong Asset Management Arms As A FTSE 100 Bank - Kalkine Media",
+          "source": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU0tlVnZja1J1V1FFRVBoekJBZmNRRDdRZWVDdFBBeHJzcWlHSHFGM1VmVGVxOG42ZnREcFRoeUk2cS1HTDZLMFhKMmdHRjE1djJyTENlNEYzbzNPT0dfYlozSTg5RVUtUDZfbk4wUWowYnU3b3VCTC1lYXpkc0FCaGpLeWRpLWdWUzhJSDk0Q3BCbjhzbHJFYUhqNXItWXEwRG40VUozX1M4eDNCdHJhYTdra1NPN3VzZ1paWG1YVGZjczVoNVNKX29R?oc=5",
+          "published": "2026-12-30T13:35:00.000Z"
+        },
+        {
           "tag": "Product",
           "headline": "JD.com Selling China Sheds to REIT to Help Fund $400M Data Centre Project - Mingtiandi",
           "source": "Mingtiandi",
@@ -40,6 +47,13 @@
         }
       ],
       "candidates": [
+        {
+          "tag": "Press",
+          "headline": "HSBC Holdings (LSE:HSBA) Combines Its Hong Kong Asset Management Arms As A FTSE 100 Bank - Kalkine Media",
+          "source": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU0tlVnZja1J1V1FFRVBoekJBZmNRRDdRZWVDdFBBeHJzcWlHSHFGM1VmVGVxOG42ZnREcFRoeUk2cS1HTDZLMFhKMmdHRjE1djJyTENlNEYzbzNPT0dfYlozSTg5RVUtUDZfbk4wUWowYnU3b3VCTC1lYXpkc0FCaGpLeWRpLWdWUzhJSDk0Q3BCbjhzbHJFYUhqNXItWXEwRG40VUozX1M4eDNCdHJhYTdra1NPN3VzZ1paWG1YVGZjczVoNVNKX29R?oc=5",
+          "published": "2026-12-30T13:35:00.000Z"
+        },
         {
           "tag": "Product",
           "headline": "JD.com Selling China Sheds to REIT to Help Fund $400M Data Centre Project - Mingtiandi",
@@ -92,6 +106,14 @@
       "insight": null,
       "companyUpdates": [
         {
+          "company": "Prudential plc",
+          "ticker": "PRU",
+          "tag": "Transcript",
+          "headline": "Half Year 2026 Prudential PLC Earnings Call Transcript - GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwb2UtT3dtbTA3em5BUDNUQkZpNXdCbmlVNHFmWjliQ2o5dVpVbzJMVXZXOXpHbXY1U1A5NkNFRjd0ZVE2SEVLeVUzeG0xZGdISHQ2R1V5RGFpajN6RXhjbUlIMHdjUlRLSndocA?oc=5",
+          "published": "2026-12-31T08:40:38.000Z"
+        },
+        {
           "company": "QBE Insurance",
           "ticker": "QBE.AX",
           "tag": "Transcript",
@@ -107,19 +129,19 @@
       "bullets": [
         {
           "tag": "Product",
-          "headline": "Standard Chartered Restores Digital Banking Services After Multi-Country Disruption - BusinessToday Malaysia",
-          "source": "BusinessToday Malaysia",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNVRCNEExMFcwcGF4V1hORnMtS0hLa3JCdVFZTzVLM2JYRGwzQ3dmaWpFamlPWkpINWNocHZMQmJkZXFQV3Bfb3ZiT0lXS2MtQmUwU3I5YThvR2xPTTFJRV9TbWU1M3ZFZnhTdjFLOTlza1FlbGRCTGlsSERhR0xscTRQRG9oNXR5dVV3VElySkZjYXREc0RyT3lUQzVGbDJSWXJkNkdrZGVaNjF6bUpDR19MOElyc1FFVGNNd1VmMDNuazh5WlhB?oc=5",
-          "published": "2026-12-29T06:27:49.000Z"
+          "headline": "Singapore: Strengthening Authentication Safeguards to Protect Digital Banking - OpenGov Asia",
+          "source": "OpenGov Asia",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPREVDRFg3dDRZVG5uOGlIekRrLXZaYmQtUXhGRUJMTWZBLTdaUm15ZG8yLUtJZ2Z4VS1ZY2RYQnNOcDZQRzA1V3VfaWozdkl4TDRNYXh5YnRaWlNYY2JYd3NDSHBrS2NoUHQ2c1FSdWo0a2V6ZDhMblV4WlBMczBlb2w3MjZxRVlfWGxkYTFsbmdNVDhnSkt3VHJYRHA?oc=5",
+          "published": "2026-12-30T14:52:04.000Z"
         }
       ],
       "candidates": [
         {
           "tag": "Product",
-          "headline": "Standard Chartered Restores Digital Banking Services After Multi-Country Disruption - BusinessToday Malaysia",
-          "source": "BusinessToday Malaysia",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNVRCNEExMFcwcGF4V1hORnMtS0hLa3JCdVFZTzVLM2JYRGwzQ3dmaWpFamlPWkpINWNocHZMQmJkZXFQV3Bfb3ZiT0lXS2MtQmUwU3I5YThvR2xPTTFJRV9TbWU1M3ZFZnhTdjFLOTlza1FlbGRCTGlsSERhR0xscTRQRG9oNXR5dVV3VElySkZjYXREc0RyT3lUQzVGbDJSWXJkNkdrZGVaNjF6bUpDR19MOElyc1FFVGNNd1VmMDNuazh5WlhB?oc=5",
-          "published": "2026-12-29T06:27:49.000Z"
+          "headline": "Singapore: Strengthening Authentication Safeguards to Protect Digital Banking - OpenGov Asia",
+          "source": "OpenGov Asia",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPREVDRFg3dDRZVG5uOGlIekRrLXZaYmQtUXhGRUJMTWZBLTdaUm15ZG8yLUtJZ2Z4VS1ZY2RYQnNOcDZQRzA1V3VfaWozdkl4TDRNYXh5YnRaWlNYY2JYd3NDSHBrS2NoUHQ2c1FSdWo0a2V6ZDhMblV4WlBMczBlb2w3MjZxRVlfWGxkYTFsbmdNVDhnSkt3VHJYRHA?oc=5",
+          "published": "2026-12-30T14:52:04.000Z"
         }
       ],
       "insight": null,
@@ -130,7 +152,7 @@
           "tag": "Transcript",
           "headline": "Transcript - ANZ",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUWZOalg2bWsteDRmd2xtNEl6TjMzejhIejJKZnJoUkc2WkZrS3ItTUpMbFRzLVE0VTZ5WFlGWUxlSjV3NGVyLWJsbGRKdEVkQkhfelNaMnNpMXVtanhGYnFZcGVJT3o4czVGa0FPWUNRVnlTeHAzS2N4RGRpdTVJMDRNWQ?oc=5",
-          "published": "2026-12-17T05:47:01.000Z"
+          "published": "2026-12-17T08:00:00.000Z"
         },
         {
           "company": "Standard Chartered",
