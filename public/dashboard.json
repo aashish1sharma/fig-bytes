@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:48:57.614Z",
+  "generatedAt": "2027-01-02T08:13:55.926Z",
   "region": "India",
   "title": "India FIG Bytes",
   "regionId": "india",
@@ -34,83 +34,69 @@
       "name": "Asset Management",
       "bullets": [
         {
-          "tag": "Leadership",
-          "headline": "India's mutual fund industry eyes Rs 100 lakh crore AUM milestone in 2027: Kotak AMC's Ovas Bakshi - cfo.economictimes.indiatimes.com",
-          "source": "Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNcmhDdzFRS21rcGhiamNlR3BPOTZ0NTdOVnVQdEFJUVlCSkFOYk52MTdrU29sdEtSWmN4bkJLSGpEMEZYSTlQMnRldVlkR04wSGFHZWtBLXFTY1g4VFZDdi1qc3ROb3plemRROUhBenVZc000SFBOejRZa3BFVGNYRnlPWVJvUlBoR2tMSmluNDMxX1JVNldsakRCV0syWnlQWHEzOFl6MHdsZlhoQllKRGljbFFROTExd1Z4WFVTMDczRkg4RDNQNHZYVGl1SXdxbEJ5alQ3QW9JMzZjVlRhRzFHUFJoQkozVFZRN0ZKWjFqYUI2TTJQYWtzWXRiLXc30gGGAkFVX3lxTE5rT0lxYjhYaGxtWS0wazBLTUVMdHZWc0liby0tODNkMm1UaVVyOVJicXpXSXV5VFBtM1E3b2MzOEhrT1RQSk1ZRFB6aFdFeDU1eVpwMG93Y0ZJazdUY1VHV05MUzlCN3Jjdlpic2dDWnNtZHoyYklWeDZtRXpobnBaeDVhTWZpaXFLQmNIYjdBZzBocEFaYVNhZkF1aU1FWUJsNy05enNHdmlnNDhVTkhOdmplaUdkZkVJQVJvYjFoeDgyT2lHNGgyMnp1Q3pmSEhsUmlmTV9PeGdqbXhCUHJGTEt2NTNCN1RHLUJHMFlPYklta1JMVjk3LThwOTZ1OE5EMC1DcUE?oc=5",
-          "published": "2026-12-31T14:56:18.000Z"
-        },
-        {
           "tag": "Product",
-          "headline": "Mutual fund portfolio overlap check: 5 things investors must review before starting new SIPs in 2027 new year - Livemint",
+          "headline": "New mutual fund rules from January 1, 2027: SIP, ETF and demat changes every investor must know - Livemint",
           "source": "Livemint",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOLWh5eTlFZnZJMC1fcDlrSmJmMkQyNFY2cE5kZFUxSTRBNGVjZ3VQUm00d25rNHpYQ3hlbWItak83TFozUEZjdU84ZWQ0ejVqV1NJTXdZTWlHZXZuVll4VnBzRFByWVB3VXp0TDkxaEUybXVqOERZaS15MVVLeDl6VjNKVjhBMW1ickRqVkl1cE5pUDB1UC16Q1hsWWp1Sl8wbTFJWlUyNnQyWXZGQTFoTE1NRnV1a1pUa0RXU2NzWWM5ak9jNUhWbEkyZUFBYU1ZM1FqTWtkYXlQanFJdXkwLUNQdnpmN1VTUFdvMDE0aVU1Q1dtMFFoYTBDemdNdEVkcUtXbHRR0gGLAkFVX3lxTE5fWVZWMzlmVHZJTDFaekN2VVBnbXdfZndWbnpDNnhsWHd2NEJ2UHVib0YwLVNPdEY3THFyWVVxaWlnN2ktZHpoWml2aTFDNlgtaUd6S0NuVXRucVQ1ZzR1ZUtudklSVDlLdFA4SDZURzJhMFdLQmhwamtOaGZGMkUwVWVibmVESlRwNlNxQkJBQjRmeUR2YnJFWGJUeVU4cjdEcmMxTlhTVTU2MzIyTTdSUnJndV8zZ0p2eHBURk5RR09feHlHRDZwQ3dLWnFBMHdNZjNDWkg2WkNRZkZaNmg1RUVIaTBubGd1d0c3Y3c1SmNMemliYTRjLVAyNksydzJyRDFxRXRwOFF4OA?oc=5",
-          "published": "2027-01-01T07:46:46.000Z"
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcjN0U3RvODdRUnA3RFM5ZGJTOVhxNkVNeFN4VWgtZDFlYlZSNmZ4bnNnMUN6dTVHSm5oaEg0dlJkcnZreUcyUjg4SnFsOEdieGhvWmNhSzdGendvRHR2RVRLcVBaRW1vbGttMEgwZDBOM29LOU13aW4weWwwclI0QlBZMnYxMkhaa2JfU2hUTWxxRVZ2Tk9jOGRtSmlZOTF0UWZONVRJV25GeVA4QWxvWjhtNGt1MDJ1S1BMQ0ZOSWFHSDIwN0lHOUpSeEZFMnJ6V0RiNDZqVmRzMjNYdnpVdjczZjBaZXBQZ3k4d1BR0gHzAUFVX3lxTFBsVmFncnRubTBPV1MyM21BLU00ZjJ6S1Y2Sk1kNjhOQ05uaFNfZGpub2VxSkI2TkxxQ2tYT2R6SW5rQlBKU2ZhQXVsa3pKMllkdkJlRWdlTF90YTMzR0JpYVNRRHlnSThRV1BFdkV1SlhRSHl1cGpDWjVac1BFeUdmNld2MkhNU0oxTndaQUNCSEhBcnpnb0hkbmN0OHJ1R3JlRURXbDlxUWtZSk9CdGtxdDN2MDlaR1lwVnZ1ZllwUVEtYWwxVkw0c1M1ZldKczk1M1RCeFJQU3QtWkFTR1JkbFdBcE1YT1QwUjktdFo1QzRlYw?oc=5",
+          "published": "2027-01-01T12:27:07.000Z"
         },
         {
           "tag": "Product",
-          "headline": "Bandhan Mutual Fund raises stake in LT Foods to 7.0558% after buying 70 lakh shares - scanx.trade",
-          "source": "scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORGNPXzhOMGliM2xKWUR1NjFXd1hpUGxJX3E4ZnpPWUM1bV85NkFILUk5ZzBJNnhDNm1oMURHZzVKYV91TUpUZFBoWGQ4TmZNdFBCWFZ0V3N0TUQ2TkVSSG1wU1duQ2R2MTFSWmNLTjVIWEFLeG1LSS1YZ2JjM05VbzRoYVljMjVYNUlpWjRVOXk2ZDg4RkVqaUdmajVxUDRZOHNXakZMb3N4MmpaaTB1QzVrSnJyMFNmV0RJYmpMY1JDMThRWW52QzJLS0c?oc=5",
-          "published": "2027-01-01T06:59:07.000Z"
+          "headline": "Indian Bond Yields Jump 71 Basis Points in 2026: What Does It Mean for Debt Mutual Fund Investors? - Dalal Street Investment Journal",
+          "source": "Dalal Street Investment Journal",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc1Y4aDJ1NHpwNjlMX0ZuSWVmNGZ2RTVzS0dCM1ZnWUxBRTZKOW1BNWI5SUlHVWtuSHJ6QWpOc3hJVUZyTWdyajJyUUFrNlVhVkhMZXF3ZE1FV09NYTdOQi1SNEwtQmJlbFUtTXdaekIyUVozRVh3czU4OGpSbnJzdXNTVUVmMURSM1QtZW5Kb2dyakE3dXFUMFZNZDNxSFVISWYtcmVSb1dDblVYOUY4Nlc3Z1Q5X1NNQkFYa1JvdTFHcEFsZW8yb2ZaSFVrVk9Gb2xyTF96ZzhTcjBhOXc?oc=5",
+          "published": "2027-01-02T07:34:29.000Z"
+        },
+        {
+          "tag": "Earnings",
+          "headline": "Tata Digital India, ICICI Pru Technology among 14 equity mutual funds to see AUM decline by over Rs 1,000 crore in 2026 - The Economic Times",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOaXk5R3Bsa0Q1SXZUYXFfUWVoZ2lEMHN5ZDYxVzZkOUE5Q2RKc05OWWR4SmNhSl9ZVElDeVJ2THZvRWpRdXVYN0UtM2VlMVNROGkzeGZ5Nm5PaXkwTllSSlBRVEtrdHdWaFFTM0hvdF9LTkV2bHpEZ3pzZjB6aWY4ZDB2NkZ3VjhDMEdRc25DSTdFQlhNU2Jmdi12Rl9TclJuOUpockNCdU53MDdZazcwT3RxTnQxX19YU1hxY0hIRUZQY1d5LWlUcUtra3BiRW9WT01keUtzaF8xMGZKWF9sVFlQbndHMy00WFcyb0p1WnlWMzVwVG1lLVAySDlRX093bElLZHJyTGZ5b1A0OHk5VlFkOV9oQklZWEdiSjNR?oc=5",
+          "published": "2027-01-01T11:42:07.000Z"
         }
       ],
       "candidates": [
         {
-          "tag": "Leadership",
-          "headline": "India's mutual fund industry eyes Rs 100 lakh crore AUM milestone in 2027: Kotak AMC's Ovas Bakshi - cfo.economictimes.indiatimes.com",
-          "source": "Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNcmhDdzFRS21rcGhiamNlR3BPOTZ0NTdOVnVQdEFJUVlCSkFOYk52MTdrU29sdEtSWmN4bkJLSGpEMEZYSTlQMnRldVlkR04wSGFHZWtBLXFTY1g4VFZDdi1qc3ROb3plemRROUhBenVZc000SFBOejRZa3BFVGNYRnlPWVJvUlBoR2tMSmluNDMxX1JVNldsakRCV0syWnlQWHEzOFl6MHdsZlhoQllKRGljbFFROTExd1Z4WFVTMDczRkg4RDNQNHZYVGl1SXdxbEJ5alQ3QW9JMzZjVlRhRzFHUFJoQkozVFZRN0ZKWjFqYUI2TTJQYWtzWXRiLXc30gGGAkFVX3lxTE5rT0lxYjhYaGxtWS0wazBLTUVMdHZWc0liby0tODNkMm1UaVVyOVJicXpXSXV5VFBtM1E3b2MzOEhrT1RQSk1ZRFB6aFdFeDU1eVpwMG93Y0ZJazdUY1VHV05MUzlCN3Jjdlpic2dDWnNtZHoyYklWeDZtRXpobnBaeDVhTWZpaXFLQmNIYjdBZzBocEFaYVNhZkF1aU1FWUJsNy05enNHdmlnNDhVTkhOdmplaUdkZkVJQVJvYjFoeDgyT2lHNGgyMnp1Q3pmSEhsUmlmTV9PeGdqbXhCUHJGTEt2NTNCN1RHLUJHMFlPYklta1JMVjk3LThwOTZ1OE5EMC1DcUE?oc=5",
-          "published": "2026-12-31T14:56:18.000Z"
-        },
-        {
           "tag": "Product",
-          "headline": "Mutual fund portfolio overlap check: 5 things investors must review before starting new SIPs in 2027 new year - Livemint",
+          "headline": "New mutual fund rules from January 1, 2027: SIP, ETF and demat changes every investor must know - Livemint",
           "source": "Livemint",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOLWh5eTlFZnZJMC1fcDlrSmJmMkQyNFY2cE5kZFUxSTRBNGVjZ3VQUm00d25rNHpYQ3hlbWItak83TFozUEZjdU84ZWQ0ejVqV1NJTXdZTWlHZXZuVll4VnBzRFByWVB3VXp0TDkxaEUybXVqOERZaS15MVVLeDl6VjNKVjhBMW1ickRqVkl1cE5pUDB1UC16Q1hsWWp1Sl8wbTFJWlUyNnQyWXZGQTFoTE1NRnV1a1pUa0RXU2NzWWM5ak9jNUhWbEkyZUFBYU1ZM1FqTWtkYXlQanFJdXkwLUNQdnpmN1VTUFdvMDE0aVU1Q1dtMFFoYTBDemdNdEVkcUtXbHRR0gGLAkFVX3lxTE5fWVZWMzlmVHZJTDFaekN2VVBnbXdfZndWbnpDNnhsWHd2NEJ2UHVib0YwLVNPdEY3THFyWVVxaWlnN2ktZHpoWml2aTFDNlgtaUd6S0NuVXRucVQ1ZzR1ZUtudklSVDlLdFA4SDZURzJhMFdLQmhwamtOaGZGMkUwVWVibmVESlRwNlNxQkJBQjRmeUR2YnJFWGJUeVU4cjdEcmMxTlhTVTU2MzIyTTdSUnJndV8zZ0p2eHBURk5RR09feHlHRDZwQ3dLWnFBMHdNZjNDWkg2WkNRZkZaNmg1RUVIaTBubGd1d0c3Y3c1SmNMemliYTRjLVAyNksydzJyRDFxRXRwOFF4OA?oc=5",
-          "published": "2027-01-01T07:46:46.000Z"
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcjN0U3RvODdRUnA3RFM5ZGJTOVhxNkVNeFN4VWgtZDFlYlZSNmZ4bnNnMUN6dTVHSm5oaEg0dlJkcnZreUcyUjg4SnFsOEdieGhvWmNhSzdGendvRHR2RVRLcVBaRW1vbGttMEgwZDBOM29LOU13aW4weWwwclI0QlBZMnYxMkhaa2JfU2hUTWxxRVZ2Tk9jOGRtSmlZOTF0UWZONVRJV25GeVA4QWxvWjhtNGt1MDJ1S1BMQ0ZOSWFHSDIwN0lHOUpSeEZFMnJ6V0RiNDZqVmRzMjNYdnpVdjczZjBaZXBQZ3k4d1BR0gHzAUFVX3lxTFBsVmFncnRubTBPV1MyM21BLU00ZjJ6S1Y2Sk1kNjhOQ05uaFNfZGpub2VxSkI2TkxxQ2tYT2R6SW5rQlBKU2ZhQXVsa3pKMllkdkJlRWdlTF90YTMzR0JpYVNRRHlnSThRV1BFdkV1SlhRSHl1cGpDWjVac1BFeUdmNld2MkhNU0oxTndaQUNCSEhBcnpnb0hkbmN0OHJ1R3JlRURXbDlxUWtZSk9CdGtxdDN2MDlaR1lwVnZ1ZllwUVEtYWwxVkw0c1M1ZldKczk1M1RCeFJQU3QtWkFTR1JkbFdBcE1YT1QwUjktdFo1QzRlYw?oc=5",
+          "published": "2027-01-01T12:27:07.000Z"
         },
         {
           "tag": "Product",
-          "headline": "Bandhan Mutual Fund raises stake in LT Foods to 7.0558% after buying 70 lakh shares - scanx.trade",
-          "source": "scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORGNPXzhOMGliM2xKWUR1NjFXd1hpUGxJX3E4ZnpPWUM1bV85NkFILUk5ZzBJNnhDNm1oMURHZzVKYV91TUpUZFBoWGQ4TmZNdFBCWFZ0V3N0TUQ2TkVSSG1wU1duQ2R2MTFSWmNLTjVIWEFLeG1LSS1YZ2JjM05VbzRoYVljMjVYNUlpWjRVOXk2ZDg4RkVqaUdmajVxUDRZOHNXakZMb3N4MmpaaTB1QzVrSnJyMFNmV0RJYmpMY1JDMThRWW52QzJLS0c?oc=5",
-          "published": "2027-01-01T06:59:07.000Z"
+          "headline": "Indian Bond Yields Jump 71 Basis Points in 2026: What Does It Mean for Debt Mutual Fund Investors? - Dalal Street Investment Journal",
+          "source": "Dalal Street Investment Journal",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc1Y4aDJ1NHpwNjlMX0ZuSWVmNGZ2RTVzS0dCM1ZnWUxBRTZKOW1BNWI5SUlHVWtuSHJ6QWpOc3hJVUZyTWdyajJyUUFrNlVhVkhMZXF3ZE1FV09NYTdOQi1SNEwtQmJlbFUtTXdaekIyUVozRVh3czU4OGpSbnJzdXNTVUVmMURSM1QtZW5Kb2dyakE3dXFUMFZNZDNxSFVISWYtcmVSb1dDblVYOUY4Nlc3Z1Q5X1NNQkFYa1JvdTFHcEFsZW8yb2ZaSFVrVk9Gb2xyTF96ZzhTcjBhOXc?oc=5",
+          "published": "2027-01-02T07:34:29.000Z"
+        },
+        {
+          "tag": "Earnings",
+          "headline": "Tata Digital India, ICICI Pru Technology among 14 equity mutual funds to see AUM decline by over Rs 1,000 crore in 2026 - The Economic Times",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOaXk5R3Bsa0Q1SXZUYXFfUWVoZ2lEMHN5ZDYxVzZkOUE5Q2RKc05OWWR4SmNhSl9ZVElDeVJ2THZvRWpRdXVYN0UtM2VlMVNROGkzeGZ5Nm5PaXkwTllSSlBRVEtrdHdWaFFTM0hvdF9LTkV2bHpEZ3pzZjB6aWY4ZDB2NkZ3VjhDMEdRc25DSTdFQlhNU2Jmdi12Rl9TclJuOUpockNCdU53MDdZazcwT3RxTnQxX19YU1hxY0hIRUZQY1d5LWlUcUtra3BiRW9WT01keUtzaF8xMGZKWF9sVFlQbndHMy00WFcyb0p1WnlWMzVwVG1lLVAySDlRX093bElLZHJyTGZ5b1A0OHk5VlFkOV9oQklZWEdiSjNR?oc=5",
+          "published": "2027-01-01T11:42:07.000Z"
         },
         {
           "tag": "Product",
-          "headline": "SBI Mutual Fund reduces Happy Forgings stake to 1.78% after selling shares - scanx.trade",
-          "source": "scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSDhKSzEyMmhDWW54eXJINExZdFRVc3hPYXl6X2FxdGN5ZGplYXFuZk91ak85YmJqYUVnTE0wSGNwVjdESzRlQlFRcm5LeHMtNWFaUWpBVVAzQUhCeEE5b29ZSkFpendWd1RQM2RoTWdFUEJfRVRBN0RxOFVhZExsalc5Sk5tckxkYVBXU1JpMkhxVFNwbDFKejlfX0JoaWNRSjJySEZ3N0xMRXBWUHRIRmxscmxoSVNLNnZ5ektn?oc=5",
-          "published": "2027-01-01T06:24:56.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "Motilal Oswal Mutual Fund increases stake in Sterlite Technologies to 5.72% - scanx.trade",
-          "source": "scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORENkUGlsMXQxdWc3aWJQWGQ4dFY5QlZwU2cxX3JOSnFmTWNNNV9hZjBGR2U4UDM2RnBpcEFTZGhQeTdmdFhHNHdlQTZ4QWZDTDZXYTllMS1WelNSdm81T01IYzV3cjhreDJhczU0ZV9yWHJOVWNpVU4tam1yU0g3RjZYcEtndUo2TWN5cmlBWmtrcHhncVhfTXU0Z1pIbU5yenpFZkxzZ0JnZktKcXdjUGlHYU9wUGhNSno0eTYyX0dMZzMxWlhpMFdWSQ?oc=5",
-          "published": "2026-12-31T20:55:46.000Z"
-        },
-        {
-          "tag": "Leadership",
-          "headline": "SEBI Caps Depository MD Tenure at 8 Years, Tightens Gold ETF Rules - Dainik Jagran MP CG",
-          "source": "Dainik Jagran MP CG",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWG9kbFRDR0lDM3lUZmJUX05aUHNlVXJ2N3djVUp5LUFSWTJQUzljaV9nanU3RVEzRl9KdjcxdlI4YW9rNTZvS29kVXJ3UWtFWi13d2doR0J2RjFwTGQzR1NabGprMllRM25MR2lXUXRRWXdrejNiM1Y3eWotTlY5MmZOTnFWRjVIWWlvdVpHR0JMUEFZbXlrRkdzREVYNlE4WHZlODJ0QS1GVHVJOF9sSw?oc=5",
-          "published": "2026-12-31T18:30:32.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "SBI Silver ETF - Moneycontrol.com",
-          "source": "Moneycontrol",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fTzRoTC1RVVhzMXR0bndlTUVvMHI0cDZKdkg2MkdodVRubjFOZERKR0M3dkZia2dZbFFyMEVYZXhYd0Jja1RZblVOTlAwV2VwMF9rQldkSWdvNjlzaEUzZWxsbEF2TVFmWm1iS3E0WFJSUHE4cnUyeUJnNFJhZw?oc=5",
-          "published": "2026-12-31T09:55:00.000Z"
+          "headline": "HDFC Nifty Auto Index Fund - Regular Plan - Growth - Alice Blue",
+          "source": "Alice Blue",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObG5mbGpuWXQ3UENZUThxNGFPcnJPMzdmeHJLMWZ3SWlkTmJuRWs4aURMdFQyU0k1S1l1US1PRUxIU3h2TUc2cERVWkZQWWJGUlBQMGZ6ZTJEc2tNRUpTSUtmMXJkNzZOT2haSE4za1dzc2QwUTdNTnV3LXp0VENjbE0xbm04cURaUDNHMWZfc3pmcDNoeVNNdllqOWpCZEE?oc=5",
+          "published": "2027-01-01T12:55:47.000Z"
         },
         {
           "tag": "Press",
           "headline": "Nippon Life India Asset Management Ltd. - Moneycontrol.com",
           "source": "Moneycontrol",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN0xkRjFSLVVpTzNJbVE5a0kwb1NfT0cydU1VSkExdEgtRDh5T3RHbkFxbHdLSDZJOGt2S2ppRS1TVm9iMDJkV2ZFaDdLVUR1aHdYSWVNRnJtNXZwVWxqUGgyRkRhQnBELWJvcTB6UDZPREhKcmxIMXRHbE53VU44Qzh1TGRtOHdMOGpQQVVhRGlDLXQwQXdiV19nYjIteHJR?oc=5",
-          "published": "2027-01-01T05:17:24.000Z"
+          "published": "2027-01-01T08:54:48.000Z"
+        },
+        {
+          "tag": "Press",
+          "headline": "From Washington to your SIP: 6 things that will decide the market in 2027 - The Economic Times",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR3hEdDJnVEJad1dpbGl6VEZ6Y1FKd014cFpLQ2plU3AxLXd1TkNnT2ZrTGVQMHBGZ25ua0pyUTBCUkhoT3o3Y0NKOVIxdVdWRnVwRFV4d2RxY3BSYXItNV80QkZyZ2ZYYm1BXzMxZVBIbzBlckJqN3haTS14Z3UyVEk5M3RPcVQ3RmY3SjJIRXRkaTdpbGNkX3cxWVRyR3k3X1g1c3l2elg2MVB5clByc0RsVlppYW1FSl9lc1Jtc014MUo2WlRxVGVhcGpSdnVUdUk0eDdPS2hXbUlwZ2J30gHYAUFVX3lxTFBSY2ZvMnc4d1ItRGNvaGlIZ0ctcDhjMkUtYk8teURXUGx1c05pVTNFTHYzUFZNNWRSbmVrUS1NalBKUk9PYUcxMTU1OE01b1ZHWlNKa2dXOUpPTHlldU1sT1AxTHR6YV9KbWRZeE0wc3ZNOGduRUFEWXpmUkZXTmVIalliMDNRX1BuV0w4emkxZW1ybjdhUFpnWG10WFlCUmZOb1QtZ3BZOHZ5MEJsN1h6MjZfVDdiOGFFN2RjeThuTHN4b2hONnRscHQwOHMwaWhjTzYyRGt0VA?oc=5",
+          "published": "2027-01-02T05:25:00.000Z"
         }
       ],
       "insight": {
@@ -129,48 +115,34 @@
       "name": "Wealth Management",
       "bullets": [
         {
-          "tag": "Strategy",
-          "headline": "Sunny Agrawal's New Year Pick: Nuvama Wealth can rally to Rs 2,150; Check investment strategy - Zee Business",
-          "source": "Zee Business",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYTU3czdDLWxzYUhSbmRPdVdqQ2puLVI1M0N6c2RXbG1LSGlFMUozYWxISEFHODlITGxQMVQta3RWUm5CMk56bnE3MU9rdklpendlRHBXT2pmdFUwRm5ENG5yRkJWX0NtNldVLXVwVDRLTU0xVFkxSWpxeDRTajRqQnRlb1F0eWxPbTZRY3F0QlVQaVdPaW1ER09zYm0tdUc4RnFNT0dGT3RDTlV1c3NHNzR5NFRGTjdpY1ZScG9uZ1U4NmVLQk5yTUpuTVRnZGtJUmRnRlN3?oc=5",
-          "published": "2027-01-01T07:47:07.000Z"
+          "tag": "Press",
+          "headline": "360 ONE WAM Share Price, 360 ONE WAM Stock Price, 360 ONE WAM Ltd. Stock Price, Share Price, Live BSE/NSE, 360 ONE WAM Ltd. Bids Offers. …",
+          "source": "Moneycontrol",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNHZTMXdOTEFCbWRCX190bG9pYmZKZzlmZzJEdjRERkhaQ1hFOVZTTlpSbGJocms0NVhaZU1tM1UtdWswU25fOVFzREtkeExnUEYtTDdKMGtQbzh0YzgyNHNLSmpUOXRTdnZBR2hWUTg0bndpZDhEYlg4Smd2alR6VTFIaHVXb3NNcW41UWxSOA?oc=5",
+          "published": "2027-01-02T06:25:03.000Z"
         },
         {
           "tag": "Press",
-          "headline": "BSE, RBL: Motilal Oswal Wealth Management shares 6 fundamental stock ideas - Business Standard",
-          "source": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNHNGQWY4eUdtdUVjc3JGNFM3UWcyQzZyTHhrTHJSUDdILURhOFQ4dWJ1TThpTUo4UTJfM05peFI4bUF0NXg5QThWQzNhU2YyVGZuN1dBd0RPSjd2TTh5RDV5N2ZiT3VzZWx0WDdzdnlOcGtOa0dIbHA5MDMyRENubGtvZ0s3V055c2dQWjNLYjRQTG9ObnVYOS1JbU52dlRIb1R6WXU5MGVWLTZjdUZYaHFVZjFVVlcwYkJuTkFESUJ4bkZoWC0tdUVlUlFXTnRPaEhmak1tcm5fWjRrRVR5Um1rNHlyUdIB6wFBVV95cUxNUFkzci10Skh1TGhCNEZDcmhaaXJsSGtsZTNyM2l5LUZUQWJCZDdZVDVSdW5KRUx1YjhFREk1RUk5cFptUGNFSFA0d0NIR3c2QUVZVU9mTGdXeS1VeGZHTnd4aVpHOVYtOVZVb1loSUl2WjlobEpibTFjLV9uOU1EZzdaQ2JkcWdMSmVsakJCWFVSenhSLVdEeTdleUJpUXZyTmVLdHlKVFpRSnNvSkQ1ai0tbDJxYXpBejcwMGxoQ09yRlIzNVVXSmxQYmswQnVqV1M4Smh3dkNaSmhtcXJOaG9sR245a1ZER0Nv?oc=5",
-          "published": "2027-01-01T02:20:38.000Z"
-        },
-        {
-          "tag": "Press",
-          "headline": "HDFC Bank Award: Bank Wins Private Banking Honour For 2026 - Newz Daddy - Newz Daddy",
-          "source": "Newz Daddy",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM0w5T09GQWNLQXlXNTVEZ2luR3BEckhrZUZDMzY5T3doeml3TEYtSkxyM0FXSnFtWU0yR3RsYW93QWJKMlA5VUl3Yy1BLU9ZdTZvR0pfcnkwVDJlNEFsY0tBZ1hWRm9MUFpITi1YdEFmNmNrckxheHptOE9xcDJqM2FZM1dEN2hlNHROdNIBlAFBVV95cUxPWXFFVnJCdTJuaFRDUXB0ZnJpc19zZkZ6UHRlS1QzU0R1enhXMl9SWENHQm84ekN4TGNUdnZlRHBhTzNHNTlmWk50SEZZYnozTnlaTFI2eGlYTTFKREw0NWFKZFNsVFBZSV9vd2Z1MVNRSGdWd2toNWpJT1VkQnoySDBBejFFRlRlV3RhSUxpWlp6bkpo?oc=5",
-          "published": "2026-12-31T16:37:23.000Z"
+          "headline": "India wealth management 2026 - The Economic Times - The Economic Times",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUOTFOSDNsbElMUGg3SUI1Wl9QODg5LXJEOUhpaTc1UVJhNUtlMkZnUjVPY0ozR3JRNVJWb09rRXAwS29Nc1J0eVdCN2Ntb1RBQ01aTHN3cmVfeHROTGxScmJudUZYTEVwZXdxQ1pNc0hZcHFqTVZ5VGxGcw?oc=5",
+          "published": "2027-01-02T01:25:02.000Z"
         }
       ],
       "candidates": [
         {
-          "tag": "Strategy",
-          "headline": "Sunny Agrawal's New Year Pick: Nuvama Wealth can rally to Rs 2,150; Check investment strategy - Zee Business",
-          "source": "Zee Business",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYTU3czdDLWxzYUhSbmRPdVdqQ2puLVI1M0N6c2RXbG1LSGlFMUozYWxISEFHODlITGxQMVQta3RWUm5CMk56bnE3MU9rdklpendlRHBXT2pmdFUwRm5ENG5yRkJWX0NtNldVLXVwVDRLTU0xVFkxSWpxeDRTajRqQnRlb1F0eWxPbTZRY3F0QlVQaVdPaW1ER09zYm0tdUc4RnFNT0dGT3RDTlV1c3NHNzR5NFRGTjdpY1ZScG9uZ1U4NmVLQk5yTUpuTVRnZGtJUmRnRlN3?oc=5",
-          "published": "2027-01-01T07:47:07.000Z"
+          "tag": "Press",
+          "headline": "360 ONE WAM Share Price, 360 ONE WAM Stock Price, 360 ONE WAM Ltd. Stock Price, Share Price, Live BSE/NSE, 360 ONE WAM Ltd. Bids Offers. …",
+          "source": "Moneycontrol",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNHZTMXdOTEFCbWRCX190bG9pYmZKZzlmZzJEdjRERkhaQ1hFOVZTTlpSbGJocms0NVhaZU1tM1UtdWswU25fOVFzREtkeExnUEYtTDdKMGtQbzh0YzgyNHNLSmpUOXRTdnZBR2hWUTg0bndpZDhEYlg4Smd2alR6VTFIaHVXb3NNcW41UWxSOA?oc=5",
+          "published": "2027-01-02T06:25:03.000Z"
         },
         {
           "tag": "Press",
-          "headline": "BSE, RBL: Motilal Oswal Wealth Management shares 6 fundamental stock ideas - Business Standard",
-          "source": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNHNGQWY4eUdtdUVjc3JGNFM3UWcyQzZyTHhrTHJSUDdILURhOFQ4dWJ1TThpTUo4UTJfM05peFI4bUF0NXg5QThWQzNhU2YyVGZuN1dBd0RPSjd2TTh5RDV5N2ZiT3VzZWx0WDdzdnlOcGtOa0dIbHA5MDMyRENubGtvZ0s3V055c2dQWjNLYjRQTG9ObnVYOS1JbU52dlRIb1R6WXU5MGVWLTZjdUZYaHFVZjFVVlcwYkJuTkFESUJ4bkZoWC0tdUVlUlFXTnRPaEhmak1tcm5fWjRrRVR5Um1rNHlyUdIB6wFBVV95cUxNUFkzci10Skh1TGhCNEZDcmhaaXJsSGtsZTNyM2l5LUZUQWJCZDdZVDVSdW5KRUx1YjhFREk1RUk5cFptUGNFSFA0d0NIR3c2QUVZVU9mTGdXeS1VeGZHTnd4aVpHOVYtOVZVb1loSUl2WjlobEpibTFjLV9uOU1EZzdaQ2JkcWdMSmVsakJCWFVSenhSLVdEeTdleUJpUXZyTmVLdHlKVFpRSnNvSkQ1ai0tbDJxYXpBejcwMGxoQ09yRlIzNVVXSmxQYmswQnVqV1M4Smh3dkNaSmhtcXJOaG9sR245a1ZER0Nv?oc=5",
-          "published": "2027-01-01T02:20:38.000Z"
-        },
-        {
-          "tag": "Press",
-          "headline": "HDFC Bank Award: Bank Wins Private Banking Honour For 2026 - Newz Daddy - Newz Daddy",
-          "source": "Newz Daddy",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM0w5T09GQWNLQXlXNTVEZ2luR3BEckhrZUZDMzY5T3doeml3TEYtSkxyM0FXSnFtWU0yR3RsYW93QWJKMlA5VUl3Yy1BLU9ZdTZvR0pfcnkwVDJlNEFsY0tBZ1hWRm9MUFpITi1YdEFmNmNrckxheHptOE9xcDJqM2FZM1dEN2hlNHROdNIBlAFBVV95cUxPWXFFVnJCdTJuaFRDUXB0ZnJpc19zZkZ6UHRlS1QzU0R1enhXMl9SWENHQm84ekN4TGNUdnZlRHBhTzNHNTlmWk50SEZZYnozTnlaTFI2eGlYTTFKREw0NWFKZFNsVFBZSV9vd2Z1MVNRSGdWd2toNWpJT1VkQnoySDBBejFFRlRlV3RhSUxpWlp6bkpo?oc=5",
-          "published": "2026-12-31T16:37:23.000Z"
+          "headline": "India wealth management 2026 - The Economic Times - The Economic Times",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUOTFOSDNsbElMUGg3SUI1Wl9QODg5LXJEOUhpaTc1UVJhNUtlMkZnUjVPY0ozR3JRNVJWb09rRXAwS29Nc1J0eVdCN2Ntb1RBQ01aTHN3cmVfeHROTGxScmJudUZYTEVwZXdxQ1pNc0hZcHFqTVZ5VGxGcw?oc=5",
+          "published": "2027-01-02T01:25:02.000Z"
         }
       ],
       "insight": {
@@ -199,91 +171,91 @@
       "bullets": [
         {
           "tag": "Regulatory",
-          "headline": "Irdai extends deadline for panel report on insurance distribution reforms - Livemint",
-          "source": "Livemint",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORVhMUV9IR0ZJMUdWcUxYR2ZMbWs3U0hzVV9IX1JKT1V4T1V6dzZIbFhEMDJ6aGtOWXJiMXc2b05TclJ6N2lrbFphRnJJYUFCai1mckt1LWJxUGlHV3JlYVNaUDdvcXZfaGZUZmpGWTdHYy0yOExPOGJmbWM0Y0pnMExwZ0pMZDlfX09fYnA0ZVFPYkRSOU1aeXJaVm1lZ3ZOY29zTWZHN1hqcms1bDUtRlN2cDFJLVE4Q1UtTm9QaFQ2X2tkQ1HSAcsBQVVfeXFMUGcxS2RybV9TNWY5dWhEb3dQSG5MQlp0c2ZNZXZMQ3NPd2tTMHFhN1NidVpwYkhta0pwZF9aUk1HS0JhdklCQXJCM3NrR1dMN195Ull1MmlUQ0l0aDBHaGRPOXVDNk5nS3NRSlVtRlY0WE5fVXQzTXkxWkdZNldtS0ZOdWVlVUJCQnB5SkFEa2RnOVdpdGJFUmdjTzQwa2VSQUpXS2R2UlFTX0lJREtqQmthcTBGM1RxcE9sQkZxaFlUcndxZzlKNU1zSk0?oc=5",
-          "published": "2026-12-31T16:11:50.000Z"
+          "headline": "Irdai proposes fresh reforms in insurance: Regulator seeks to address concerns over transparency, delays i - The Economic Times",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxORWNDNUFFZTVDZkg5UW1xVlllRjE5TFpFRVhLam9qNU5fcWtnU0pzZkZaQWpORlp5eVF5RURXTlFjODU4WUFJdVZhVzFBSUZIQ2ZRcVJtNjA5QkF4djhFTUNmV2R4dXlsSzNSR0dacDN0MzY5VFl6ZmZQLXVScE40MENrV3RIRk5Ca2c1dHU2d2NYanQ1ZGQxZVhsaUxDWWpHQkE1dktEZF9vY3JReDNRSUhDUjZ3eUFsdDV6dkxsSkRPQTNUSkVFb0JJbW02QkZkVVlaNWMtYkdkZ1FJUUtRQlBMbFc5T1JDWFV3LWE2VHVyY1NLMXpNMUZpUkhJUzZ2R0JkbXZBQlh4SW1TVWhFOWF5YWZUWTE4WTN2UjVVUTdBbjRmb21rVjVrb2VDTkJLeHBV0gG4AkFVX3lxTE9DV1ExcXBLOHlHNFphcjJHOUpwTThIZ21lX0ZCMVJVRXk4cmdpdkYzMnVhb2d1NGVCWXV3Zk1fblZkVjBFcW9aUjVDbjdlc1FwSzNfYUZXVHBTVlpYbVpzM1VIMUhMMUNubW13WGk0NTBzd2h4TmhEbGU1VWRUOVgzQmFDODJGTTRBbFhfWEFEd1VaQjhXN2lROTlfd3NiX0tDM3d0c2xrQ1NmaWQ5bVEzRUJaY1BabFFMcUNod2N3TjV1NjN6ZjF4V1pSUFkwZ19JMHJIMFZ6RnhFblBaU1dYXzh2Y2NnU2tZOHZKZVVKb2hacWp5b2JYcmxCY3cyNDdiTnhJWXAyMGJFTG1PUXJNVnlSRzF1MGpvWGtiWFR2YURCTkh6SXZNRENQS0ZrM3lPNTY0RTdzOQ?oc=5",
+          "published": "2027-01-01T19:12:01.000Z"
         },
         {
           "tag": "Regulatory",
-          "headline": "IRDAI imposes ₹4 crore penalty on Bajaj General over governance, accounting lapses - CNBC TV18",
+          "headline": "Irdai proposes tighter claims review, disclosure norms to curb mis-selling - Business Standard",
+          "source": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPX3VXTkw4ZWJjeE43MVk0YjRRMHJiWGFic1VTTEcybHFLSXNTeWtHZHA4R09fN0JsbzlaM0RsNkJfalpTNXZTNXlnb192YkdIZnRiaG03eTNJaGNsTmFkbzZXUlJYY19sNldIbU5iVENEcHh0SFdPNkh1ZS04MVVmWWZBdmtnZVFWVE1ZVmZKY0V6NGZibEdhTTJaSDRhdkE4ZkZnd1lTZ2Z6a0JfenVNNng5bmJPUEhtYnFyQUdoTTZ6VTNGQnZ0S3NUcGdseFloX3NYbFRFc9IB3AFBVV95cUxOaXRyUWhUVkxQenFVUTMzdl9mcDBScEZmYmRTWERHelV3LUdmVUw1Q1FYaDRodkd4YWoyOFFCSHZGRHZSeU1lU25PNlhrc0I1YkhuYXUyT2ZXd00xVmhJb0Z0QUNaZ3JMbGhsNWt5T1k4cjJ2Rlpob2ExNjRaLS1CckdlU1pvd1lJZHVUNVEtc2x3SzFxdlF3SzVFaGdTazJ4Q2tyOHJLdjlnTlkzZEIwdk5TaXhuUGY0TVQ0Mm9CekZIVDFhVzk5MHpaTklpSWs2STdsalk2bElBa1lH?oc=5",
+          "published": "2027-01-01T15:36:15.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "From real-time claim tracking to Bima Bharosa revamp: IRDAI proposes new insurance reforms - CNBC TV18",
           "source": "CNBC-TV18",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVFo3N3NPUW1Ob0I2R29RWHA2TGk3TXprc0tTNzlTWGpTWjc4NmtwTG1LSlZlN0kxS1k2ZVREUkR3LTFTeGVYaXhQc1g1QzVIMG9UQ0E4THl6LTRXeHphZGFrekVVRmpXQ2NiWHhsQ0xJa3otbDQyd2R6UUdFOGg1Ym0wREJLcnR6SkdMTVQyYVJ5LWxLN05ydFV4VEp1YjVpbzNEQWhkUUJ3R3lkaGE1N29aaXFMVXAzU3M2NmI1YXF0UGxfWWhaOHVR0gHPAUFVX3lxTFBEOUtuV2NqaDZPUlp5dU9IdTVEazlXdmg1REdlSUlvODJnTy1yWGtlQ1lGN2lMYWJ6ZWJPcVQweWlhYXFaRGM5UVlLNnAtTE1UbWlSWWJXUHczVXFGenhWNUFja3otZGRsbGo3c1Brc3RTSFk0ajN5cHpNV0JrclJ6eXZJUDV1UU9CU3RpcHZGVi05Zkd6cy0waTFNcERscGw4SElOejlRcTlsSWlWYmY2Y1I3RXRCVlYwTnFGNk1oTmhUZ2lKYTlIakdnb2owYw?oc=5",
-          "published": "2027-01-01T03:45:36.000Z"
-        },
-        {
-          "tag": "Regulatory",
-          "headline": "IRDAI fines Canara HSBC Life ₹1 crore over outsourcing violations - scanx.trade",
-          "source": "scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNy1PNi1Vb1lRSkJoV0pjc05TMWcyTlNVMGJXelhoQW9sOWxOZ2NzOVNrWEZMaTRYMGxlU0ozTXB2T0pvR2I2VllqNzE2aWJ2Z0xiOHVHVm94NV9tYktnSEYxWUJKQUpCQUpFUE5DanppckloQnZ3RmJQTjZ0VFZwSjVQSDFndGhEN2cwWHlIOG0wRl9hOVJWYTVReUYwMVJaWmhQanZUU2E2QXlSRVd2R1RNR2xrVWs?oc=5",
-          "published": "2027-01-01T08:17:16.000Z"
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd2cwMVpBWEFwUkpBMVh1b0daRmdnNHBxSFo5T3VOckFzNkZYS2UyZnFyQndGVTYtQjNoaWlzcWVFelFKLWNfSnZGTlBVWTlsX1hRbkJoNC1BTnY3ZE4tSUU1aHZBNlpkT1VKeC1RRmVNX28tcnlpcFVVWmRjRlM2SmJiU2dES3Zwa2pVNXJfbGpUYlhOTFYwYjd6TmFrRnBjNWVrYjhILW50U2RTaUNkamNNdjEzeXVCYTc5aFgtajhoeE9xamfSAcsBQVVfeXFMTWw2Y2RiX3FzSlZlNnFVSVIzWnpRU09hYnhvdTZKa2Y3bzBwdmRKRGh0ZjZZNEVCMmJaTEM4emNqMTRqZDFpYUI5NkZ4RUJfUFhWSHItY09rcElBWjR1ejFoeTdDR1BGTDhZSG9lMEtjZC1KcHhTVVVUbHc3YVZyRkZlYS1IUDdaRjd5TUhmYTRBOUNJQnZKd2R3VkYtQTdOYlFQSl9Nbk9mbG9mYWI2LVNab0pWSHMydTF5OXhYRkpETGVCXzExRHBqakk?oc=5",
+          "published": "2027-01-01T09:35:31.000Z"
         }
       ],
       "candidates": [
         {
           "tag": "Regulatory",
-          "headline": "Irdai extends deadline for panel report on insurance distribution reforms - Livemint",
-          "source": "Livemint",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORVhMUV9IR0ZJMUdWcUxYR2ZMbWs3U0hzVV9IX1JKT1V4T1V6dzZIbFhEMDJ6aGtOWXJiMXc2b05TclJ6N2lrbFphRnJJYUFCai1mckt1LWJxUGlHV3JlYVNaUDdvcXZfaGZUZmpGWTdHYy0yOExPOGJmbWM0Y0pnMExwZ0pMZDlfX09fYnA0ZVFPYkRSOU1aeXJaVm1lZ3ZOY29zTWZHN1hqcms1bDUtRlN2cDFJLVE4Q1UtTm9QaFQ2X2tkQ1HSAcsBQVVfeXFMUGcxS2RybV9TNWY5dWhEb3dQSG5MQlp0c2ZNZXZMQ3NPd2tTMHFhN1NidVpwYkhta0pwZF9aUk1HS0JhdklCQXJCM3NrR1dMN195Ull1MmlUQ0l0aDBHaGRPOXVDNk5nS3NRSlVtRlY0WE5fVXQzTXkxWkdZNldtS0ZOdWVlVUJCQnB5SkFEa2RnOVdpdGJFUmdjTzQwa2VSQUpXS2R2UlFTX0lJREtqQmthcTBGM1RxcE9sQkZxaFlUcndxZzlKNU1zSk0?oc=5",
-          "published": "2026-12-31T16:11:50.000Z"
+          "headline": "Irdai proposes fresh reforms in insurance: Regulator seeks to address concerns over transparency, delays i - The Economic Times",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxORWNDNUFFZTVDZkg5UW1xVlllRjE5TFpFRVhLam9qNU5fcWtnU0pzZkZaQWpORlp5eVF5RURXTlFjODU4WUFJdVZhVzFBSUZIQ2ZRcVJtNjA5QkF4djhFTUNmV2R4dXlsSzNSR0dacDN0MzY5VFl6ZmZQLXVScE40MENrV3RIRk5Ca2c1dHU2d2NYanQ1ZGQxZVhsaUxDWWpHQkE1dktEZF9vY3JReDNRSUhDUjZ3eUFsdDV6dkxsSkRPQTNUSkVFb0JJbW02QkZkVVlaNWMtYkdkZ1FJUUtRQlBMbFc5T1JDWFV3LWE2VHVyY1NLMXpNMUZpUkhJUzZ2R0JkbXZBQlh4SW1TVWhFOWF5YWZUWTE4WTN2UjVVUTdBbjRmb21rVjVrb2VDTkJLeHBV0gG4AkFVX3lxTE9DV1ExcXBLOHlHNFphcjJHOUpwTThIZ21lX0ZCMVJVRXk4cmdpdkYzMnVhb2d1NGVCWXV3Zk1fblZkVjBFcW9aUjVDbjdlc1FwSzNfYUZXVHBTVlpYbVpzM1VIMUhMMUNubW13WGk0NTBzd2h4TmhEbGU1VWRUOVgzQmFDODJGTTRBbFhfWEFEd1VaQjhXN2lROTlfd3NiX0tDM3d0c2xrQ1NmaWQ5bVEzRUJaY1BabFFMcUNod2N3TjV1NjN6ZjF4V1pSUFkwZ19JMHJIMFZ6RnhFblBaU1dYXzh2Y2NnU2tZOHZKZVVKb2hacWp5b2JYcmxCY3cyNDdiTnhJWXAyMGJFTG1PUXJNVnlSRzF1MGpvWGtiWFR2YURCTkh6SXZNRENQS0ZrM3lPNTY0RTdzOQ?oc=5",
+          "published": "2027-01-01T19:12:01.000Z"
         },
         {
           "tag": "Regulatory",
-          "headline": "IRDAI imposes ₹4 crore penalty on Bajaj General over governance, accounting lapses - CNBC TV18",
+          "headline": "Irdai proposes tighter claims review, disclosure norms to curb mis-selling - Business Standard",
+          "source": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPX3VXTkw4ZWJjeE43MVk0YjRRMHJiWGFic1VTTEcybHFLSXNTeWtHZHA4R09fN0JsbzlaM0RsNkJfalpTNXZTNXlnb192YkdIZnRiaG03eTNJaGNsTmFkbzZXUlJYY19sNldIbU5iVENEcHh0SFdPNkh1ZS04MVVmWWZBdmtnZVFWVE1ZVmZKY0V6NGZibEdhTTJaSDRhdkE4ZkZnd1lTZ2Z6a0JfenVNNng5bmJPUEhtYnFyQUdoTTZ6VTNGQnZ0S3NUcGdseFloX3NYbFRFc9IB3AFBVV95cUxOaXRyUWhUVkxQenFVUTMzdl9mcDBScEZmYmRTWERHelV3LUdmVUw1Q1FYaDRodkd4YWoyOFFCSHZGRHZSeU1lU25PNlhrc0I1YkhuYXUyT2ZXd00xVmhJb0Z0QUNaZ3JMbGhsNWt5T1k4cjJ2Rlpob2ExNjRaLS1CckdlU1pvd1lJZHVUNVEtc2x3SzFxdlF3SzVFaGdTazJ4Q2tyOHJLdjlnTlkzZEIwdk5TaXhuUGY0TVQ0Mm9CekZIVDFhVzk5MHpaTklpSWs2STdsalk2bElBa1lH?oc=5",
+          "published": "2027-01-01T15:36:15.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "From real-time claim tracking to Bima Bharosa revamp: IRDAI proposes new insurance reforms - CNBC TV18",
           "source": "CNBC-TV18",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVFo3N3NPUW1Ob0I2R29RWHA2TGk3TXprc0tTNzlTWGpTWjc4NmtwTG1LSlZlN0kxS1k2ZVREUkR3LTFTeGVYaXhQc1g1QzVIMG9UQ0E4THl6LTRXeHphZGFrekVVRmpXQ2NiWHhsQ0xJa3otbDQyd2R6UUdFOGg1Ym0wREJLcnR6SkdMTVQyYVJ5LWxLN05ydFV4VEp1YjVpbzNEQWhkUUJ3R3lkaGE1N29aaXFMVXAzU3M2NmI1YXF0UGxfWWhaOHVR0gHPAUFVX3lxTFBEOUtuV2NqaDZPUlp5dU9IdTVEazlXdmg1REdlSUlvODJnTy1yWGtlQ1lGN2lMYWJ6ZWJPcVQweWlhYXFaRGM5UVlLNnAtTE1UbWlSWWJXUHczVXFGenhWNUFja3otZGRsbGo3c1Brc3RTSFk0ajN5cHpNV0JrclJ6eXZJUDV1UU9CU3RpcHZGVi05Zkd6cy0waTFNcERscGw4SElOejlRcTlsSWlWYmY2Y1I3RXRCVlYwTnFGNk1oTmhUZ2lKYTlIakdnb2owYw?oc=5",
-          "published": "2027-01-01T03:45:36.000Z"
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd2cwMVpBWEFwUkpBMVh1b0daRmdnNHBxSFo5T3VOckFzNkZYS2UyZnFyQndGVTYtQjNoaWlzcWVFelFKLWNfSnZGTlBVWTlsX1hRbkJoNC1BTnY3ZE4tSUU1aHZBNlpkT1VKeC1RRmVNX28tcnlpcFVVWmRjRlM2SmJiU2dES3Zwa2pVNXJfbGpUYlhOTFYwYjd6TmFrRnBjNWVrYjhILW50U2RTaUNkamNNdjEzeXVCYTc5aFgtajhoeE9xamfSAcsBQVVfeXFMTWw2Y2RiX3FzSlZlNnFVSVIzWnpRU09hYnhvdTZKa2Y3bzBwdmRKRGh0ZjZZNEVCMmJaTEM4emNqMTRqZDFpYUI5NkZ4RUJfUFhWSHItY09rcElBWjR1ejFoeTdDR1BGTDhZSG9lMEtjZC1KcHhTVVVUbHc3YVZyRkZlYS1IUDdaRjd5TUhmYTRBOUNJQnZKd2R3VkYtQTdOYlFQSl9Nbk9mbG9mYWI2LVNab0pWSHMydTF5OXhYRkpETGVCXzExRHBqakk?oc=5",
+          "published": "2027-01-01T09:35:31.000Z"
         },
         {
           "tag": "Regulatory",
-          "headline": "IRDAI fines Canara HSBC Life ₹1 crore over outsourcing violations - scanx.trade",
-          "source": "scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNy1PNi1Vb1lRSkJoV0pjc05TMWcyTlNVMGJXelhoQW9sOWxOZ2NzOVNrWEZMaTRYMGxlU0ozTXB2T0pvR2I2VllqNzE2aWJ2Z0xiOHVHVm94NV9tYktnSEYxWUJKQUpCQUpFUE5DanppckloQnZ3RmJQTjZ0VFZwSjVQSDFndGhEN2cwWHlIOG0wRl9hOVJWYTVReUYwMVJaWmhQanZUU2E2QXlSRVd2R1RNR2xrVWs?oc=5",
-          "published": "2027-01-01T08:17:16.000Z"
+          "headline": "Irdai imposes ₹4 crore penalty on Bajaj General Insurance for violations - Business Standard",
+          "source": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbEN0TXVRWWhjelktVWFnamZwV2k0NFlqdnlJeWgxVml1aVNwajd2ZUgtb1lTcHcxb1laRGJ6TUl5clM3dU5USFZwQkc2eThpN2p0c3VPdlgybUtjcUVaR1NuTW9RdGZPb2dqcXVCX0JfMVl4VVpDWlhEbGhCNktWZG15bnhrN0ZMMjdTTWEtVWp1QU9CTWxSWlM5ZTE4aDJCRk9keElSaHZFSmxzWWhSLWo0NFY1M0x0Um5HdEppbnE1eThzNmJESVdPWG82Mmd1a0ZyTFBILWQyemxVaF9YU0FZc21GTkZVTjVF0gHwAUFVX3lxTE5WbGdBaHdWWlFJLWJxVDgyU0U4cHB6STJRc1ZsaUZLVTg4czJ5U3lKWW5GQjhuV3RZLW53WU9sMzl1VjF3Tms4X1BNLXpaNWNXNVFWQV8ycFJ5c3hYYjc3MUFSc0pWSm1VSFNWenFOOV9BbTF5czA4Vl9FU1ZZT2F2aU1BN3FXRzdVNkdfdXlxdDd2Yy03V0xNaFVqNzNoQlpSaUZyMGxPbTFCbUo3ZUNwMkEyU3NpSHZnMURvTjBGTGFBcjJOdVJQeldjYWZoRjhDR0lYOTBqMDdPQUpIdjBhM19iT2JTQXdyZmcwUnJvNA?oc=5",
+          "published": "2027-01-01T09:02:43.000Z"
         },
         {
           "tag": "Regulatory",
-          "headline": "IRDAI proposes 3 major insurance changes as 2027 begins: What policyholders need to know - India Today",
-          "source": "India Today",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTTM4M3k1MWt5OWpkazB2SjFWNEQ2NXBvWWVOeTFmNVRnRzF6amwxdDJRMkNtWnBiN0h0bWVZRjEyVWYxdjd6Y0dyc1VsWS01VjloX1Z1d0VsYW1EeFk4X05uQ2x5SGtIekpIYUdjRDNMSXl2Sl9HQzNzSFE2MEJlNy16RGgtNnZyNTJkc1J4bk1kMWkzTi04emVCUUV6ZXgzemJUeDhENUZhdjN0UHJlR3JHOEg3dFBEWVdSMllBeFplZ3ExVTBfT05yMnNPUWlVZjFOQnB6SlcxWnVZcFdwVkZweEhBLVBRRmd5NEpkQlFIRW_SAfgBQVVfeXFMTjNwUnBhLVY0bWdta1BlbTZtSVhGNzlTVVExZ1h1cFFmZVBWZlBkQkRkRHl4eERsSnhXMXhtclBXbFdxYlJSbWxXQzBDMFZpTEREQURrb3dhX0k1V3ZoYzA5aFhUS2FobHRNOHR6cHhGR2RneGpFTDhEYk9IQjBpZUYwenRjRDBYd0c1S0ZvVUdvb0R4Nk1peG1vcmZEbHNiVVBrOHkwMEVDTmhGdUxzWDl2TjBrUTlyM182REJQRnZ2YmxlRTZpRF9pOHp0c1Bpd1Mtb1NkY3ZnWmEzMWlWdzkzUHhQY2UzdkpMSWQ2TkxFR0hxdm9PWEM?oc=5",
-          "published": "2027-01-01T08:13:13.000Z"
+          "headline": "IRDAI Plans Live Claim Tracking and Simpler Insurance Policies - Industry Odisha",
+          "source": "Industry Odisha",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVWw4ampYSDJkZnIxQmtPOGtKeXpLcGc0Z0RFVmlROXVYbW55RXdYdUlxTzZUMHRuOUN5d3Z3MHQ2RGpKWTg3RURHMTZFX0FIYmtRRFJLUDN3UlJ6dG4yWUFHSDhfNmhSeHdka3JaalFZM0tqLUtVRlJybHhZdmVXaGEtOG1NNk1xQ244T2ZDdTlhYXhpcTVnOUw4Vms3ZHFi?oc=5",
+          "published": "2027-01-02T00:00:05.000Z"
         },
         {
           "tag": "Regulatory",
-          "headline": "IRDAI Gives Panel On Insurance Commission Caps One More Month; Report Now Due January 31 - NDTV Profit",
-          "source": "NDTV Profit",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObDNHcjBJZWozNUp5R2J2NjFNYUljMmk2X2xwdXduaURLRm5CSVlHVzBnb3A5Sk1fWVFkSzBWWlN0WjV6bW9RLXlGMkNYRmFRYTVqamFLUVJ5czRsOFhmRm55WUVoV0VTWk1GY3RfdGRja2xTSk5GTS00RGU0OVAyRnRzaHFCYW5wdXpyb1RfaGx5VUtSSGdUVEc1T1l3T1hxZnRQTE5NV3k2c2NaMnZLQ3FabHlWbHJ3WFVJY0t0RWQ2Ung2NGVHOF9pVG_SAdQBQVVfeXFMTWxfVTFLei00Mmo4T3VGZzZUOFNTZ0wydUZMTFlTRG8tellsZ200NGM1OG94M1VTd0Y5aWFCTVVnNXlSMVpWY3hNTThHdGRqRTQ2bFI1WURvUURWTGRxbG9PZkdUa2ZVeFoyUHhMTFRjLWVFMmtJUE80c25jbERUZDVNY2NtNS1SSlVVMUhrdTkzNXgwRUF3UzJLQlJsNUZLeWtOSWhUMkgtU0ZGdDFxbUFPUWpiWXlBZVNpVFBGSmNySDZ5ZzZXT0ZzbjVRSS05cDNnN0w?oc=5",
-          "published": "2026-12-31T12:06:14.000Z"
+          "headline": "IRDAI plans sweeping reforms in insurance products, claims and grievance redressal - Asia Insurance Post",
+          "source": "Asia Insurance Post",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NdlpXSVJZeWM1cmE0NmlsZHBuaFpyd2ZqSmRLRWpONjVUQ1l6ZXlzU2x4TzhCXzJoMDNxVnBESDZZMGFSeE5rYWxpVThmRzFzd1R0Wk1uRQ?oc=5",
+          "published": "2027-01-01T20:20:44.000Z"
         },
         {
-          "tag": "Product",
-          "headline": "Bima Sugam opens motor insurance platform to existing policyholders - Livemint",
-          "source": "Livemint",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb05nZlUtYWJlNUNfd0w4X3ZqekdZSDc1emN1OW5oazhzUVVqb00yXzgzVklQWEUtMTAxZy1WQmY0bzltOVJvVVRYTkthSElBYUFKSks3ZHhFeXd4WENGRmE1anNHeGtVUXY4QXFSaEo3b2d2Umg2WHV6clA3S1VqUHNyQlFkWUFBVE5JSU1aa9IBlAFBVV95cUxNRnVSYWpDWkFGclhPdWYyT0ZKVHBmdkdUNm9WSUExZ1ptWkR1eFRudUM1U2ZkbGVnUkFuakFzeEIzc3NFZGJ1NGJKbVJwb2JaZzZ6Y3UtaHJYZTR6VVJ5bG51dlRhMTZNSUYxRzkwdjJLNTlZRXlnNG9FeG1hUndGeDhqV1RWb09ZTS1Kc2YydlJYY3I2?oc=5",
-          "published": "2026-12-31T09:01:31.000Z"
+          "tag": "Regulatory",
+          "headline": "IRDAI proposes product, claim, grievance redressal reforms - The Hindu",
+          "source": "The Hindu",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM1poZW1jQTdkZTktOVFFUTJoRjEzd2tyYVlNN2hYa3drd2ZEMUtpaC1wdlJTT29qajF3Z2pnblNscm14WXVQVG03V2hreTNFMTR0NVlkQmFhWkhGcmxISmo3QUIxNFU4c290cHhiRnNlcWpNODdHRGt3QnpUUE5SZmF6S3lBWkEzaEE4YXlqdlg0UExvT1lsQmViZ3E0cnRhbzBzZEVYQzNiRVFkRVFZ0gG2AUFVX3lxTE5Da05wZVNwWmY2Sl9GckUta1hEYzRQQ0VkdWFMb3YwVDhWTXBTbHBYVWxFangtS0FqRVdHLWZkNEVWVF9IMTBBYUsxeXQweG9vX2k1TDFRbGZlMm40UzNOX2R4eXNaZ2lWVl8ySnV1LXZtWVFqcnc0WFN6a1hNWXhpOEhyOVVucmJTNXJDem1wTlVWczFyZlJ0c0RXeW9ianBmV0IyMjVsWmMwSVdDMUY3d0Q4emVB?oc=5",
+          "published": "2027-01-01T14:34:25.000Z"
         },
         {
-          "tag": "Press",
-          "headline": "India's life insurance sector: From regulatory reforms to protection-led growth – what lies ahead... - Moneycontrol.com",
-          "source": "Moneycontrol",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdi1DV3Awdy1BVWduLU9vamRvdmIzd1ZXZjM3dzYtM3hUakdKUW84T3ZOQk5QTVZpeFNkZGRNRm5ubFhFdUlMMEVOWEY5YkFWaE13UUhHY21udkc5LS14QWRuQTFvTFl0ZTVwdmdmamxhN0dSVmptMThoQ3RpMEl3YUQ0cFVnSGNRR3U5blNVQWpHaWJUNEgyTUQycFdNaDRCbzVmelB5T1RndTRvak0xcW9mWmFwV3pieU91OTN1UV81R1ZuVjZGbmJwaDkwbFdVUElNUXNaaFNoa1hJdXA4MVhrMS1ERS1Ra1JNb3prdV9tUVJFWFFzOGV2ZDdkQdIBgwJBVV95cUxNcmpDT1BrUDZ6MkNSNjBZaUt3ZEZWZmpoRUt3ZmVpbXlLU2lMVU9VWU1CQ2c0eUo4RzgwdE5JZHNOc1FvYlFMZEpvSXdZRjlzaXZlZ1BaZHU3QjNMQ3dNcGRKNUc5bTlkTXNOQ0hQdVBaZEM1VFBrYjdSQ2JNcHo2MWtna1lYaEloSGRhekFVd2hxbEJDMXdtYTZhRm9BZTN4OWEwOG83U2R5U254VElyeTE3UHEzMDVMUUFzc2FZQkFvcUtWZm1kN29QRFltaGZUSTBQR19XU1FKMXVSOE5nNmV3QVBJTUJSVExES1BrY0dSZVBNS3J2b0Nhb2VxWkRkeUxj?oc=5",
-          "published": "2027-01-01T07:01:10.000Z"
-        },
-        {
-          "tag": "Product",
-          "headline": "Bima Sugam Launches Motor Insurance Renewals for Existing Vehicles - SMEStreet",
-          "source": "SMEStreet",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMVpYLThxS0V0U2ZpRWxhNmFaaXVuQVFzYkxUVU1UUS1oUGFCSUtWU3dtdHAzTE9RSG0xUGtFRV82ck5BaE5rQTJZX0phaXhZQnE2VTY5amx6ekpKajEyeWxzS2FkcnB1MkpLYUNSdzFScXA3X0dHbmJvV1ZxRjRRTzlrRFJPR1NWaVhEWmdHVm1OUFdIblJ6dE96NnNaQkVlUFE?oc=5",
-          "published": "2027-01-01T06:36:48.000Z"
+          "tag": "Regulatory",
+          "headline": "IRDAI proposes standardisation of health insurance claims - BusinessLine",
+          "source": "BusinessLine",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZl9zOVpmUDNVNVNmWTFjX3A1VEtpQzVxS3A1RkhES3oyOUJVTE04V1NNREI5VGQxVVNzN1EtOF9oQ2Q2dmFNZk9zMWpPT2RiWDFYVUdPeTFycjFya0Qyekw2T1dTLURKUWFXRnZHMzRjeTBQMGthYWlwczQ0aUJmWUs4eU5MdGNWV1QtbUxrS240dGRmUGV0U29oNkE1UXhsS050RU04el80YTBDVVd2NVV0bGgwc25nVERjdmZOMmpyWGxtU2szR0ZTeFXSAdMBQVVfeXFMTWhhNjhzelV4UHJqajcySGNfVnVaSG9CS3dNUTN3aGJEUGF3aEZ2Zi13STFkWDNrNnlQdzVqbzJQeXBISzNlaEloR3pjbVJwRGlSLVI5Uk9TU0VmQzd4aS1Yc2xCd0w0elR6VUFUVHU1QXdnMlYxLWpQRnNQdXZVb1RmcWVOZmZvTENMaGRtUHZxaHZKOWE4MTdudzhld3Y4ZmZsdVRva3RvQmJic28zMENFTWFzX1RQU29qSzFWekxvTmRhQjJ4Z0xuY2NqWGo1d0xfdw?oc=5",
+          "published": "2027-01-01T13:14:57.000Z"
         }
       ],
       "insight": {
         "tag": "Research",
-        "headline": "Irdai extends deadline for panel report on insurance distribution reforms - Livemint",
+        "headline": "IRDAI imposes ₹1 crore penalty on Canara HSBC Life Insurance over outsourcing activities - ETLegalWorld",
         "teaser": null,
-        "source": "Livemint",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORVhMUV9IR0ZJMUdWcUxYR2ZMbWs3U0hzVV9IX1JKT1V4T1V6dzZIbFhEMDJ6aGtOWXJiMXc2b05TclJ6N2lrbFphRnJJYUFCai1mckt1LWJxUGlHV3JlYVNaUDdvcXZfaGZUZmpGWTdHYy0yOExPOGJmbWM0Y0pnMExwZ0pMZDlfX09fYnA0ZVFPYkRSOU1aeXJaVm1lZ3ZOY29zTWZHN1hqcms1bDUtRlN2cDFJLVE4Q1UtTm9QaFQ2X2tkQ1HSAcsBQVVfeXFMUGcxS2RybV9TNWY5dWhEb3dQSG5MQlp0c2ZNZXZMQ3NPd2tTMHFhN1NidVpwYkhta0pwZF9aUk1HS0JhdklCQXJCM3NrR1dMN195Ull1MmlUQ0l0aDBHaGRPOXVDNk5nS3NRSlVtRlY0WE5fVXQzTXkxWkdZNldtS0ZOdWVlVUJCQnB5SkFEa2RnOVdpdGJFUmdjTzQwa2VSQUpXS2R2UlFTX0lJREtqQmthcTBGM1RxcE9sQkZxaFlUcndxZzlKNU1zSk0?oc=5",
-        "published": "2026-12-31T16:11:50.000Z",
+        "source": "ETLegalWorld",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRnhCUHhqRWRYWUYzUWNnM2h1MG04TXVrOWxPWnV3SzlWMXh0ZHJIb1U0UF9OR0FPQzhrY2ozcXdkSk1mSlNvQjM2OWROaHZDVzA3dWZfWW9qaWdTenM1ZW1aVU5WX3puOHZFcnpmdE9jUkhmQTZHN1NnNXpnU1BkYWk1N1RzM29WS3lNc1o0NmV5TzZ1Mndmakd5WS1FVU9ZbEU2TDBLNmtxYnRPNlYwYjNBb3UxRGd2TU94Q09IbTRubDRZMHVrQzFUMXA3ZFZuX1BEYlFCYzhjalNsa1NBTkhZU1k0Q3YxejQyd9IB8gFBVV95cUxQaklJdkpzY09WTUdsc3BxLXVSMmFheWNGcXJ6TFlxeGFjcFRlQTI4eWZtaU9uRnJwcGxYVUJJSmJiVjhlcFVieGxCcGRwRExFc2JGaDRrR0ZRTVZYYTYzeXJXTENDVGIzV2ZFQ2lDaXQxOHQ4bTZPSDlNT2Y2V2k0TU9LRkxNR0tpck1mOXI4Si1rRWZRMWtsODF4eWJwaDRaMDNUWklWa0VfZVltUmJQR3NoUi1ReU5GSUZ3X2l2dEN6WFRhSFhLTzQ2akRaS0ZXcjVpdy0zbjQwVXBjc0o4Y0RxODhHWTctQWg3WWRqak4tQQ?oc=5",
+        "published": "2027-01-01T15:13:02.000Z",
         "paywalled": false
       },
       "companyUpdates": []
@@ -293,83 +265,83 @@
       "name": "Retail Banking",
       "bullets": [
         {
-          "tag": "Leadership",
-          "headline": "ICICI Bank customers face digital banking disruptions, app and login issues reported - cfo.economictimes.indiatimes.com",
+          "tag": "Regulatory",
+          "headline": "Irdai proposes tighter claims review, disclosure norms to curb mis-selling - Business Standard",
+          "source": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPX3VXTkw4ZWJjeE43MVk0YjRRMHJiWGFic1VTTEcybHFLSXNTeWtHZHA4R09fN0JsbzlaM0RsNkJfalpTNXZTNXlnb192YkdIZnRiaG03eTNJaGNsTmFkbzZXUlJYY19sNldIbU5iVENEcHh0SFdPNkh1ZS04MVVmWWZBdmtnZVFWVE1ZVmZKY0V6NGZibEdhTTJaSDRhdkE4ZkZnd1lTZ2Z6a0JfenVNNng5bmJPUEhtYnFyQUdoTTZ6VTNGQnZ0S3NUcGdseFloX3NYbFRFc9IB3AFBVV95cUxOaXRyUWhUVkxQenFVUTMzdl9mcDBScEZmYmRTWERHelV3LUdmVUw1Q1FYaDRodkd4YWoyOFFCSHZGRHZSeU1lU25PNlhrc0I1YkhuYXUyT2ZXd00xVmhJb0Z0QUNaZ3JMbGhsNWt5T1k4cjJ2Rlpob2ExNjRaLS1CckdlU1pvd1lJZHVUNVEtc2x3SzFxdlF3SzVFaGdTazJ4Q2tyOHJLdjlnTlkzZEIwdk5TaXhuUGY0TVQ0Mm9CekZIVDFhVzk5MHpaTklpSWs2STdsalk2bElBa1lH?oc=5",
+          "published": "2027-01-01T15:36:15.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "FCNR(B) deposit repayments manageable given economic strength: RBI Guv - Business Standard",
+          "source": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM2lUbEQzRmw5c3hEQkEzVkxxMTJNd3k4c3JfQVE2MkR6NGtNMW5qLXVhcXhyMUd6U3J4a0ozM0xFbzJuT0dwbmtyUFR6UTM4ZzhMdU9lNjVxV2xwRGcyeVJKNmJBc2Y1WDUzcGx2UGZhRWRaMGJELTNKMUV1UllQa29McGFxNTlyZXNqV1B0ZUllempVOEFRejlkVTVkcE9PNWRmYzk1LUFydmFIU3VlR2ZRcms4R3BQMFZWX1VldjN1azloc1Y4bW1CbHk4Rm150gHWAUFVX3lxTE8xc3p3MGYwaXgxMXoyVUFxUThzSm05N0gwOU1sM3Z5eC1aSnJJbVRvTXpJQ2l2R1R4VWN3VEc3NkNjdkRURU00SE05bVV3X2FwcWxxR0I5MG12dTdxY0VZNzNMVVhYWmVITmRIeHhzcUV1Vkl6UzdYZkdDcVlELVY2QWNHUjVRZjVIMHNzanJfZTJhaTVFdURYUkdBR2NZYUc1NzBrcmgxT0VDaDdVelUyOHlDeGhienZpZDUtOG5HTjBEdWFVMmhFdXNSM20zLVVrWmRrSEE?oc=5",
+          "published": "2027-01-01T11:34:53.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "RBI imposes Rs 66 lakh penalty on The Karnataka Bank for contravention of KYC norms - bfsi.economictimes.indiatimes.com",
           "source": "Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYmowN1hzbzk0akdPa2d1amxFTnRXanFLM0FKazEzcDhLWjdUcGNtelJhcFNMMEQ4WExsUWY0Qkt0dVVfRHVrMmF6aW5IX0JRTk1FZGR2bGZYelBGNmdNVlRzWTVDMkNkWVpDM0ZUOWJvRGdyZWw3OW9ZMURlcmU3UGw2Zmk3NzJOTklURGdpemVQejlabzM1NG0xNXg2LU5XV1F5WXhpQms5OEJKeXJwQ3RkU3RNcmY1cGRSbXVwTlVHVktrTGZ0LV8yOFJUWlRJaTFFNlVxbTFFQ0nSAdsBQVVfeXFMTWJqMDdYc285NGpHT2tndWpsRU50V2pxSzNBSmsxM3A4S1o3VHBjbXpSYXBTTDBEOFhMbFFmNEJLdHVVX0R1azJhemluSF9CUU5NRWRkdmxmWHpQRjZnTVZUc1k1QzJDZFlaQzNGVDlib0RncmVsNzlvWTFEZXJlN1BsNmZpNzcyTk5JVERnaXplUHo5Wm8zNTRtMTV4Ni1OV1dReVl4aUJrOThCSnlycEN0ZFN0TXJmNXBkUm11cE5VR1ZLa0xmdC1fMjhSVFpUSWkxRTZVcW0xRUNJ?oc=5",
-          "published": "2026-12-31T10:30:19.000Z"
-        },
-        {
-          "tag": "Regulatory",
-          "headline": "Bank holiday calendar January 2027: Check RBI's complete date-wise list of regional holidays, Sundays and Saturdays - Livemint",
-          "source": "Livemint",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQOXBTSEFTU2l2bWlUa1NmbDdvTXVIVjNpSEg4UVZQN0FtV0JfaG1fX2JFX285RjVEYVAyREFYb3lnRWtyN2xlTlFuSUZraTgtbVFqcHpyVHdYV08wYmxlWGZiajZrVkdHdV9GZ2lfaHVaWTFYYjhZc1c3QVdrVy1aeEFwdTVnbGcxUDNnRGlkMEZGX0VHdUNEaDloaDYzMzVVSmFlU0VNdzlUNVBaSWdBOC1ETEFjX1l0VG5YM0NuQ2hDS19iTkp6NGEwLUdNa0c3S3lvdVR1YzVqaTFiZG0tSWhVZGZTdmxBSW1sb0Z0SGFBNmlXdnBJd1NqTTdDcHpncVoxQi05T2x6QTJu0gGSAkFVX3lxTE0zSEVreDRPaFh4RzZPclpnTzZCVEtkZ2lnbjhDWHZ3eDIwbms2SUNkYWJDRzcxYzIwWDFoQXJ6dzRUeFpPWTV4ei14RkJJWHZMS0VQcFhjNUMwUXdjQnNBaUk3ZTZrTVQyaEt6VFI2N3ZuWnNXdUwwTHllNHlVcGFWbTlUWDRIVlU4WjBhbjRUdUpNMjhQRXlmN29hSERwbEFfZVg0cm1JTWdUcTVGd3ZsWlBLYnluUXF4UWJ5V05TQkc3LU04RG9hSHZlQ3Bob085NmdpQ3ktc2JvZ1ZZVnR3QjRFLXMxY1NYLUk4bXRpWUlGNGZXNVY3dW9IdkRZWnFWZW5NaGxrX1BaSENyV1JYWVE?oc=5",
-          "published": "2027-01-01T07:06:07.000Z"
-        },
-        {
-          "tag": "Regulatory",
-          "headline": "Are SBI, HDFC, ICICI and PNB branches closed across India on New Year's Day, 1 January 2027? Check RBI bank holiday list - Livemint",
-          "source": "Livemint",
-          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxON1RGeXZXLVdTZHhmRmE3VHRCSmlCWWUyTmZMYy1uamcxZEQtLWg0d09YdUlwa2pMNHhkVEtoQXJCbGo1MW5mZUxabmU1OURSaTQ2R3R1TEc5VWc0SXA3Q1FMdG9DSFNkU29Sb1Z4QlhJUUloVFROWUZPOFk3UVVqNmFtUWZYM3FxMk5kQjV0UWpkSXhNeXU3SUxnSlpjb3l1bEdnQzA1d0xtdmV1cFIyMVRRY1EybGhMdUVDbDM2bjVTaWFsTk4yeEJaQ0p0TVVVTGR6U0dVaXM3RHdmRFpKTzJQME53dWxSWXFLWGZoOUtIeGZNWjE1b05USUVIenJhS1RPaVJWd0pUS0x5emxjQdIBlgJBVV95cUxPQUNld2NyVDctY2tfb09Sb1NsSFJJSURvOWxfekJkYVU2MEM4OXVNNE16UTFxZzdNY0doaWZwbFpJT0hUX1R5WXQwTVJjQk12QXNvUnVUdHJWdzNYcnFRR3U5NTVrT2dJcTc0enpPbG1ralg5eWNocE1yblU3ZEZFVm1MQ2dEbVZ1UXoyOWpBZ3JpeEV1MGF6WDFrVXdHaU8tUnktMHd3SFVSWmdpOW00c2JfbTFLSTVhQUVVYmFwWFFpdEt2OGtITHFoRmFkTXhHYXhWcVlPckdWSm91UEJoWk93emF0RGdKa3NCMUNYemZsUmZvbjBaenRJdGlQb0hNajh2YTk3Y2Z3Rmhvb2Z1TzRsMGVLUQ?oc=5",
-          "published": "2027-01-01T01:13:37.000Z"
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdERFSDN5bkhNaFNBWndpZGJNSHc3dktGMk53M3RaYTRnNXh0Nm5QenI1Y3R3VHBTODNNaXpDRm1uem1kMWVRZG9kRzVDR2pMbFBEOElIQVAwaUxCV0JoU2g4ZmJSTlhodGxUSW5lMU12eTlYbVpZOEgxdS1WMld1WEJMZ09paE14dE02OU1TUUtXVy1oRTBlNDFsTUZUUThjLXZVTHVyMURsRWEtS0N1VnJDY2tBZlZYbjlCdGpaaEMtYktsbjVwbkdud0ZDV09PYzN3ZmVzTV9KVmdkUmtGVDBB0gHiAUFVX3lxTE90REVIM3luSE1oU0Fad2lkYk1Idzd2S0YyTnczdFphNGc1eHQ2blB6cjVjdHdUcFM4M01pekNGbW56bWQxZVFkb2RHNUNHakxsUEQ4SUhBUDBpTEJXQmhTaDhmYlJOWGh0bFRJbmUxTXZ5OVhtWlk4SDF1LVYyV3VYQkxnT2loTXh0TTY5TVNRS1dXLWhFMGU0MWxNRlRROGMtdlVMdXIxRGxFYS1LQ3VWckNja0FmVlhuOUJ0alpoQy1iS2xuNXBuR253RkNXT09jM3dmZXNNX0pWZ2RSa0ZUMEE?oc=5",
+          "published": "2027-01-02T02:49:07.000Z"
         }
       ],
       "candidates": [
         {
-          "tag": "Leadership",
-          "headline": "ICICI Bank customers face digital banking disruptions, app and login issues reported - cfo.economictimes.indiatimes.com",
-          "source": "Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYmowN1hzbzk0akdPa2d1amxFTnRXanFLM0FKazEzcDhLWjdUcGNtelJhcFNMMEQ4WExsUWY0Qkt0dVVfRHVrMmF6aW5IX0JRTk1FZGR2bGZYelBGNmdNVlRzWTVDMkNkWVpDM0ZUOWJvRGdyZWw3OW9ZMURlcmU3UGw2Zmk3NzJOTklURGdpemVQejlabzM1NG0xNXg2LU5XV1F5WXhpQms5OEJKeXJwQ3RkU3RNcmY1cGRSbXVwTlVHVktrTGZ0LV8yOFJUWlRJaTFFNlVxbTFFQ0nSAdsBQVVfeXFMTWJqMDdYc285NGpHT2tndWpsRU50V2pxSzNBSmsxM3A4S1o3VHBjbXpSYXBTTDBEOFhMbFFmNEJLdHVVX0R1azJhemluSF9CUU5NRWRkdmxmWHpQRjZnTVZUc1k1QzJDZFlaQzNGVDlib0RncmVsNzlvWTFEZXJlN1BsNmZpNzcyTk5JVERnaXplUHo5Wm8zNTRtMTV4Ni1OV1dReVl4aUJrOThCSnlycEN0ZFN0TXJmNXBkUm11cE5VR1ZLa0xmdC1fMjhSVFpUSWkxRTZVcW0xRUNJ?oc=5",
-          "published": "2026-12-31T10:30:19.000Z"
-        },
-        {
           "tag": "Regulatory",
-          "headline": "Bank holiday calendar January 2027: Check RBI's complete date-wise list of regional holidays, Sundays and Saturdays - Livemint",
-          "source": "Livemint",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQOXBTSEFTU2l2bWlUa1NmbDdvTXVIVjNpSEg4UVZQN0FtV0JfaG1fX2JFX285RjVEYVAyREFYb3lnRWtyN2xlTlFuSUZraTgtbVFqcHpyVHdYV08wYmxlWGZiajZrVkdHdV9GZ2lfaHVaWTFYYjhZc1c3QVdrVy1aeEFwdTVnbGcxUDNnRGlkMEZGX0VHdUNEaDloaDYzMzVVSmFlU0VNdzlUNVBaSWdBOC1ETEFjX1l0VG5YM0NuQ2hDS19iTkp6NGEwLUdNa0c3S3lvdVR1YzVqaTFiZG0tSWhVZGZTdmxBSW1sb0Z0SGFBNmlXdnBJd1NqTTdDcHpncVoxQi05T2x6QTJu0gGSAkFVX3lxTE0zSEVreDRPaFh4RzZPclpnTzZCVEtkZ2lnbjhDWHZ3eDIwbms2SUNkYWJDRzcxYzIwWDFoQXJ6dzRUeFpPWTV4ei14RkJJWHZMS0VQcFhjNUMwUXdjQnNBaUk3ZTZrTVQyaEt6VFI2N3ZuWnNXdUwwTHllNHlVcGFWbTlUWDRIVlU4WjBhbjRUdUpNMjhQRXlmN29hSERwbEFfZVg0cm1JTWdUcTVGd3ZsWlBLYnluUXF4UWJ5V05TQkc3LU04RG9hSHZlQ3Bob085NmdpQ3ktc2JvZ1ZZVnR3QjRFLXMxY1NYLUk4bXRpWUlGNGZXNVY3dW9IdkRZWnFWZW5NaGxrX1BaSENyV1JYWVE?oc=5",
-          "published": "2027-01-01T07:06:07.000Z"
-        },
-        {
-          "tag": "Regulatory",
-          "headline": "Are SBI, HDFC, ICICI and PNB branches closed across India on New Year's Day, 1 January 2027? Check RBI bank holiday list - Livemint",
-          "source": "Livemint",
-          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxON1RGeXZXLVdTZHhmRmE3VHRCSmlCWWUyTmZMYy1uamcxZEQtLWg0d09YdUlwa2pMNHhkVEtoQXJCbGo1MW5mZUxabmU1OURSaTQ2R3R1TEc5VWc0SXA3Q1FMdG9DSFNkU29Sb1Z4QlhJUUloVFROWUZPOFk3UVVqNmFtUWZYM3FxMk5kQjV0UWpkSXhNeXU3SUxnSlpjb3l1bEdnQzA1d0xtdmV1cFIyMVRRY1EybGhMdUVDbDM2bjVTaWFsTk4yeEJaQ0p0TVVVTGR6U0dVaXM3RHdmRFpKTzJQME53dWxSWXFLWGZoOUtIeGZNWjE1b05USUVIenJhS1RPaVJWd0pUS0x5emxjQdIBlgJBVV95cUxPQUNld2NyVDctY2tfb09Sb1NsSFJJSURvOWxfekJkYVU2MEM4OXVNNE16UTFxZzdNY0doaWZwbFpJT0hUX1R5WXQwTVJjQk12QXNvUnVUdHJWdzNYcnFRR3U5NTVrT2dJcTc0enpPbG1ralg5eWNocE1yblU3ZEZFVm1MQ2dEbVZ1UXoyOWpBZ3JpeEV1MGF6WDFrVXdHaU8tUnktMHd3SFVSWmdpOW00c2JfbTFLSTVhQUVVYmFwWFFpdEt2OGtITHFoRmFkTXhHYXhWcVlPckdWSm91UEJoWk93emF0RGdKa3NCMUNYemZsUmZvbjBaenRJdGlQb0hNajh2YTk3Y2Z3Rmhvb2Z1TzRsMGVLUQ?oc=5",
-          "published": "2027-01-01T01:13:37.000Z"
-        },
-        {
-          "tag": "Regulatory",
-          "headline": "RBI warns of stress at gold lenders, says auctions must be last resort - CNBC TV18",
-          "source": "CNBC-TV18",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcWdTUmpmSFphSEpYRk5sQVdFZTViTno2dHFiRmZNak14SmlFYlBpS3dWbE1zYmJKMFRnREN0b256UHVIamNSamU3UWprc0kwWnRRSkpCdzY2RVZORjV0UUhXUXhzemhmQmhLSjhLS19UU0Z3Wl9XeTJLVW5SaDdqdVpFU2ZDVVFKZ1M4Vl9RQjhwQjVsZTc2ejZFMTVlSXBGLVBhVTNuLVd6bi1ieUIwVkZVSmVKMGlOVk84ck40WkowZ0lz0gHKAUFVX3lxTFBwOFNNdXVtU3Nld2JraXFjRWdnNmNQOVd3NzdxemlPcjE3U2YwV0hJY29KTGJ0SkFDaHp3RmFtdEtLdlZHT0x4UEpDWmxEM2hvaGp1cDNJT3pER1BNX0ZWa1ZoZmNtM3l6SEtZN19CdGNqV1EyNENUYjZROVlDYkJGSUJSZHNTZTBKQ1BydUhFdE9GVm9DX3dDTmVSZUdUWVZOVFZod1djWDkwaUxVenZUTG9wMTZkRC05QTltY1JoY2U5bXI0MWFxSkE?oc=5",
-          "published": "2027-01-01T07:57:16.000Z"
-        },
-        {
-          "tag": "Regulatory",
-          "headline": "RBI new rules from today: Cyber fraud compensation, recovery agents, SMS alerts and more - CNBC TV18",
-          "source": "CNBC-TV18",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZTVsTVJUVVg5dF93M3Q1cUY4dEwzZU5qdEQ5RXl1a3R3T0hEcFhSN1Uzd3lnLW9QN1plQjFuWndYekRMXzF3ZmVTWmhNUHpLejQ0N0xPREdpQy1ZckhrZTVjRDExWWpjZnlpeWt4T0dGYTNmNjRRWTA5Ri1IOF9tTVc4ekliMTU4OEZmT2I1dmk0ZXdSYjJiZlhQT2xuOTFudFhXZGp3bVdNWTBLY0lpMXExU3JMVzZzdVdVb2xBMjJTRUlESEVQQ9IBzgFBVV95cUxOVk5lOFA2aEhiYlg2THBQS2FDTC10VDhPRkphakp5eVpaSkYzczdQUXlwVXNkXzNpbUZuWlV2alZCazJqY0wwdVZ1R3E5Y1QyNnlnZHpGMTg1MzBTaWZ0N01qWnJQWFpIZzlqaFVNaHVybE52dmtuc3BYUEFOZUdycFE3eWxyWGtxN3lsWTR3cDFPdU5tWnQ1cWZkZ1ZPekNPSUxZOENkOWhBMUhLYmRVM0JzRU5PbUNaRGRZbG54c3U0TGxoc21uTDJXN3prZw?oc=5",
-          "published": "2027-01-01T07:08:52.000Z"
-        },
-        {
-          "tag": "Regulatory",
-          "headline": "RBI ramps up cybersecurity efforts to shield banks from rising cyberattacks - Business Standard",
+          "headline": "Irdai proposes tighter claims review, disclosure norms to curb mis-selling - Business Standard",
           "source": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNmxxUTg3c1ZmaEtaSlhvQzlLTWxvUXRwbkZfQzNLVEN5MngxdllkTVVrNGxxZ0R3QlBmQ1hYOUwtRXBVRDdoanRjNll5ZkFYN0V1clhsVWF0aHc4MkdEYUVsR2k0cHZtUTJ1TnlRblplZVVfSTJ1Q2Y2YTBlTXNva0JVeFFWWGNKR0hYcFZhYXVoTUlyMFVBQXB0aTgyTGhsZDRlQkFrN0RJWFBHNklmVGZnYWxPWlVfYmFsdzRsRWlyLU9CQzVKUlNkaHNUSGk4cU1oTTBNT2tFRllGaEk40gHkAUFVX3lxTE5JMVR1X1d4UXpOMW9WZVlLVEtEbTdfX1dRZTRfVkYyZ1gwQmJZUkRScTNRQ3dxVld4VFlzaGpfZ2o4Nk1TSHJIYzBnenVwRldOejJLQlVJV3hBcFFaLXNTUXVWcWVXSW56UThlV3FGTlVJMFlHdGpuSUNUZlRzSHZhSy1xYkVOMjBMallCbDBtaXA3V3VhWm5POS14aW9TRVRJbHBBQ1VYbDlMSURNV2NKTVBMNEZKcDNjZlFNVkdlREFhMHVlUkhZUXM4eTlnRDlTVjczQnhYcno3MnV3Z0hmQnRDRA?oc=5",
-          "published": "2027-01-01T06:45:12.000Z"
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPX3VXTkw4ZWJjeE43MVk0YjRRMHJiWGFic1VTTEcybHFLSXNTeWtHZHA4R09fN0JsbzlaM0RsNkJfalpTNXZTNXlnb192YkdIZnRiaG03eTNJaGNsTmFkbzZXUlJYY19sNldIbU5iVENEcHh0SFdPNkh1ZS04MVVmWWZBdmtnZVFWVE1ZVmZKY0V6NGZibEdhTTJaSDRhdkE4ZkZnd1lTZ2Z6a0JfenVNNng5bmJPUEhtYnFyQUdoTTZ6VTNGQnZ0S3NUcGdseFloX3NYbFRFc9IB3AFBVV95cUxOaXRyUWhUVkxQenFVUTMzdl9mcDBScEZmYmRTWERHelV3LUdmVUw1Q1FYaDRodkd4YWoyOFFCSHZGRHZSeU1lU25PNlhrc0I1YkhuYXUyT2ZXd00xVmhJb0Z0QUNaZ3JMbGhsNWt5T1k4cjJ2Rlpob2ExNjRaLS1CckdlU1pvd1lJZHVUNVEtc2x3SzFxdlF3SzVFaGdTazJ4Q2tyOHJLdjlnTlkzZEIwdk5TaXhuUGY0TVQ0Mm9CekZIVDFhVzk5MHpaTklpSWs2STdsalk2bElBa1lH?oc=5",
+          "published": "2027-01-01T15:36:15.000Z"
         },
         {
           "tag": "Regulatory",
-          "headline": "AI is making bank cyberattacks faster and more sophisticated: RBI Governor - CNBC TV18",
-          "source": "CNBC-TV18",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWFM5SXVxQlpma2VjaDQyVlZDaGg5b1BRTnI1d0kxMnpTQnpLbVp2V3ZxcG9pRGhVWlV5T3VxZ053ejBwQ1Rnb2tNb3VGamRwOXJpR2MzaElhQzd2U1BtdkotLTUtTzdhaWp0SzRaeHVtOEpLZFpEMkZndVFWcS1qNjJrTm54eWlyVUJDNG9pSEJlOEpiMVZSdC1LS0dfVGZDaUJnOWhWeWh2OVRObXBJM0dpNXBhUdIBuwFBVV95cUxQb1ktTmZTMERrS0xuMUZIVzdKZmxqVFZLUFdnZ2Fnak5JWUUyLVkwVHMxa3RvQzR5TjhJMnZtajhzWEN2V09pbmVSOWY2OEdldDQ0ZjhzbjNpRU5VMk1LOWs1RndmaHdFVTNLd2MyRFg0SzF5eHg0Zk8tWnV3c1dIQlBSSVZraVFtN2FQY0tfdjBndUVfaUMxakpQSDFkQW1LeXUwY3ZaWlpPM0pXUHl5UUZmcEtkbkdPWmVn?oc=5",
-          "published": "2027-01-01T06:23:40.000Z"
+          "headline": "FCNR(B) deposit repayments manageable given economic strength: RBI Guv - Business Standard",
+          "source": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM2lUbEQzRmw5c3hEQkEzVkxxMTJNd3k4c3JfQVE2MkR6NGtNMW5qLXVhcXhyMUd6U3J4a0ozM0xFbzJuT0dwbmtyUFR6UTM4ZzhMdU9lNjVxV2xwRGcyeVJKNmJBc2Y1WDUzcGx2UGZhRWRaMGJELTNKMUV1UllQa29McGFxNTlyZXNqV1B0ZUllempVOEFRejlkVTVkcE9PNWRmYzk1LUFydmFIU3VlR2ZRcms4R3BQMFZWX1VldjN1azloc1Y4bW1CbHk4Rm150gHWAUFVX3lxTE8xc3p3MGYwaXgxMXoyVUFxUThzSm05N0gwOU1sM3Z5eC1aSnJJbVRvTXpJQ2l2R1R4VWN3VEc3NkNjdkRURU00SE05bVV3X2FwcWxxR0I5MG12dTdxY0VZNzNMVVhYWmVITmRIeHhzcUV1Vkl6UzdYZkdDcVlELVY2QWNHUjVRZjVIMHNzanJfZTJhaTVFdURYUkdBR2NZYUc1NzBrcmgxT0VDaDdVelUyOHlDeGhienZpZDUtOG5HTjBEdWFVMmhFdXNSM20zLVVrWmRrSEE?oc=5",
+          "published": "2027-01-01T11:34:53.000Z"
         },
         {
           "tag": "Regulatory",
-          "headline": "11:11 | Tata Trusts seeks RBI clarity, Gurez Avalanche, Anthropic's privacy overhaul promise and more - CNBC TV18",
+          "headline": "RBI imposes Rs 66 lakh penalty on The Karnataka Bank for contravention of KYC norms - bfsi.economictimes.indiatimes.com",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdERFSDN5bkhNaFNBWndpZGJNSHc3dktGMk53M3RaYTRnNXh0Nm5QenI1Y3R3VHBTODNNaXpDRm1uem1kMWVRZG9kRzVDR2pMbFBEOElIQVAwaUxCV0JoU2g4ZmJSTlhodGxUSW5lMU12eTlYbVpZOEgxdS1WMld1WEJMZ09paE14dE02OU1TUUtXVy1oRTBlNDFsTUZUUThjLXZVTHVyMURsRWEtS0N1VnJDY2tBZlZYbjlCdGpaaEMtYktsbjVwbkdud0ZDV09PYzN3ZmVzTV9KVmdkUmtGVDBB0gHiAUFVX3lxTE90REVIM3luSE1oU0Fad2lkYk1Idzd2S0YyTnczdFphNGc1eHQ2blB6cjVjdHdUcFM4M01pekNGbW56bWQxZVFkb2RHNUNHakxsUEQ4SUhBUDBpTEJXQmhTaDhmYlJOWGh0bFRJbmUxTXZ5OVhtWlk4SDF1LVYyV3VYQkxnT2loTXh0TTY5TVNRS1dXLWhFMGU0MWxNRlRROGMtdlVMdXIxRGxFYS1LQ3VWckNja0FmVlhuOUJ0alpoQy1iS2xuNXBuR253RkNXT09jM3dmZXNNX0pWZ2RSa0ZUMEE?oc=5",
+          "published": "2027-01-02T02:49:07.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "Cyber fraud refund guide: Who qualifies under RBI's 2027 banking rules - Business Standard",
+          "source": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZWJ1S3NEM09OU1duUnJOcHlnSEw5T0wwS3ZFSVZZNUFxWlJQZjVLb3hhaG12bTVucGJ0SzFBd1J0S0lWTlc5dDBvak9QVU92dGxlc2FiQXd1aGRXTW1jakl6d1NmaS1FUW5xQXU0cVlfMEJZSmtOeDRsRHl5Q2N0QzdWOFdYay1sT0hieXdzYndYU2h3LTQ2VnhpQzBSR2xMNHhzTnFNaXZqRDlfaFFDY09WMWdrZlRrLTJZMEJPeGRCdUNHSzgtR01VUHBOUlZiMWs1WVRyN1hQLXRiXzdISGhR0gHnAUFVX3lxTE9NbUhkcjU2MmVFV2lpbDhGRFBFV05ra0Q4amplRHRPWG5XSmVOVzJFQUtGS0tySGpqdjZ6N1hWMm9jbE9oUTRJUEZWN1FOTVVhTjFfSDJjRU51bl91N0VVYkZld1Y1WkUtSGNGM0lkdzdObTc0akNSZHpOVktrcmNESVNfb1VldFhaUEtER25neVh1TFVCUVUzZkc3YkpWOG00c3hkeU9KbTBfanc4ZUJoWTYtWk5xQTJ2UHAzVnRxWG5QVEpwS1FpWU8wTkx3NVBwNFpUU3ZHMHZ2Z2RXQWwtVS1mLWs1WQ?oc=5",
+          "published": "2027-01-02T02:39:29.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "Gaps in PSBs’ cyber resilience: RBI - bfsi.economictimes.indiatimes.com",
+          "source": "Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLUQ2bGx1bG1oWEEwT2lxRHR0OUNZSjlaNnpvYUJwNUthaTRnNTlLdU9Rbmo5djRQOVFQakNFYW5kN0plR253S3BRUTM5NXhiRUhrRDZjX1ZlZnVDZnRXbVprRWZ1bnBsTERlblFQX1d1dFdsWEZRNDdkMXhnZnZ1N1JWS0pFZUZXcWpCNHRUOFQ3TzVhS0prN0l30gGfAUFVX3lxTFBCMlBIOFFZS1Fnb3JSYXZxTkFXd0ZMd1B3ZkV6Qlh6VDRrMk9aQkFRTVFsd05VbzQzR2w2Si1CQnFST0x3TmthVDBUYWZJUnRIVDM0Yl96Y2F4TURrN0tYVHY4WVpYUEdiOGE4bmZENUZRYlNmbnh0X2ZJdUlvaFZjTVVZLVZkOXVWRWtyTkVKVE5VQ2VzcGhKNTl2YVljSQ?oc=5",
+          "published": "2027-01-01T20:16:27.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "RBI looks to strengthen AI, cybersecurity capabilities via lateral hiring - Business Standard",
+          "source": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbDM0enU5X0tLSjF5dWtscWVSdUVGU0FNQ2ZUSTVaUjlaNjVSbjllQzZhWTQxSkh6d3VfNUxzV3JFcWIxN3lCTFVJNU9OTzgzZ1p6bFBrWF80bEpsbTBobGRMQW9QdDRYMmF1R20ycEg2RkdwWTYtVFZ2WHNDakVteWlIdWZkTmdTbFJKemdCYmM3NTRUTGV5a3FuazFUa3VoV1VURGRNejBQZWwyOTNfSUhfZV9VcmQ3S2ktTkZPbnlNLTFvRFlJZEFZd3VwTnllNWFuV09B0gHbAUFVX3lxTE83Q2ZPajhpNVdueTVPenBkeFYtb3FYQVFTMmlQOVN4dG5ZaWh1OXQ5ODAzTDFPaEVrQndpR0ROWUx1WmFVYmZZang3cWJsOEJnYVpSMkk0a3JFTXcwRGlaenYwaGtGNlhOOGQ1bi1ld3NGbllNQW1SNDFwaUVOZ2lFOHJhbE5JcEI2bXd6ajNibDZGMVJFb3pRVS0xUWt1NVNfZmVQaE5FSVVoMUhXd3F1cjIzOHE5a3J3cmhucXVPUUkwWTdzSkpQLXExRmZmSEphU0hQX0RPSXpxZw?oc=5",
+          "published": "2027-01-01T17:34:08.000Z"
+        },
+        {
+          "tag": "Regulatory",
+          "headline": "Amid cyber threats, RBI starts hiring chiefs for AI, tech, information security - CNBC TV18",
           "source": "CNBC-TV18",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZXdyMXIwRzk5V0Yyc0hDdFVlRkJiMXlSYVZlVWhET1hCQVdOTVF2XzJZQkdDblplQ216ZW1LNW1iZHJDajMwTTVucDYyU0tBSElTak1aWF82MENmMDNkcUdQRk1kZ21qS2RxaktsRG5jaUlqaEs1SEw1Y2s5cHhoSXZjWFU2XzRYVXNpbjNUUTVUUVM5T0s4NUZkQWtzT29yb0JXMWxKelRCR2dDcDhxYUhSem5tcVFlWE4wblVQcWNZWXNfbTJMSG5yOWtlenpPV1NNVnBJNEZqZ9IB3wFBVV95cUxQclRyWG4zNFh0TG1sdkZ2Z0dyNEo4UVB4YUpsd01FTG1idURTVVhDRGR4SGlERlloN3Z3MktCcmctdEM2eEoyNF9Ld0NfU3h0VlBaVG1RTlZJZUpqUFh1U2JvY1Iwa09PM0hYMU1DYkhFN056NTctSnJoZG9lallfeWF4eHdHMk9TMVBjQm12dC1WbHBnamtsU0Q0YXFoOWs2amxrU0tCZWUweFRXS3BsenVjbnJjaGtEb21CS1UtSDBod2tpYm1uOEowNy03MTZudFZEVVpCeldnWVotWF9R?oc=5",
-          "published": "2027-01-01T05:30:13.000Z"
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdVQ2Tmw2LWZadExxR2Y5dHZkTDlGMmpzaU1md2lIM2dmU1Y1X190UE55ZGN6NVNEdjQ5NUYycFRsMUkxNmNBNXdHYzV1TVNDS0F4RGRGSXE0Mm5JRGVwTER3M3JFa0VhRlBoSDdJcl9xb01rTkNiTjdNZzZ0UW00ZnAwTnZTV1czVnZfX2FlVGtKRU55R0Z1ZER1cjhEVzhKS3VwaE1uOG9YUmg3RzlXU2tZeVpJQVZXeDRLLTRaa9IBxAFBVV95cUxNWEVCLXo4LTBZOXNqZU8xNl9UREtpUkhvWUxfX3RkZXdCb2ZPakpDNGtReDc3eXVSRFhoaFM3b1JZVjVseHFXSDFYYXZpLUNTMjBxY3lRblBEbFRzbmRfSXJHbzR2TlNZOW8zeVIyQXBraEs0Tm93dHJkZU1UamVWUTAwUG5jQTlQcWtsa0k1b3VJZm5oWThFems3RFM1YVpFU0x5ZXBfUTQ1T1NJYkpjdGh3UDAxUV91dFMwUGdnaXdwVXNv?oc=5",
+          "published": "2027-01-01T15:21:09.000Z"
+        },
+        {
+          "tag": "Product",
+          "headline": "Ex-RBI director urges co-op banks to pause digital banking over cyber risks - Business Standard",
+          "source": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSGE0bnk0UFdDU09jTnExYUpXcDFVZ1l6N3paM0M4bGNMWFlyRHlGYmcxT1NLbDhNZnAwM2ZybnBfNHg1UkE1bkxZczhnOGVLNFlhNGJKclBNY2RNWW91Nm9jU0VQM1M2LVVnYUNNZXFmOXdyODhUT0tOS1V3QWgtYjQyMVkzSUVRYUI5TGdWYkdnbzJGWWRuTk8wU3VvM2pIbjZWd1lxN3FLM3l6M24zaDY5a3hfbHh5U0dBWTZwUEo0bkJfaWNLR3JYMWlWQVFyNFdKZVlGMGZ1MjRTY3p30gHkAUFVX3lxTE00bFBFeFQwak9EMG5rU3lzN1ROTnJlNDZPb2lYMmV3dGNwWVhUcXhiRTJNZHhsRjJJZVhnQ3hmb09UNjVuZnFOMjlKZVhWU1AwRVM3aktndHQ4TVNHcVlwSnh2d05VM0VRYVotX0N5TlA5NzRra1dCLXJsTF92SUNsbGE3ZTRMdXNtODlJU2o5OUdBaTBaUktJaGNDRVJfbVJYVzlsd2hHQzhrUUE2Y1BvVjFqOE8tdFJKUUl5VG5BTUpCaWlmWHJpcXBjOTB3dXIxazhlM2VqbHdNR0wxdDYwaXNNaQ?oc=5",
+          "published": "2027-01-01T14:15:12.000Z"
         }
       ],
       "insight": {
@@ -382,14 +354,6 @@
         "paywalled": true
       },
       "companyUpdates": [
-        {
-          "company": "ICICI Bank",
-          "ticker": "ICICIBANK",
-          "tag": "Transcript",
-          "headline": "ICICI Bank Q2FY27 earnings call transcript: NII up 17.7%, PAT rises 20% - scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOEVBeGdyX1RHLU1mdTBXb0VUTmpnUWpnam9lbzVPVVpYUFRWZkRJbGlobWlpNFlTRm5yaVZGR1hEcjJ0aGxCbVJHTnJWdi1XU1o4NEZjdEVWYzhIU2NvSGJEVW9CaloySkhuYlAxc3ZMQk1yWHVIenRxby0zMXFtY0JrMmRoT0hrbDlSeFdVVkQyZ0ZOUFZTTFhfWWFMS3VPR0pTdy1rOA?oc=5",
-          "published": "2026-12-29T23:51:02.000Z"
-        },
         {
           "company": "Kotak Mahindra Bank",
           "ticker": "KOTAKBANK",

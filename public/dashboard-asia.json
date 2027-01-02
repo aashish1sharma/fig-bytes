@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:49:22.127Z",
+  "generatedAt": "2027-01-02T08:14:22.254Z",
   "region": "Asia",
   "title": "Asia FIG Bytes",
   "regionId": "asia",
@@ -62,7 +62,15 @@
           "published": "2026-12-30T10:10:27.000Z"
         }
       ],
-      "insight": null,
+      "insight": {
+        "tag": "Research",
+        "headline": "EWH – iShares MSCI Hong Kong ETF – ETF Quote - Morningstar",
+        "teaser": null,
+        "source": "Morningstar",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iSDZrdzFaQmY4dC14OG1qNXFiNnNudVZDRTc4RVVOcDY0RHd3cFI5MHlsUHFZWUFRSzJ3Zk1UdGFDYW41X3V4NF9KTm52Z3M1RTRtelhodE9rbGc?oc=5",
+        "published": "2026-12-29T08:00:00.000Z",
+        "paywalled": false
+      },
       "companyUpdates": []
     },
     {
@@ -87,16 +95,7 @@
         }
       ],
       "insight": null,
-      "companyUpdates": [
-        {
-          "company": "UBS Group",
-          "ticker": "UBS",
-          "tag": "Transcript",
-          "headline": "GitLab Inc. at UBS Global Technology and AI Conference Transcript - GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JSndEdVp2R3d6WHUwS0d0Q0lpZWdoWGtwb2JXWEgtWXgya2U5eVM5TUNlN05JTUU3dnlsU3ZzajR0RXpHcTEzREtITi11N250NGdlOGVxbmZtNVMyVklSeGk0TW9tNEk?oc=5",
-          "published": "2026-12-27T23:05:37.000Z"
-        }
-      ]
+      "companyUpdates": []
     },
     {
       "id": "insurance",
